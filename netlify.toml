@@ -21,9 +21,120 @@
   to = "/"
   status = 301
 
-# Old WordPress blog links (blog.queerpathways.org) keep their search ranking by
-# redirecting to the same post on the main site. These rules take effect once
-# blog.queerpathways.org is added to this Netlify site as a domain alias.
+# Old pages from earlier versions of this site.
+[[redirects]]
+  from = "/cart"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/contact"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/intake-terminal"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/events"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/friction"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/services-fees"
+  to = "/services"
+  status = 301
+
+[[redirects]]
+  from = "/team"
+  to = "/philosophy"
+  status = 301
+
+[[redirects]]
+  from = "/individual-coaching-session"
+  to = "/coaching"
+  status = 301
+
+[[redirects]]
+  from = "/ica"
+  to = "/coaching"
+  status = 301
+
+[[redirects]]
+  from = "/phipa-addendum"
+  to = "/privacy"
+  status = 301
+
+[[redirects]]
+  from = "/resources/internal-auditor-guide"
+  to = "/resources"
+  status = 301
+
+[[redirects]]
+  from = "/blog/sovereignty"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/blog/architecture"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/blog/advocacy"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/blog/tag/*"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/identifying-kink-affirming-therapy-a-guide-for-clients"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/why-everyone-in-the-2slgbtqi-kink-scene-is-talking-about-aftercare-burnout-right-now"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/why-everyone-in-the-queer-kink-scene-is-talking-about-aftercare-burnout-right-now"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/why-everyone-is-talking-about-consent-fatigue-right-now"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/beyond-the-bars-breaking-the-cycle-of-queer-loneliness-and-disillusionment"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/weaving-a-new-tapestry-a-story-of-vulnerability-and-shame"
+  to = "/blog"
+  status = 301
+
+# Old WordPress blog links (blog.queerpathways.org). These rules only work while
+# blog.queerpathways.org is a domain alias on this Netlify site AND its HTTPS
+# certificate covers that name; otherwise Google gets a certificate error.
+#
+# Posts that moved to this site get an exact redirect, so they keep their search
+# ranking. Most old WordPress posts were not moved, so every other old link goes
+# to the blog's main page instead of a 404. A new post here does not need a rule:
+# it never existed on the old blog.
 [[redirects]]
   from = "https://blog.queerpathways.org/somatic-reset-deep-healing-for-the-queer-body-3/*"
   to = "https://queerpathways.org/blog/somatic-reset-deep-healing-for-the-queer-body"
@@ -37,8 +148,321 @@
   force = true
 
 [[redirects]]
-  from = "https://blog.queerpathways.org/:slug/*"
-  to = "https://queerpathways.org/blog/:slug"
+  from = "https://blog.queerpathways.org/adhd-meds-in-recovery-arent-cheating/*"
+  to = "https://queerpathways.org/blog/adhd-meds-in-recovery-arent-cheating"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/adhd-rsd-the-biological-cost-of-the-auditor/*"
+  to = "https://queerpathways.org/blog/adhd-rsd-the-biological-cost-of-the-auditor"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/alexithymia-cant-name-your-feelings/*"
+  to = "https://queerpathways.org/blog/alexithymia-cant-name-your-feelings"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/can-bdsm-really-help-you-heal-the-clinical-truth-about-kink-and-emotional-regulation/*"
+  to = "https://queerpathways.org/blog/can-bdsm-really-help-you-heal-the-clinical-truth-about-kink-and-emotional-regulation"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/chosen-family-can-heal-old-wounds/*"
+  to = "https://queerpathways.org/blog/chosen-family-can-heal-old-wounds"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/consent-before-contact/*"
+  to = "https://queerpathways.org/blog/consent-before-contact"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/finding-a-gay-affirming-therapist-in-philadelphia/*"
+  to = "https://queerpathways.org/blog/finding-a-gay-affirming-therapist-in-philadelphia"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/how-to-say-no-to-family/*"
+  to = "https://queerpathways.org/blog/how-to-say-no-to-family"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/leathers-somatic-scaffolding/*"
+  to = "https://queerpathways.org/blog/leathers-somatic-scaffolding"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/loud-and-heavy-breaking-through-the-numbness/*"
+  to = "https://queerpathways.org/blog/loud-and-heavy-breaking-through-the-numbness"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/radical-acceptance-secure-base-chosen-family/*"
+  to = "https://queerpathways.org/blog/radical-acceptance-secure-base-chosen-family"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/radical-trust-negotiation-as-a-love-language/*"
+  to = "https://queerpathways.org/blog/radical-trust-negotiation-as-a-love-language"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/rule-9-front-loading-the-bullshit-the-adhd-metabolic-guide-to-not-catfishing-yourself/*"
+  to = "https://queerpathways.org/blog/rule-9-front-loading-the-bullshit-the-adhd-metabolic-guide-to-not-catfishing-yourself"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/sensory-scaffolding-the-secret-architecture-of-a-sustainable-queer-life/*"
+  to = "https://queerpathways.org/blog/sensory-scaffolding-the-secret-architecture-of-a-sustainable-queer-life"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/somatic-reset-deep-healing-for-the-queer-body/*"
+  to = "https://queerpathways.org/blog/somatic-reset-deep-healing-for-the-queer-body"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/somatic-reset-for-queer-minds/*"
+  to = "https://queerpathways.org/blog/somatic-reset-for-queer-minds"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/somatic-sovereignty-auditing-the-internal-courtroom-of-power-exchange/*"
+  to = "https://queerpathways.org/blog/somatic-sovereignty-auditing-the-internal-courtroom-of-power-exchange"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/sunday-somatic-reset-radical-acceptance/*"
+  to = "https://queerpathways.org/blog/sunday-somatic-reset-radical-acceptance"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/sunday-somatic-reset-you-are-not-a-broken-machine/*"
+  to = "https://queerpathways.org/blog/sunday-somatic-reset-you-are-not-a-broken-machine"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/the-ambiguity-tax-the-high-price-of-the-unmapped-adhd-mind/*"
+  to = "https://queerpathways.org/blog/the-ambiguity-tax-the-high-price-of-the-unmapped-adhd-mind"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/the-anatomy-of-the-sovereign-centaur-navigating-adhd-with-animal-truth/*"
+  to = "https://queerpathways.org/blog/the-anatomy-of-the-sovereign-centaur-navigating-adhd-with-animal-truth"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/the-architect-of-the-sanctuary-meet-joshua-jonassaint-lcsw/*"
+  to = "https://queerpathways.org/blog/the-architect-of-the-sanctuary-meet-joshua-jonassaint-lcsw"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/the-architecture-of-arousal/*"
+  to = "https://queerpathways.org/blog/the-architecture-of-arousal"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/the-architecture-of-attachment-moving-from-fixer-to-safe-harbor/*"
+  to = "https://queerpathways.org/blog/the-architecture-of-attachment-moving-from-fixer-to-safe-harbor"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/the-centaur-the-architecture-of-integrated-wildness/*"
+  to = "https://queerpathways.org/blog/the-centaur-the-architecture-of-integrated-wildness"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/the-emergency-exit-adhd-capacity-catfishing-and-the-dopamine-trap/*"
+  to = "https://queerpathways.org/blog/the-emergency-exit-adhd-capacity-catfishing-and-the-dopamine-trap"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/the-erotic-architect-decoding-the-what-are-you-into-trap/*"
+  to = "https://queerpathways.org/blog/the-erotic-architect-decoding-the-what-are-you-into-trap"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/the-f-150-body/*"
+  to = "https://queerpathways.org/blog/the-f-150-body"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/the-internal-courtroom-auditing-the-self-policing-mind/*"
+  to = "https://queerpathways.org/blog/the-internal-courtroom-auditing-the-self-policing-mind"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/the-internal-legal-system-a-glossary-for-the-marginalized-heart/*"
+  to = "https://queerpathways.org/blog/the-internal-legal-system-a-glossary-for-the-marginalized-heart"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/the-monopolizing-consumer-unpacking-the-selfish-bottom-archetype/*"
+  to = "https://queerpathways.org/blog/the-monopolizing-consumer-unpacking-the-selfish-bottom-archetype"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/the-queer-pathways-manifesto-our-new-jurisdiction-the-10-statutes-of-sovereignty/*"
+  to = "https://queerpathways.org/blog/the-queer-pathways-manifesto-our-new-jurisdiction-the-10-statutes-of-sovereignty"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/the-second-ring-navigating-the-anatomy-of-the-unmapped/*"
+  to = "https://queerpathways.org/blog/the-second-ring-navigating-the-anatomy-of-the-unmapped"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/the-somatic-tourniquet/*"
+  to = "https://queerpathways.org/blog/the-somatic-tourniquet"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/the-sovereign-body-the-architecture-of-somatic-integration/*"
+  to = "https://queerpathways.org/blog/the-sovereign-body-the-architecture-of-somatic-integration"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/the-tpe-paradox-how-negotiated-surrender-adjourns-the-internal-courtroom/*"
+  to = "https://queerpathways.org/blog/the-tpe-paradox-how-negotiated-surrender-adjourns-the-internal-courtroom"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/the-tuesday-tax-auditing-the-metabolic-cost-of-presence/*"
+  to = "https://queerpathways.org/blog/the-tuesday-tax-auditing-the-metabolic-cost-of-presence"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/the-vulnerability-hangover-auditing-the-crash-of-being-seen/*"
+  to = "https://queerpathways.org/blog/the-vulnerability-hangover-auditing-the-crash-of-being-seen"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/what-happens-to-desire-after-chemsex/*"
+  to = "https://queerpathways.org/blog/what-happens-to-desire-after-chemsex"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/why-adhd-shame-makes-you-freeze/*"
+  to = "https://queerpathways.org/blog/why-adhd-shame-makes-you-freeze"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/why-chaos-feels-like-love/*"
+  to = "https://queerpathways.org/blog/why-chaos-feels-like-love"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/why-good-love-feels-scary/*"
+  to = "https://queerpathways.org/blog/why-good-love-feels-scary"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/why-mindfulness-backfires-for-adhd/*"
+  to = "https://queerpathways.org/blog/why-mindfulness-backfires-for-adhd"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/you-can-be-gifted-and-struggling/*"
+  to = "https://queerpathways.org/blog/you-can-be-gifted-and-struggling"
+  status = 301
+  force = true
+
+# Old posts that moved here under a new name.
+[[redirects]]
+  from = "https://blog.queerpathways.org/rule-9-front-load-the-bullshit/*"
+  to = "https://queerpathways.org/blog/rule-9-front-loading-the-bullshit-the-adhd-metabolic-guide-to-not-catfishing-yourself"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/rule-9-adhd-metabolic-guide/*"
+  to = "https://queerpathways.org/blog/rule-9-front-loading-the-bullshit-the-adhd-metabolic-guide-to-not-catfishing-yourself"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/sunday-somatic-reset-not-a-broken-machine/*"
+  to = "https://queerpathways.org/blog/sunday-somatic-reset-you-are-not-a-broken-machine"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/why-mindfulness-can-backfire-for-the-adhd-brain-and-what-to-do-instead/*"
+  to = "https://queerpathways.org/blog/why-mindfulness-backfires-for-adhd"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/emotional-regulation-bdsm/*"
+  to = "https://queerpathways.org/blog/can-bdsm-really-help-you-heal-the-clinical-truth-about-kink-and-emotional-regulation"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/adhd-101-say-hello-to-the-auditor-rsd/*"
+  to = "https://queerpathways.org/blog/adhd-rsd-the-biological-cost-of-the-auditor"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/adhd-101-say-hello-to-the-auditor-rsd-2/*"
+  to = "https://queerpathways.org/blog/adhd-rsd-the-biological-cost-of-the-auditor"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/the-ultimate-guide-to-somatic-healing-how-to-reset-the-queer-nervous-system-for-deep-healing/*"
+  to = "https://queerpathways.org/blog/somatic-reset-deep-healing-for-the-queer-body"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/internal-courtroom-audit-dismantling-the-internal-prosecutor/*"
+  to = "https://queerpathways.org/blog/the-internal-courtroom-auditing-the-self-policing-mind"
   status = 301
   force = true
 
