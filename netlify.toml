@@ -21,6 +21,112 @@
   to = "/"
   status = 301
 
+# Old pages from earlier versions of this site.
+[[redirects]]
+  from = "/cart"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/contact"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/intake-terminal"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/events"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/friction"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/services-fees"
+  to = "/services"
+  status = 301
+
+[[redirects]]
+  from = "/team"
+  to = "/philosophy"
+  status = 301
+
+[[redirects]]
+  from = "/individual-coaching-session"
+  to = "/coaching"
+  status = 301
+
+[[redirects]]
+  from = "/ica"
+  to = "/coaching"
+  status = 301
+
+[[redirects]]
+  from = "/phipa-addendum"
+  to = "/privacy"
+  status = 301
+
+[[redirects]]
+  from = "/resources/internal-auditor-guide"
+  to = "/resources"
+  status = 301
+
+[[redirects]]
+  from = "/blog/sovereignty"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/blog/architecture"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/blog/advocacy"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/blog/tag/*"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/identifying-kink-affirming-therapy-a-guide-for-clients"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/why-everyone-in-the-2slgbtqi-kink-scene-is-talking-about-aftercare-burnout-right-now"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/why-everyone-in-the-queer-kink-scene-is-talking-about-aftercare-burnout-right-now"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/why-everyone-is-talking-about-consent-fatigue-right-now"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/beyond-the-bars-breaking-the-cycle-of-queer-loneliness-and-disillusionment"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/weaving-a-new-tapestry-a-story-of-vulnerability-and-shame"
+  to = "/blog"
+  status = 301
+
 # Old WordPress blog links (blog.queerpathways.org). These rules only work while
 # blog.queerpathways.org is a domain alias on this Netlify site AND its HTTPS
 # certificate covers that name; otherwise Google gets a certificate error.
@@ -302,6 +408,61 @@
 [[redirects]]
   from = "https://blog.queerpathways.org/you-can-be-gifted-and-struggling/*"
   to = "https://queerpathways.org/blog/you-can-be-gifted-and-struggling"
+  status = 301
+  force = true
+
+# Old posts that moved here under a new name.
+[[redirects]]
+  from = "https://blog.queerpathways.org/rule-9-front-load-the-bullshit/*"
+  to = "https://queerpathways.org/blog/rule-9-front-loading-the-bullshit-the-adhd-metabolic-guide-to-not-catfishing-yourself"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/rule-9-adhd-metabolic-guide/*"
+  to = "https://queerpathways.org/blog/rule-9-front-loading-the-bullshit-the-adhd-metabolic-guide-to-not-catfishing-yourself"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/sunday-somatic-reset-not-a-broken-machine/*"
+  to = "https://queerpathways.org/blog/sunday-somatic-reset-you-are-not-a-broken-machine"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/why-mindfulness-can-backfire-for-the-adhd-brain-and-what-to-do-instead/*"
+  to = "https://queerpathways.org/blog/why-mindfulness-backfires-for-adhd"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/emotional-regulation-bdsm/*"
+  to = "https://queerpathways.org/blog/can-bdsm-really-help-you-heal-the-clinical-truth-about-kink-and-emotional-regulation"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/adhd-101-say-hello-to-the-auditor-rsd/*"
+  to = "https://queerpathways.org/blog/adhd-rsd-the-biological-cost-of-the-auditor"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/adhd-101-say-hello-to-the-auditor-rsd-2/*"
+  to = "https://queerpathways.org/blog/adhd-rsd-the-biological-cost-of-the-auditor"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/the-ultimate-guide-to-somatic-healing-how-to-reset-the-queer-nervous-system-for-deep-healing/*"
+  to = "https://queerpathways.org/blog/somatic-reset-deep-healing-for-the-queer-body"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/internal-courtroom-audit-dismantling-the-internal-prosecutor/*"
+  to = "https://queerpathways.org/blog/the-internal-courtroom-auditing-the-self-policing-mind"
   status = 301
   force = true
 
