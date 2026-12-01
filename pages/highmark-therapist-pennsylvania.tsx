@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { InsurancePlanPage } from '../components/InsurancePlanPage';
 
 const faqs = [
@@ -41,7 +42,13 @@ export default function HighmarkTherapistPage() {
             Queer Pathways is in-network with Highmark Blue Cross Blue Shield in Pennsylvania. You can use your Highmark
             plan for therapy with Joshua Jonassaint, LCSW, an affirming therapist for LGBTQ+ preteens, teens, adults, and couples.
           </p>
-          <p>All sessions are online, so you can join from Pittsburgh, Erie, Harrisburg, Philadelphia, or anywhere in between.</p>
+          <p>
+            All sessions are online, so you can join from{' '}
+            <Link href="/pittsburgh-queer-therapy" className="font-semibold text-[#D3B127] hover:underline">
+              Pittsburgh
+            </Link>
+            , Erie, Harrisburg, Philadelphia, or anywhere in between.
+          </p>
         </>
       }
       planNotes={[
