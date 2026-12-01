@@ -13,6 +13,65 @@ interface ClinicalShellProps {
 const defaultTitle = 'LGBTQ+ & Gay-Affirming Therapist in Philadelphia, PA | Telehealth | Queer Pathways';
 const defaultDescription = 'Affirming online therapy for gay, bi, trans, and queer adults in Philadelphia and across Pennsylvania.';
 
+// Practice details search engines can read (schema.org JSON-LD), on every page that uses this shell.
+// Only facts already shown on the site go here. No street address: the practice is online only.
+// Keep the plans in paymentAccepted in step with the in-network wording on the home page.
+const siteUrl = 'https://queerpathways.org';
+const practiceSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': ['MedicalBusiness', 'ProfessionalService'],
+      '@id': `${siteUrl}/#practice`,
+      name: 'Queer Pathways',
+      url: `${siteUrl}/`,
+      logo: `${siteUrl}/images/217059319_padded_logo.png`,
+      image: `${siteUrl}/images/217059319_padded_logo.png`,
+      description:
+        'Online therapy for LGBTQ+ adults and couples in Philadelphia and across Pennsylvania, with Joshua Jonassaint, LCSW.',
+      email: 'Joshua@QueerPathways.org',
+      areaServed: { '@type': 'State', name: 'Pennsylvania' },
+      medicalSpecialty: 'Psychiatric',
+      availableService: [
+        { '@type': 'MedicalTherapy', name: 'Individual therapy (telehealth)' },
+        { '@type': 'MedicalTherapy', name: 'Couples therapy (telehealth)' },
+      ],
+      knowsAbout: [
+        'LGBTQ+ affirming therapy',
+        'Couples therapy',
+        'ADHD and autism',
+        'Substance use',
+        'Dialectical Behavior Therapy (DBT)',
+        'Emotionally Focused Therapy (EFT)',
+      ],
+      paymentAccepted: 'Aetna, Highmark Blue Cross Blue Shield, out-of-network superbills, Thrizer',
+      priceRange: '$150 to $225',
+      founder: { '@id': `${siteUrl}/#joshua` },
+      potentialAction: {
+        '@type': 'ReserveAction',
+        name: 'Book your first session',
+        target: 'https://www.therapyportal.com/p/queercharts/',
+      },
+    },
+    {
+      '@type': 'Person',
+      '@id': `${siteUrl}/#joshua`,
+      name: 'Joshua Jonassaint',
+      honorificSuffix: 'LCSW',
+      jobTitle: 'Licensed Clinical Social Worker',
+      url: `${siteUrl}/philosophy`,
+      worksFor: { '@id': `${siteUrl}/#practice` },
+      hasCredential: {
+        '@type': 'EducationalOccupationalCredential',
+        credentialCategory: 'license',
+        name: 'Licensed Clinical Social Worker, Pennsylvania',
+        identifier: 'CW023073',
+      },
+    },
+  ],
+};
+const practiceSchemaJson = JSON.stringify(practiceSchema).replace(/</g, '\\u003c');
+
 export function ClinicalShell({
   title = defaultTitle,
   description = defaultDescription,
@@ -32,6 +91,7 @@ export function ClinicalShell({
         <title>{documentTitle}</title>
         <meta name="description" content={description} />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <script key="practice-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: practiceSchemaJson }} />
       </Head>
 
       <a

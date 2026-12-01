@@ -76,7 +76,7 @@ export default function BlogPostPage({ post }: BlogPostProps) {
           <p className="mb-6 text-sm text-[#C0BFBC]">
             Looking for an LGBTQ+ affirming therapist in Philadelphia or anywhere in Pennsylvania? Individual and couples sessions are available by secure telehealth.
           </p>
-          <a href="/#therapy-notes-widget" className="btn-somatic-primary">Adjourn the Courtroom, Book Your Intake Assessment</a>
+          <a href="/#therapy-notes-widget" className="btn-somatic-primary">Book Your First Session</a>
         </aside>
 
         <p className="mt-10 text-center text-xs text-[#C0BFBC]/70">This post is educational and reflection-oriented. It does not replace individualized care.</p>

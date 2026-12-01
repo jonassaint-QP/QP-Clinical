@@ -51,7 +51,7 @@ export default function LandingPage() {
               onClick={scrollToBookingWidget}
               className="inline-block border-0 bg-[#D3B127] px-8 py-4 text-lg font-bold text-[#020501] shadow-lg transition-all duration-200 hover:bg-[#CBB26A] hover:shadow-[0_0_16px_rgba(203,178,106,0.4)]"
             >
-              Adjourn the Courtroom, Book Your Intake Assessment
+              Book Your First Session
             </button>
           </div>
 
@@ -117,7 +117,7 @@ export default function LandingPage() {
               Hard cap of 7 specialist slots across Pennsylvania.
             </p>
             <p className="text-center text-sm text-[#CCDEE0]">
-              7-Day Safety Net Active — initial consultation pathways are offered within seven business days of inquiry, subject to jurisdiction and clinical fit.
+              You will hear back within 7 business days of reaching out. We check that you are in Pennsylvania and that we are a good fit for you.
             </p>
           </section>
 
@@ -125,14 +125,14 @@ export default function LandingPage() {
           <section id="therapy-notes-widget" className="mt-16 scroll-mt-24 border-t border-[#3E6830] pt-12">
             <div className="text-center">
               <h2 className="mb-4 text-3xl font-bold text-[#CBB26A]">
-                Ready to Adjourn Your Internal Courtroom?
+                Ready to Get Started?
               </h2>
               <p className="mb-8 text-[#C0BFBC]">
-                Initiate your intake assessment below. All client inquiries honor our 7-Day Safety Net guarantee across Pennsylvania. To preserve practice sovereignty and telehealth safety, zero physical practice addresses are recorded or displayed.
+                Book your first session below. All sessions are online, and you need to be in Pennsylvania during each one. You will hear back within 7 business days.
               </p>
               <div className="border border-[#3E6830] bg-[#153009] px-6 py-10 shadow-2xl">
                 <p className="mb-6 text-sm leading-relaxed text-[#CCDEE0]">
-                  Continue to TherapyPortal to request your intake assessment in the secure clinical environment.
+                  Our secure client portal, TherapyPortal, opens in a new tab. Request your first session there.
                 </p>
                 <a
                   href="https://www.therapyportal.com/p/queercharts/"
