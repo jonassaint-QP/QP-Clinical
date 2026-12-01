@@ -19,7 +19,7 @@ const faqs = [
   {
     question: 'I have an Aetna Medicare or Aetna Better Health plan. Can I use it?',
     answer:
-      'Some Aetna plans, like Medicare plans and Aetna Better Health (Medicaid), use separate networks. Ask us before you book, and we will tell you if we can take your plan.',
+      'Not at this time. Aetna Medicare plans and Aetna Better Health (Medicaid) use separate networks, and we are not in-network with them right now.',
   },
   {
     question: 'What if my Aetna plan is from another state?',
@@ -51,8 +51,8 @@ export default function AetnaTherapistPage() {
             <>
               <p>We are in-network with Aetna for Pennsylvania clients.</p>
               <p>
-                Some Aetna plans, like Medicare plans and Aetna Better Health (Medicaid), use separate networks. If you
-                have one of those, ask us before you book.
+                Aetna Medicare plans and Aetna Better Health (Medicaid) use separate networks. We are not in-network with
+                those plans at this time.
               </p>
             </>
           ),
