@@ -33,13 +33,13 @@ export default function HighmarkTherapistPage() {
     <InsurancePlanPage
       planName="Highmark"
       title="LGBTQ+ Therapist Who Takes Highmark BCBS in Pennsylvania | Telehealth"
-      description="Online therapy with Joshua Jonassaint, LCSW, in-network with Highmark Blue Cross Blue Shield in Pennsylvania. Individual and couples therapy for LGBTQ+ adults anywhere in PA."
+      description="Online therapy with Joshua Jonassaint, LCSW, in-network with Highmark Blue Cross Blue Shield in Pennsylvania. Individual and couples therapy for LGBTQ+ preteens, teens, and adults anywhere in PA."
       heading="LGBTQ+ Therapy That Takes Highmark Blue Cross Blue Shield, Anywhere in Pennsylvania"
       intro={
         <>
           <p>
             Queer Pathways is in-network with Highmark Blue Cross Blue Shield in Pennsylvania. You can use your Highmark
-            plan for therapy with Joshua Jonassaint, LCSW, an affirming therapist for LGBTQ+ adults and couples.
+            plan for therapy with Joshua Jonassaint, LCSW, an affirming therapist for LGBTQ+ preteens, teens, adults, and couples.
           </p>
           <p>All sessions are online, so you can join from Pittsburgh, Erie, Harrisburg, Philadelphia, or anywhere in between.</p>
         </>

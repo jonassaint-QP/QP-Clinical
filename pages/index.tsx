@@ -15,7 +15,7 @@ export default function LandingPage() {
   return (
     <ClinicalShell
       title="LGBTQ+ & Gay-Affirming Therapist in Philadelphia, PA | Telehealth | Queer Pathways"
-      description="Affirming online therapy for gay, bi, trans, and queer adults in Philadelphia and across Pennsylvania. Individual and couples therapy with Joshua Jonassaint, LCSW."
+      description="Affirming online therapy for gay, bi, trans, and queer preteens, teens, and adults in Philadelphia and across Pennsylvania. Individual and couples therapy with Joshua Jonassaint, LCSW."
     >
         <div className="mx-auto max-w-5xl px-4 py-16 text-center">
           <div className="mb-6 flex justify-center">
@@ -85,6 +85,7 @@ export default function LandingPage() {
             </h2>
             <p className="mb-2 text-center text-xs text-[#CCDEE0]">Rates locked through March 30, 2027</p>
             <p className="mb-6 text-center text-sm font-semibold text-[#CBB26A]">In-network with <Link href="/aetna-therapist-pennsylvania" className="underline hover:text-[#D3B127]">Aetna</Link> and <Link href="/highmark-therapist-pennsylvania" className="underline hover:text-[#D3B127]">Highmark Blue Cross Blue Shield</Link> in Pennsylvania. Out-of-network? Thrizer handles your reimbursement, or we provide superbills.</p>
+            <p className="mb-6 -mt-4 text-center text-xs text-[#CCDEE0]">Sliding scale available. Just ask when you reach out.</p>
             <div className="grid gap-4 sm:grid-cols-2">
               <div className="border border-[#3E6830] bg-[#0A1D08] p-6 text-center">
                 <h3 className="font-bold text-[#CBB26A]">Intake Assessment</h3>
