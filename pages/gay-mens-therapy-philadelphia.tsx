@@ -42,7 +42,7 @@ const faqs = [
   {
     question: 'Do you take insurance?',
     answer:
-      'Queer Pathways is in-network with Aetna and Highmark Blue Cross Blue Shield in Pennsylvania. For other plans, Thrizer handles out-of-network reimbursement, or we provide superbills you can submit yourself.',
+      'Queer Pathways is in-network with Aetna and Highmark Blue Cross Blue Shield in Pennsylvania. For other plans, Thrizer handles out-of-network reimbursement, or we send a superbill to your insurance for you.',
   },
   {
     question: 'Is this only for gay men?',
@@ -129,7 +129,7 @@ export default function GayMensTherapyPage() {
 
         <aside className="mt-12 border-t border-[#3E6830] pt-10 text-center">
           <p className="mb-6 text-sm text-[#C0BFBC]">
-            Hard cap of 7 specialist slots across Pennsylvania. Initial consultation pathways are offered within seven business days of inquiry, subject to jurisdiction and clinical fit.
+            Hard cap of 7 specialist slots across Pennsylvania. You will hear back within 7 business days of reaching out.
           </p>
           <a href="/#therapy-notes-widget" className="btn-somatic-primary">
             Book Your First Session

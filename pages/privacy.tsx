@@ -49,7 +49,7 @@ export default function PrivacyPage() {
           ),
         },
         { title: 'Website Data', body: <p>Routine hosting logs may process technical information needed for security and delivery. Do not place sensitive clinical details in general website fields.</p> },
-        { title: 'Out-of-Network Reimbursement', body: <p>For out-of-network PPO insurance plans in Pennsylvania, we issue itemized superbills and insurance-ready invoices directly upon payment, enabling self-submission for out-of-network reimbursement.</p> },
+        { title: 'Out-of-Network Reimbursement', body: <p>For out-of-network PPO insurance plans in Pennsylvania, we issue itemized superbills and insurance-ready invoices directly upon payment, and Queer Pathways submits the superbill to your insurance on your behalf for out-of-network reimbursement.</p> },
         {
           title: 'Privacy Requests',
           body: (

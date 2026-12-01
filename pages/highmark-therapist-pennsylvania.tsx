@@ -1,0 +1,76 @@
+import { InsurancePlanPage } from '../components/InsurancePlanPage';
+
+const faqs = [
+  {
+    question: 'Do you take Highmark Blue Cross Blue Shield?',
+    answer:
+      'Yes. Queer Pathways is in-network with Highmark Blue Cross Blue Shield in Pennsylvania. Your Highmark plan can be used for your first session, individual therapy, and couples therapy when your plan covers it.',
+  },
+  {
+    question: 'My card says Independence Blue Cross. Is that the same as Highmark?',
+    answer:
+      'No. Independence Blue Cross (IBX) is a different company, and most Blue Cross cards in Philadelphia and its suburbs are from IBX. We are not in-network with IBX right now. If your IBX plan has out-of-network benefits, you can still use Thrizer or a superbill.',
+  },
+  {
+    question: 'Do I need to live near Pittsburgh or Philadelphia?',
+    answer:
+      'No. All sessions are online, so you can be anywhere in Pennsylvania. You need to be in Pennsylvania during each session.',
+  },
+  {
+    question: 'Does Highmark cover couples therapy?',
+    answer:
+      'It depends on your plan. Many plans only cover couples sessions when the work is tied to one partner\'s diagnosis. Ask Highmark if family or couples therapy is covered, and we will go over it with you before you start.',
+  },
+  {
+    question: 'What if my Blue Cross plan is from another state?',
+    answer:
+      'Call the member number on your card and ask if you can see a Highmark in-network provider in Pennsylvania by telehealth. You need to be in Pennsylvania during each session.',
+  },
+];
+
+export default function HighmarkTherapistPage() {
+  return (
+    <InsurancePlanPage
+      planName="Highmark"
+      title="LGBTQ+ Therapist Who Takes Highmark BCBS in Pennsylvania | Telehealth"
+      description="Online therapy with Joshua Jonassaint, LCSW, in-network with Highmark Blue Cross Blue Shield in Pennsylvania. Individual and couples therapy for LGBTQ+ adults anywhere in PA."
+      heading="LGBTQ+ Therapy That Takes Highmark Blue Cross Blue Shield, Anywhere in Pennsylvania"
+      intro={
+        <>
+          <p>
+            Queer Pathways is in-network with Highmark Blue Cross Blue Shield in Pennsylvania. You can use your Highmark
+            plan for therapy with Joshua Jonassaint, LCSW, an affirming therapist for LGBTQ+ adults and couples.
+          </p>
+          <p>All sessions are online, so you can join from Pittsburgh, Erie, Harrisburg, Philadelphia, or anywhere in between.</p>
+        </>
+      }
+      planNotes={[
+        {
+          title: 'Highmark or Independence Blue Cross?',
+          body: (
+            <>
+              <p>
+                Look at the front of your card. In Philadelphia and its suburbs, most Blue Cross cards are from{' '}
+                <strong className="text-[#CBB26A]">Independence Blue Cross (IBX)</strong>, which is a different company.
+              </p>
+              <p>
+                We are in-network with Highmark, not IBX. If you have IBX, you may still be able to use out-of-network
+                benefits through Thrizer or a superbill (see below).
+              </p>
+            </>
+          ),
+        },
+        {
+          title: 'Checking Your Coverage',
+          body: (
+            <>
+              <p>Have your Highmark member ID card ready when you book.</p>
+              <p>If your Blue Cross plan is from another state, call the number on your card to ask how it works in Pennsylvania.</p>
+            </>
+          ),
+        },
+      ]}
+      faqs={faqs}
+    />
+  );
+}
