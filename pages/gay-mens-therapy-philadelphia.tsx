@@ -42,7 +42,7 @@ const faqs = [
   {
     question: 'Do you take insurance?',
     answer:
-      'Queer Pathways is in-network with Aetna and Highmark Blue Cross Blue Shield in Pennsylvania. For other plans, Thrizer handles out-of-network reimbursement, or we provide superbills you can submit yourself.',
+      'Queer Pathways is in-network with Aetna and Highmark Blue Cross Blue Shield in Pennsylvania. For other plans, Thrizer handles out-of-network reimbursement, or we send a superbill to your insurance for you.',
   },
   {
     question: 'Is this only for gay men?',

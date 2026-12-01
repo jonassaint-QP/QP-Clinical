@@ -142,8 +142,8 @@ export function InsurancePlanPage({ planName, title, description, heading, intro
             <h2 className="mb-3 text-xl font-bold text-[#CBB26A]">What Is a Superbill?</h2>
             <div className="space-y-3 text-sm leading-relaxed text-[#C0BFBC]">
               <p>
-                A superbill is a detailed receipt with the codes your insurance needs. You pay the full rate, then send the
-                superbill to your insurance yourself.
+                A superbill is a detailed receipt with the codes your insurance needs. You pay the full rate, then Queer
+                Pathways sends the superbill to your insurance for you.
               </p>
               <p>If your plan has out-of-network benefits, your insurance pays you back its share.</p>
             </div>
