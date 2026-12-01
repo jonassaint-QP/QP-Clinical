@@ -37,7 +37,7 @@ const faqs = [
   {
     question: 'Do you only see clients in Philadelphia?',
     answer:
-      'No. All sessions are by secure telehealth, so any adult physically located in Pennsylvania during the session can work with Queer Pathways, from Philly and the surrounding counties to Pittsburgh.',
+      'No. All sessions are by secure telehealth, so anyone physically located in Pennsylvania during the session can work with Queer Pathways, from Philly and the surrounding counties to Pittsburgh.',
   },
   {
     question: 'Do you take insurance?',
