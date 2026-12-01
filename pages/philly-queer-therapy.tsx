@@ -1,18 +1,88 @@
 import Link from 'next/link';
-import { InteriorPage } from '../components/InteriorPage';
+import { CityTherapyPage, linkClass } from '../components/CityTherapyPage';
 
 export default function PhillyQueerTherapyPage() {
   return (
-    <InteriorPage
-      title="LGBTQ+ Therapist in Philadelphia & Across Pennsylvania"
-      description="Gay-affirming, LGBTQ+ telehealth therapy for preteens, teens, and adults in Philadelphia and anywhere in Pennsylvania. Individual and couples sessions with Joshua Jonassaint, LCSW. In-network with Aetna and Highmark BCBS."
-      eyebrow="Pennsylvania • LCSW CW023073"
-      introduction="Queer and gay-affirming telehealth for preteens, teens, and adults in Philadelphia, the surrounding counties, and across Pennsylvania navigating executive burnout, RSD, gender story integration, and relational complexity."
-      sections={[
-        { title: 'Philadelphia & Pennsylvania Scope', body: <p>Clinical services are available by encrypted telehealth to eligible clients physically located in Pennsylvania at the time of care, whether you are in Center City, the Gayborhood, South Philly, West Philly, Fishtown, the Main Line, Delaware, Bucks, or Montgomery County, or anywhere else in the state.</p> },
-        { title: 'Specialist Pathways', body: <p>Care includes individual therapy for gay, bi, trans, and queer preteens, teens, and adults, couples and relationship therapy, intake assessment, and somatic scaffolding tailored to executive and sensory load. Gay, bi, or queer man? See <Link href="/gay-mens-therapy-philadelphia" className="font-semibold text-[#D3B127] hover:underline">therapy for gay, bi &amp; queer men in Philadelphia</Link>.</p> },
+    <CityTherapyPage
+      title="LGBTQ+ Therapist in Pennsylvania | Philadelphia & Statewide Telehealth"
+      description="Affirming online therapy for LGBTQ+ preteens, teens, adults, and couples anywhere in Pennsylvania, from Philadelphia to Pittsburgh, with Joshua Jonassaint, LCSW. In-network with Aetna and Highmark Blue Cross Blue Shield."
+      eyebrow="Statewide • Pennsylvania • LCSW CW023073 • Telehealth"
+      heading="LGBTQ+ Therapy Anywhere in Pennsylvania"
+      intro={
+        <>
+          <p>
+            Queer Pathways offers affirming therapy for LGBTQ+ preteens, teens, adults, and couples. Sessions are with
+            Joshua Jonassaint, LCSW, and they all happen online, so you can join from anywhere in the state.
+          </p>
+          <p>
+            We are in-network with <strong className="text-[#CBB26A]">Aetna</strong> and{' '}
+            <strong className="text-[#CBB26A]">Highmark Blue Cross Blue Shield</strong>.
+          </p>
+        </>
+      }
+      extraReasons={[
+        {
+          title: 'Gay, Bi & Queer Men',
+          body: (
+            <>
+              Shame, dating apps, chemsex, kink, and open relationships, with no explaining. See{' '}
+              <Link href="/gay-mens-therapy-philadelphia" className={linkClass}>
+                therapy for gay, bi &amp; queer men in Philadelphia
+              </Link>
+              .
+            </>
+          ),
+        },
       ]}
-      note="In-network with Aetna and Highmark Blue Cross Blue Shield in Pennsylvania; out-of-network plans are supported through Thrizer or superbills. Sliding scale available. Clinical availability depends on fit, licensure scope, and the Pennsylvania capacity limit."
+      areaHeading="Online, Anywhere in Pennsylvania"
+      areaText={
+        <>
+          <p className="mb-3">
+            Philadelphia and the suburbs, including Center City, the Gayborhood, South Philly, West Philly, Fishtown, the
+            Main Line, and Delaware, Bucks, and Montgomery County. Pittsburgh and western PA. Harrisburg, Lancaster, York,
+            Reading, Allentown and the Lehigh Valley, Scranton and Wilkes-Barre, State College, and Erie.
+          </p>
+          <p>
+            Wherever you are, you meet by video from a private space. No commute and no waiting room. You just need to be in
+            Pennsylvania during each session. In western PA? See{' '}
+            <Link href="/pittsburgh-queer-therapy" className={linkClass}>
+              therapy in Pittsburgh
+            </Link>
+            .
+          </p>
+        </>
+      }
+      insuranceText={
+        <>
+          <p>
+            <strong className="text-[#CBB26A]">Have Blue Cross?</strong> Check the front of your card. Most Blue Cross cards
+            in the Philadelphia area are from Independence Blue Cross (IBX). We are in-network with Highmark, not IBX, right now.
+          </p>
+          <p>
+            See what to ask your plan on the{' '}
+            <Link href="/aetna-therapist-pennsylvania" className={linkClass}>
+              Aetna page
+            </Link>{' '}
+            or the{' '}
+            <Link href="/highmark-therapist-pennsylvania" className={linkClass}>
+              Highmark page
+            </Link>
+            . Out-of-network, including IBX? Thrizer can handle it, or we send a superbill to your insurance for you.
+          </p>
+        </>
+      }
+      faqs={[
+        {
+          question: 'Do you have an office?',
+          answer:
+            'No. All sessions are online by secure video, so you can join from home, work, or anywhere private in Pennsylvania. You need to be in Pennsylvania during each session.',
+        },
+        {
+          question: 'Do you take Independence Blue Cross (IBX)?',
+          answer:
+            'Not right now. We are in-network with Aetna and Highmark Blue Cross Blue Shield. If your IBX plan has out-of-network benefits, Thrizer can handle it, or we send a superbill to your insurance for you.',
+        },
+      ]}
     />
   );
 }

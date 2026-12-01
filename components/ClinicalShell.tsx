@@ -116,7 +116,7 @@ export function ClinicalShell({
           </Link>
           <nav aria-label="Primary navigation" className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm font-medium">
             <Link href="/services" className={navigationClass('/services')} aria-current={router.pathname === '/services' ? 'page' : undefined}>Services</Link>
-            <Link href="/philly-queer-therapy" className={navigationClass('/philly-queer-therapy')} aria-current={router.pathname === '/philly-queer-therapy' ? 'page' : undefined}>Philadelphia</Link>
+            <Link href="/philly-queer-therapy" className={navigationClass('/philly-queer-therapy')} aria-current={router.pathname === '/philly-queer-therapy' ? 'page' : undefined}>Pennsylvania</Link>
             <Link href="/philosophy" className={navigationClass('/philosophy')} aria-current={router.pathname === '/philosophy' ? 'page' : undefined}>Philosophy</Link>
             <Link href="/coaching" className={navigationClass('/coaching')} aria-current={router.pathname === '/coaching' ? 'page' : undefined}>Coaching</Link>
             <Link href="/consultation" className={navigationClass('/consultation')} aria-current={router.pathname === '/consultation' ? 'page' : undefined}>Supervision</Link>
@@ -143,6 +143,12 @@ export function ClinicalShell({
               Queer Pathways Telehealth • Pennsylvania (CW023073)
             </Link>
           </p>
+          <nav aria-label="Therapy by location and insurance" className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-[#CCDEE0]">
+            <Link href="/philly-queer-therapy" className="hover:underline">Pennsylvania &amp; Philadelphia</Link>
+            <Link href="/pittsburgh-queer-therapy" className="hover:underline">Pittsburgh</Link>
+            <Link href="/aetna-therapist-pennsylvania" className="hover:underline">Aetna</Link>
+            <Link href="/highmark-therapist-pennsylvania" className="hover:underline">Highmark</Link>
+          </nav>
           <nav aria-label="Legal" className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-[#CBB26A]">
             <Link href="/terms" className="hover:underline">Terms of Service</Link>
             <Link href="/privacy" className="hover:underline">Notice of Privacy Practices</Link>
