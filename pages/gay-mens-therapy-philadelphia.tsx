@@ -129,7 +129,7 @@ export default function GayMensTherapyPage() {
 
         <aside className="mt-12 border-t border-[#3E6830] pt-10 text-center">
           <p className="mb-6 text-sm text-[#C0BFBC]">
-            Hard cap of 7 specialist slots across Pennsylvania. Initial consultation pathways are offered within seven business days of inquiry, subject to jurisdiction and clinical fit.
+            Hard cap of 7 specialist slots across Pennsylvania. You will hear back within 7 business days of reaching out.
           </p>
           <a href="/#therapy-notes-widget" className="btn-somatic-primary">
             Book Your First Session

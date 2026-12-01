@@ -1,6 +1,7 @@
 // pages/index.tsx
 import React from 'react';
 import Image from 'next/image';
+import Link from 'next/link';
 import { ClinicalShell } from '../components/ClinicalShell';
 
 export default function LandingPage() {
@@ -83,7 +84,7 @@ export default function LandingPage() {
               DIGNITY INVESTMENT PRICING
             </h2>
             <p className="mb-2 text-center text-xs text-[#CCDEE0]">Rates locked through March 30, 2027</p>
-            <p className="mb-6 text-center text-sm font-semibold text-[#CBB26A]">In-network with Aetna and Highmark Blue Cross Blue Shield in Pennsylvania. Out-of-network? Thrizer handles your reimbursement, or we provide superbills.</p>
+            <p className="mb-6 text-center text-sm font-semibold text-[#CBB26A]">In-network with <Link href="/aetna-therapist-pennsylvania" className="underline hover:text-[#D3B127]">Aetna</Link> and <Link href="/highmark-therapist-pennsylvania" className="underline hover:text-[#D3B127]">Highmark Blue Cross Blue Shield</Link> in Pennsylvania. Out-of-network? Thrizer handles your reimbursement, or we provide superbills.</p>
             <div className="grid gap-4 sm:grid-cols-2">
               <div className="border border-[#3E6830] bg-[#0A1D08] p-6 text-center">
                 <h3 className="font-bold text-[#CBB26A]">Intake Assessment</h3>
