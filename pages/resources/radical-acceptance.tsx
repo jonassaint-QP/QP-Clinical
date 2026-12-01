@@ -66,7 +66,7 @@ export default function RadicalAcceptancePage({ book, reading }: RadicalAcceptan
           <p className="mb-6 text-sm text-[#C0BFBC]">
             If something here hit close to home, you don&apos;t have to untangle it alone. Individual and couples therapy is available by secure telehealth across Pennsylvania.
           </p>
-          <a href="/#therapy-notes-widget" className="btn-somatic-primary">Adjourn the Courtroom, Book Your Intake Assessment</a>
+          <a href="/#therapy-notes-widget" className="btn-somatic-primary">Book Your First Session</a>
         </aside>
 
         <p className="mt-10 text-center text-xs text-[#C0BFBC]/70">
