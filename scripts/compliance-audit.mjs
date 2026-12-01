@@ -125,7 +125,7 @@ for (const required of [
 
 const requiredPageContent = new Map([
   ['pages/philosophy.tsx', ["WE DON'T BELIEVE IN BROKEN", 'The Double-Outsider Framework', 'The Internal Courtroom', 'The Ambiguity Tax', 'What We Offer Instead']],
-  ['pages/services.tsx', ['THREE PATHWAYS. ONE RADICAL PREMISE.', 'Specialist Scaffolding', 'Relational Sovereignty', 'Gender Story Prep', 'DIGNITY INVESTMENT PRICING', 'Direct superbill and invoice generation for client self-submission.']],
+  ['pages/services.tsx', ['THREE PATHWAYS. ONE RADICAL PREMISE.', 'Specialist Scaffolding', 'Relational Sovereignty', 'Gender Story Prep', 'DIGNITY INVESTMENT PRICING', 'Superbills and invoices are generated directly, and Queer Pathways submits superbills to your insurance on your behalf.']],
   ['pages/consultation.tsx', ['SUPERVISION: INDIVIDUAL CONSULTATION', 'The Focus', 'Format & Investment', '$75 USD per session', 'Joshua@QueerPathways.org']],
   ['pages/resources/library.tsx', ['Latest from the blog', 'Read the latest article', 'href="/blog"']],
   ['pages/coaching.tsx', ['The Internal Courtroom Audit Masterclass', 'Not therapy, and not a clinical service.', 'No insurance, and no superbills.', 'Clinical care is Pennsylvania-only.', 'Schedule a masterclass consultation']],

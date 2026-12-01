@@ -31,7 +31,7 @@ export default function TermsPage() {
         },
         {
           title: '4. Out-of-Network Reimbursement',
-          body: <p>For out-of-network PPO insurance plans in Pennsylvania, we issue itemized superbills and insurance-ready invoices directly upon payment, enabling seamless self-submission for out-of-network reimbursement.</p>,
+          body: <p>For out-of-network PPO insurance plans in Pennsylvania, we issue itemized superbills and insurance-ready invoices directly upon payment, and Queer Pathways submits the superbill to your insurance on your behalf for out-of-network reimbursement.</p>,
         },
         {
           title: 'Records & Retention',

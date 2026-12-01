@@ -54,7 +54,7 @@ export default function ServicesPage() {
             ))}
           </div>
           <div className="mt-8 space-y-2 border-t border-[#3E6830] pt-6 text-xs text-[#C0BFBC]">
-            <p><strong className="text-[#CBB26A]">Insurance & Coverage:</strong> Direct superbill and invoice generation for client self-submission. In Pennsylvania, active in-network care is maintained with <Link href="/aetna-therapist-pennsylvania" className="underline hover:text-[#D3B127]">Aetna</Link> and <Link href="/highmark-therapist-pennsylvania" className="underline hover:text-[#D3B127]">Highmark BCBS</Link> via TherapyNotes. For other PPO plans, Thrizer handles out-of-network reimbursement so you don&apos;t have to file claims yourself.</p>
+            <p><strong className="text-[#CBB26A]">Insurance & Coverage:</strong> Superbills and invoices are generated directly, and Queer Pathways submits superbills to your insurance on your behalf. In Pennsylvania, active in-network care is maintained with <Link href="/aetna-therapist-pennsylvania" className="underline hover:text-[#D3B127]">Aetna</Link> and <Link href="/highmark-therapist-pennsylvania" className="underline hover:text-[#D3B127]">Highmark BCBS</Link> via TherapyNotes. For other PPO plans, Thrizer handles out-of-network reimbursement so you don&apos;t have to file claims yourself.</p>
           </div>
         </section>
 
