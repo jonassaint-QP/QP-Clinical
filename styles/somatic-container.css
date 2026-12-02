@@ -121,3 +121,10 @@ a:focus-visible {
   padding: 1rem 1.25rem;
 }
 .blog-prose hr { border: 0; border-top: 1px solid var(--border-grindstone); margin: 2.5rem 0; }
+.blog-prose .podcast-player {
+  border-left: 4px solid var(--beacon-somatic-gold);
+  background-color: var(--bg-forest-accent);
+  padding: 1rem 1.25rem;
+}
+.blog-prose .podcast-player figcaption { font-size: 0.95rem; line-height: 1.6; margin-bottom: 0.75rem; }
+.blog-prose .podcast-player audio { display: block; width: 100%; }
