@@ -149,7 +149,25 @@ export function ClinicalShell({
             <Link href="/aetna-therapist-pennsylvania" className="hover:underline">Aetna</Link>
             <Link href="/highmark-therapist-pennsylvania" className="hover:underline">Highmark</Link>
           </nav>
-          <nav aria-label="Legal" className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-[#CBB26A]">
+          {/* Psychology.com Verified Therapist badge (dark version: its dark chip and gold accents match the footer). Links to Joshua's profile. */}
+          <p className="flex justify-center pt-1">
+            <a
+              href="https://psychology.com/therapist/profile/joshua-jonassaint"
+              target="_blank"
+              rel="noopener"
+              className="inline-block rounded-[13px] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#CBB26A]"
+            >
+              <img
+                src="https://psychology.com/assets/badges/verified-dark.svg"
+                alt="Verified Therapist on Psychology.com"
+                width={220}
+                height={56}
+                loading="lazy"
+                decoding="async"
+              />
+            </a>
+          </p>
+          <nav aria-label="Legal"className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-[#CBB26A]">
             <Link href="/terms" className="hover:underline">Terms of Service</Link>
             <Link href="/privacy" className="hover:underline">Notice of Privacy Practices</Link>
             <Link href="/gfe" className="hover:underline">Good Faith Estimate</Link>
