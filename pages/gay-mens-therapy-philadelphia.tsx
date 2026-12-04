@@ -6,7 +6,7 @@ const pageTitle = 'Therapy for Gay, Bi & Queer Men in Philadelphia, PA | Telehea
 const pageDescription =
   'Affirming online therapy for gay, bi, and queer men in Philadelphia and across Pennsylvania. Shame, dating, chemsex, kink, open relationships, ADHD, and couples work with Joshua Jonassaint, LCSW. In-network with Aetna and Highmark BCBS.';
 
-const reasons = [
+const reasons: { title: string; body: string; link?: { href: string; label: string } }[] = [
   {
     title: 'Shame That Learned to Look Like Fine',
     body: 'Growing up gay or bi often means learning to watch yourself from the outside. Years later it shows up as perfectionism, people-pleasing, or a quiet sense that you are performing your own life. We work on that directly, without asking you to edit yourself.',
@@ -17,7 +17,8 @@ const reasons = [
   },
   {
     title: 'Chemsex, Substances & Desire',
-    body: 'Judgment-free support for men whose sex life and substance use have become tangled together, including what happens to desire and intimacy when you change the pattern.',
+    body: 'Judgment-free support for men whose sex life and substance use have become tangled together, including what happens to desire and intimacy when you change the pattern. Start with the free chemsex and recovery podcast series.',
+    link: { href: '/chemsex-recovery', label: 'Listen to the chemsex and recovery series' },
   },
   {
     title: 'Kink, Leather & Open Relationships',
@@ -89,6 +90,11 @@ export default function GayMensTherapyPage() {
             <section key={reason.title} className="somatic-card">
               <h3 className="mb-3 text-xl font-bold text-[#CBB26A]">{reason.title}</h3>
               <p className="text-sm leading-relaxed text-[#C0BFBC]">{reason.body}</p>
+              {reason.link ? (
+                <Link href={reason.link.href} className="mt-3 inline-block text-sm font-semibold text-[#D3B127] hover:underline">
+                  {reason.link.label}
+                </Link>
+              ) : null}
             </section>
           ))}
         </div>
