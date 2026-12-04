@@ -127,6 +127,43 @@
   to = "/blog"
   status = 301
 
+# More old pages from earlier versions of this site that Google still crawls
+# (Search Console, Dec 2026).
+[[redirects]]
+  from = "/practices-and-tools-beginning-to-weave-new-threads"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/blog/why-everyone-is-talking-about-bdsm-aftercare-right-now-and-what-it-means-for-your-relationship"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/understanding-the-weight-of-the-world-an-introduction-to-minority-stress"
+  to = "/blog"
+  status = 301
+
+[[redirects]]
+  from = "/the-blueprint-of-connection-uncovering-your-attachment-style"
+  to = "/blog/the-architecture-of-attachment-moving-from-fixer-to-safe-harbor"
+  status = 301
+
+[[redirects]]
+  from = "/acoustic-ecology"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/home-telehealth-therapy-uhlagozovjylabduy79l3"
+  to = "/"
+  status = 301
+
+[[redirects]]
+  from = "/thrizer-guide.html"
+  to = "/services"
+  status = 301
+
 # Old WordPress blog links (blog.queerpathways.org). These rules only work while
 # blog.queerpathways.org is a domain alias on this Netlify site AND its HTTPS
 # certificate covers that name; otherwise Google gets a certificate error.
@@ -463,6 +500,140 @@
 [[redirects]]
   from = "https://blog.queerpathways.org/internal-courtroom-audit-dismantling-the-internal-prosecutor/*"
   to = "https://queerpathways.org/blog/the-internal-courtroom-auditing-the-self-policing-mind"
+  status = 301
+  force = true
+
+# Old blog posts that Google still crawls (Search Console, Dec 2026), sent to the
+# closest page on this site instead of the blog's main page.
+[[redirects]]
+  from = "https://blog.queerpathways.org/radical-acceptance/*"
+  to = "https://queerpathways.org/resources/radical-acceptance"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/radical-acceptance-note/*"
+  to = "https://queerpathways.org/blog/sunday-somatic-reset-radical-acceptance"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/sunday-somatic-reset-radical-acceptance-note-2/*"
+  to = "https://queerpathways.org/blog/sunday-somatic-reset-radical-acceptance"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/sunday-somatic-reset-radical-acceptance-the-better-captain-and-the-architecture-of-deep-healing/*"
+  to = "https://queerpathways.org/blog/sunday-somatic-reset-radical-acceptance"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/pathways-to-presence/*"
+  to = "https://queerpathways.org/book"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/pathway-to-presence/*"
+  to = "https://queerpathways.org/book"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/pathways-to-presence-chapter-1-part-3-the-floor-the-prayer/*"
+  to = "https://queerpathways.org/book/noise-part-3"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/pathways-to-presence-chapter-1-part-4-the-pivot-i-am-not-okay/*"
+  to = "https://queerpathways.org/book/noise-part-4"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/pathways-to-presence-chapter-2-part-1-the-waiting-room-gauntlet-the-sensory-minefield/*"
+  to = "https://queerpathways.org/book"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/pathways-to-presence-chapter-2-part-2-the-encounter-from-waiting-to-witnessing/*"
+  to = "https://queerpathways.org/book"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/pathways-to-presence-building-a-better-boat-the-wisdom-of-humble-and-kind/*"
+  to = "https://queerpathways.org/blog/build-a-better-boat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/the-ambiguity-tax-and-neurodivergent-somatization-how-masking-costs-the-body/*"
+  to = "https://queerpathways.org/blog/the-ambiguity-tax-the-high-price-of-the-unmapped-adhd-mind"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/why-mindfulness-can-backfire-for-the-adhd-brain/*"
+  to = "https://queerpathways.org/blog/why-mindfulness-backfires-for-adhd"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/the-internal-legal-system-of-the-marginalized-heart/*"
+  to = "https://queerpathways.org/blog/the-internal-legal-system-a-glossary-for-the-marginalized-heart"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/professional-services-rates-private-pay-superbills-at-queer-pathways/*"
+  to = "https://queerpathways.org/services"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/queer-pathways-referral-fact-sheet/*"
+  to = "https://queerpathways.org/services"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/why-this-work-matters-to-me/*"
+  to = "https://queerpathways.org/philosophy"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/why-this-work-matters-to-me-2/*"
+  to = "https://queerpathways.org/philosophy"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/therapy-vs-coaching-the-clinical-architecture-of-the-internal-legal-system/*"
+  to = "https://queerpathways.org/coaching"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/the-alex-protocol-reclaim-your-executive-suite-coaching-sales-page/*"
+  to = "https://queerpathways.org/coaching"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/the-q2-executive-function-kickoff-reclaim-your-executive-suite-with-the-alex-protocol/*"
+  to = "https://queerpathways.org/coaching"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://blog.queerpathways.org/kink-lab-reclaiming-authority-in-the-executive-suite/*"
+  to = "https://queerpathways.org/coaching"
   status = 301
   force = true
 
