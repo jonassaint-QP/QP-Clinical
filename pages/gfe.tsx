@@ -26,7 +26,7 @@ export default function GoodFaithEstimatePage() {
           title: '2. Dignity Investment Fee Schedule (Locked Through March 30, 2027)',
           body: (
             <ul className="list-disc space-y-3 pl-5">
-              <li><strong>Comprehensive Intake Assessment (The Sovereignty Foundry):</strong> $225 USD (90 minutes)</li>
+              <li><strong>Comprehensive Intake Assessment (The Sovereignty Foundry):</strong> $225 USD (60 minutes)</li>
               <li><strong>Individual Psychotherapy Session:</strong> $150 USD (50 minutes)</li>
               <li><strong>Relationship & Polycule Therapy:</strong> $200 USD (50 minutes)</li>
               <li><strong>Autonomy & Executive Coaching Masterclass:</strong> $150 USD (1 hour) / $200 USD (2 hours)</li>

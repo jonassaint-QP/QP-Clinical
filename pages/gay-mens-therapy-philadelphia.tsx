@@ -52,7 +52,7 @@ const faqs = [
   {
     question: 'What happens in the first session?',
     answer:
-      'The first session is a 90-minute intake assessment. We talk about what brought you here, what you want to change, and whether we are a good fit. You do not need to have it all figured out first.',
+      'The first session is a 60-minute intake assessment. We talk about what brought you here, what you want to change, and whether we are a good fit. You do not need to have it all figured out first.',
   },
 ];
 

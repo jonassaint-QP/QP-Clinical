@@ -42,7 +42,7 @@ export default function ServicesPage() {
           <p className="mb-8 text-center text-xs text-[#CCDEE0]">Locked through March 30, 2027</p>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {[
-              ['Intake Assessment', '$225', '90 Minutes'],
+              ['Intake Assessment', '$225', '60 Minutes'],
               ['Individual Therapy', '$150', '50 Minutes'],
               ['Relationship Therapy', '$200', '50 Minutes'],
               ['Coaching Masterclass', '$150 / $200', '1 Hr / 2 Hr'],
