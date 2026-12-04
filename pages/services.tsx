@@ -43,8 +43,8 @@ export default function ServicesPage() {
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {[
               ['Intake Assessment', '$225', '60 Minutes'],
-              ['Individual Therapy', '$150', '50 Minutes'],
-              ['Relationship Therapy', '$200', '50 Minutes'],
+              ['Individual Therapy', '$150', '55 Minutes'],
+              ['Relationship Therapy', '$200', '55 Minutes'],
               ['Coaching Masterclass', '$150 / $200', '1 Hr / 2 Hr'],
             ].map(([name, price, duration]) => (
               <div key={name} className="border border-[#3E6830] bg-[#0A1D08] p-6 text-center">

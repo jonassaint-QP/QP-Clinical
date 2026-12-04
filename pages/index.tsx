@@ -95,12 +95,12 @@ export default function LandingPage() {
               <div className="border border-[#3E6830] bg-[#0A1D08] p-6 text-center">
                 <h3 className="font-bold text-[#CBB26A]">Individual Therapy</h3>
                 <span className="text-2xl font-extrabold text-[#D3B127]">$150</span>
-                <p className="mt-1 text-xs text-[#C0BFBC]">50 Minutes</p>
+                <p className="mt-1 text-xs text-[#C0BFBC]">55 Minutes</p>
               </div>
               <div className="border border-[#3E6830] bg-[#0A1D08] p-6 text-center">
                 <h3 className="font-bold text-[#CBB26A]">Relationship Therapy</h3>
                 <span className="text-2xl font-extrabold text-[#D3B127]">$200</span>
-                <p className="mt-1 text-xs text-[#C0BFBC]">50 Minutes</p>
+                <p className="mt-1 text-xs text-[#C0BFBC]">55 Minutes</p>
               </div>
               <div className="border border-[#3E6830] bg-[#0A1D08] p-6 text-center">
                 <h3 className="font-bold text-[#CBB26A]">Coaching Masterclass</h3>
