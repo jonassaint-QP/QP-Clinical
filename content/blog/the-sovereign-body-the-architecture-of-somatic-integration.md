@@ -50,7 +50,7 @@ We do not provide generic therapy. We provide Clinical-Grade Sovereignty. This i
 
 Therapy is a Sovereign Two-Way Street. We don't just "take clients"; we ensure a Somatic Fit.
 
-**The Integrative Intake.** Our 90-minute Intake Assessment is a deep dive into your Clinical Architecture. We map your attachment history, your neurobiology, and your survival strategies before we ever begin the "work."
+**The Integrative Intake.** Our 60-minute Intake Assessment is a deep dive into your Clinical Architecture. We map your attachment history, your neurobiology, and your survival strategies before we ever begin the "work."
 
 **The 24-Hour Sovereign Pause.** After our initial consultation, we require a mandatory 24-hour Sovereign Pause. We don't want a "Yes" born of impulsivity or the "People-Pleasing" mask. We want a choice made from your regulated center.
 
