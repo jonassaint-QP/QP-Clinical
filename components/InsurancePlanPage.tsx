@@ -19,6 +19,8 @@ interface InsurancePlanPageProps {
   heading: string;
   intro: ReactNode;
   planNotes: { title: string; body: ReactNode }[];
+  // Longer sections that only apply to this plan, so each plan page says something the other doesn't.
+  planSections?: { title: string; body: ReactNode }[];
   faqs: InsuranceFaq[];
 }
 
@@ -39,7 +41,16 @@ const sharedFaqs: InsuranceFaq[] = [
   },
 ];
 
-export function InsurancePlanPage({ planName, title, description, heading, intro, planNotes, faqs: planFaqs }: InsurancePlanPageProps) {
+export function InsurancePlanPage({
+  planName,
+  title,
+  description,
+  heading,
+  intro,
+  planNotes,
+  planSections = [],
+  faqs: planFaqs,
+}: InsurancePlanPageProps) {
   const faqs = [...planFaqs, ...sharedFaqs];
   const faqJsonLd = JSON.stringify({
     '@context': 'https://schema.org',
@@ -87,6 +98,38 @@ export function InsurancePlanPage({ planName, title, description, heading, intro
               <div className="space-y-3 text-sm leading-relaxed text-[#C0BFBC]">{note.body}</div>
             </div>
           ))}
+        </section>
+
+        {planSections.map((section) => (
+          <section key={section.title} className="mb-12 border border-[#3E6830] bg-[#153009] p-6 sm:p-8">
+            <h2 className="mb-4 text-2xl font-bold text-[#CBB26A]">{section.title}</h2>
+            <div className="space-y-4 text-sm leading-relaxed text-[#C0BFBC]">{section.body}</div>
+          </section>
+        ))}
+
+        <section className="mb-12 border border-[#3E6830] bg-[#0A1D08] p-6 sm:p-8">
+          <h2 className="mb-4 text-2xl font-bold text-[#CBB26A]">How Starting Therapy With {planName} Works</h2>
+          <ol className="list-decimal space-y-2 pl-6 text-sm leading-relaxed text-[#C0BFBC]">
+            <li>Request your first session through the secure booking portal and add your {planName} member ID.</li>
+            <li>You&apos;ll hear back within 7 business days. We check that you&apos;re in Pennsylvania and that we&apos;re a good fit.</li>
+            <li>We go over what your plan covers and what you&apos;ll owe, so there are no surprise bills.</li>
+            <li>Your first session is a 90-minute intake by video. After that, sessions are 50 minutes.</li>
+          </ol>
+        </section>
+
+        <section className="mb-12 border border-[#3E6830] bg-[#153009] p-6 sm:p-8">
+          <h2 className="mb-4 text-2xl font-bold text-[#CBB26A]">Insurance Needs a Diagnosis. Being Queer Isn&apos;t One.</h2>
+          <div className="space-y-4 text-sm leading-relaxed text-[#C0BFBC]">
+            <p>
+              To pay for therapy, {planName} (like every insurance company) needs a mental health diagnosis on each claim,
+              such as anxiety, depression, ADHD, or trauma. Your sexual orientation and gender identity are never the
+              diagnosis.
+            </p>
+            <p>
+              We talk about the diagnosis with you openly, so you know exactly what goes on your claims. If you&apos;d
+              rather nothing goes to your insurance at all, you can pay yourself instead (see below).
+            </p>
+          </div>
         </section>
 
         <section className="mb-12 border border-[#3E6830] bg-[#0A1D08] p-6 sm:p-8">

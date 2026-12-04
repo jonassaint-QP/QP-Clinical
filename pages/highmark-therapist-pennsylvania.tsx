@@ -27,6 +27,11 @@ const faqs = [
     answer:
       'Call the member number on your card and ask if you can see a Highmark in-network provider in Pennsylvania by telehealth. You need to be in Pennsylvania during each session.',
   },
+  {
+    question: 'I have a Highmark plan through the ACA marketplace (Pennie). Can I use it?',
+    answer:
+      'Check with Highmark first. Marketplace plans often use a smaller network than employer plans. Call the member number on your card and ask if Joshua Jonassaint, LCSW, is in-network for your specific plan.',
+  },
 ];
 
 export default function HighmarkTherapistPage() {
@@ -73,6 +78,68 @@ export default function HighmarkTherapistPage() {
             <>
               <p>Have your Highmark member ID card ready when you book.</p>
               <p>If your Blue Cross plan is from another state, call the number on your card to ask how it works in Pennsylvania.</p>
+            </>
+          ),
+        },
+      ]}
+      planSections={[
+        {
+          title: 'Highmark Across Pennsylvania',
+          body: (
+            <>
+              <p>
+                Highmark is based in Pittsburgh and is the main Blue Cross plan in western and central Pennsylvania. If
+                you&apos;re in Pittsburgh, Erie, Altoona, State College, Harrisburg, or the Lehigh Valley, there&apos;s a
+                good chance your card says Highmark.
+              </p>
+              <p>
+                Because every session is online, you don&apos;t have to live near us. You can use your Highmark plan from
+                anywhere in the state, as long as you&apos;re in Pennsylvania during each session. See{' '}
+                <Link href="/pittsburgh-queer-therapy" className="font-semibold text-[#D3B127] hover:underline">
+                  therapy in Pittsburgh
+                </Link>{' '}
+                or{' '}
+                <Link href="/philly-queer-therapy" className="font-semibold text-[#D3B127] hover:underline">
+                  therapy across Pennsylvania
+                </Link>
+                .
+              </p>
+            </>
+          ),
+        },
+        {
+          title: 'Blue Cross Plans From Other States',
+          body: (
+            <>
+              <p>
+                If you have a Blue Cross Blue Shield plan from another state, for example through a national employer, it
+                may let you see Highmark providers in Pennsylvania at in-network rates. The three letters before your member
+                ID tell your plan where you&apos;re covered.
+              </p>
+              <p>
+                Call the member number on your card, say you want to see a Highmark in-network provider in Pennsylvania by
+                telehealth, and ask how your plan covers it.
+              </p>
+            </>
+          ),
+        },
+        {
+          title: 'Gender-Affirming Care and Highmark',
+          body: (
+            <>
+              <p>
+                If you&apos;re planning gender-affirming surgery, Highmark, like most insurance companies, usually asks for a
+                letter of support from a mental health professional before it will cover the procedure.
+              </p>
+              <p>
+                Joshua writes these letters from an affirming stance: no waiting periods and no proving you&apos;re
+                &ldquo;trans enough.&rdquo; Ask Highmark what its policy needs for your procedure, and bring that list to
+                your session. Letter fees are on the{' '}
+                <Link href="/gfe#additional-services" className="font-semibold text-[#D3B127] hover:underline">
+                  Good Faith Estimate
+                </Link>
+                .
+              </p>
             </>
           ),
         },
