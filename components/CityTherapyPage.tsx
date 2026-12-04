@@ -59,7 +59,7 @@ const sharedFaqs: CityFaq[] = [
   {
     question: 'How much does it cost without insurance?',
     answer:
-      'The first session is $225 for 60 minutes. Individual sessions are $150 and couples sessions are $200, each 50 minutes. A sliding scale is available. Just ask when you reach out.',
+      'The first session is $225 for 60 minutes. Individual sessions are $150 and couples sessions are $200, each 55 minutes. A sliding scale is available. Just ask when you reach out.',
   },
   {
     question: 'Who do you see?',

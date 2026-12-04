@@ -25,12 +25,39 @@ export default function GoodFaithEstimatePage() {
         {
           title: '2. Dignity Investment Fee Schedule (Locked Through March 30, 2027)',
           body: (
-            <ul className="list-disc space-y-3 pl-5">
-              <li><strong>Comprehensive Intake Assessment (The Sovereignty Foundry):</strong> $225 USD (60 minutes)</li>
-              <li><strong>Individual Psychotherapy Session:</strong> $150 USD (50 minutes)</li>
-              <li><strong>Relationship & Polycule Therapy:</strong> $200 USD (50 minutes)</li>
-              <li><strong>Autonomy & Executive Coaching Masterclass:</strong> $150 USD (1 hour) / $200 USD (2 hours)</li>
-            </ul>
+            <div className="space-y-4">
+              <div className="overflow-x-auto">
+                <table className="w-full border-collapse text-left text-sm">
+                  <caption className="sr-only">Clinical services with CPT codes, fees, number of sessions and estimated totals</caption>
+                  <thead>
+                    <tr className="border-b border-[#3E6830] text-[#CBB26A]">
+                      <th scope="col" className="py-2 pr-3 font-bold">Service</th>
+                      <th scope="col" className="py-2 pr-3 font-bold">CPT</th>
+                      <th scope="col" className="py-2 pr-3 font-bold">Fee</th>
+                      <th scope="col" className="py-2 pr-3 font-bold"># Sessions</th>
+                      <th scope="col" className="py-2 font-bold">Est. Total</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {[
+                      ['Intake assessment (diagnostic evaluation), 60 min', '90791', '$225', '1', '$225'],
+                      ['Individual therapy, 55 min', '90834', '$150', 'Varies', 'Varies'],
+                      ['Relationship/couples therapy, 55 min', '90847', '$200', 'Varies', 'Varies'],
+                    ].map(([service, cpt, fee, count, total]) => (
+                      <tr key={cpt} className="border-b border-[#3E6830]/60 align-top">
+                        <th scope="row" className="py-3 pr-3 font-semibold">{service}</th>
+                        <td className="py-3 pr-3 font-mono">{cpt}</td>
+                        <td className="py-3 pr-3 font-bold text-[#D3B127]">{fee}</td>
+                        <td className="py-3 pr-3">{count}</td>
+                        <td className="py-3">{total}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+              <p className="text-sm">The number of sessions and estimated total for ongoing therapy depend on your treatment plan, so they are filled in on the personal Good Faith Estimate you receive before scheduling. All fees are in USD.</p>
+              <p className="text-sm"><strong>Autonomy &amp; Executive Coaching Masterclass:</strong> $150 USD (1 hour) / $200 USD (2 hours). Coaching is not a health care service, so it has no CPT code.</p>
+            </div>
           ),
         },
         {

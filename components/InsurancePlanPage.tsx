@@ -26,8 +26,8 @@ interface InsurancePlanPageProps {
 
 const sessions = [
   { name: 'First session (intake)', length: '60 minutes', selfPay: '$225' },
-  { name: 'Individual therapy', length: '50 minutes', selfPay: '$150' },
-  { name: 'Couples or relationship therapy', length: '50 minutes', selfPay: '$200' },
+  { name: 'Individual therapy', length: '55 minutes', selfPay: '$150' },
+  { name: 'Couples or relationship therapy', length: '55 minutes', selfPay: '$200' },
 ];
 
 const linkClass = 'font-semibold text-[#D3B127] hover:underline';
@@ -113,7 +113,7 @@ export function InsurancePlanPage({
             <li>Request your first session through the secure booking portal and add your {planName} member ID.</li>
             <li>You&apos;ll hear back within 7 business days. We check that you&apos;re in Pennsylvania and that we&apos;re a good fit.</li>
             <li>We go over what your plan covers and what you&apos;ll owe, so there are no surprise bills.</li>
-            <li>Your first session is a 60-minute intake by video. After that, sessions are 50 minutes.</li>
+            <li>Your first session is a 60-minute intake by video. After that, sessions are 55 minutes.</li>
           </ol>
         </section>
 
