@@ -21,7 +21,7 @@ const pageDescription =
 const audioUrl = '/podcast/loving-them-out-loud.mp3';
 const guideUrl = '/downloads/loving-them-out-loud-guide.pdf';
 const contactEmail = 'joshua@queerpathways.org';
-const workshopMailto = `mailto:${contactEmail}?subject=${encodeURIComponent('Loving Them Out Loud workshop dates')}`;
+const workshopMailto = `mailto:${contactEmail}?subject=${encodeURIComponent('Loving Them Out Loud workshop interest list')}`;
 
 interface LovingThemOutLoudProps {
   hasGuide: boolean;
@@ -139,7 +139,7 @@ export default function LovingThemOutLoudPage({ hasGuide }: LovingThemOutLoudPro
           <p className={body}>
             Sometimes you need a real person in the room. Our Loving Them Out Loud workshop is a live, virtual hour for Pennsylvania parents and caregivers, led by Joshua Jonassaint, LCSW. You&apos;ll get the full workshop, the research in context, and time for your questions, all in a shame-free space with other parents who get it.
           </p>
-          <a href={workshopMailto} className="btn-somatic-primary">Get workshop dates</a>
+          <a href={workshopMailto} className="btn-somatic-primary">Join interest list</a>
         </section>
 
         <section className="mt-12 border border-[#3E6830] bg-[#153009] p-6 sm:p-8">
