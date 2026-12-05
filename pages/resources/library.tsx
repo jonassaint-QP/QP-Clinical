@@ -85,6 +85,10 @@ export default function ResourceLibraryPage({ latestPost, book, excerptCount }: 
                 <p className="mt-1 text-sm text-[#C0BFBC]">Free fill-in worksheets for every chapter of the workbook, one PDF each, so you can grab just the one you need.</p>
               </li>
               <li>
+                <a href="/resources/loving-them-out-loud" className="font-bold text-[#D3B127] underline">Loving Them Out Loud: for parents of trans and non-binary kids</a>
+                <p className="mt-1 text-sm text-[#C0BFBC]">A free podcast episode, starter guide and live workshop for Pennsylvania parents and caregivers: the language, your own feelings, and scripts for the hard moments.</p>
+              </li>
+              <li>
                 <a href="/chemsex-recovery" className="font-bold text-[#D3B127] underline">Unmapped Terrain: chemsex and recovery podcast</a>
                 <p className="mt-1 text-sm text-[#C0BFBC]">A free podcast series for gay, bi, and queer men on why we use, the comedown, consent, sober sex, and harm reduction. No lectures, and no one has to want to stop.</p>
               </li>
