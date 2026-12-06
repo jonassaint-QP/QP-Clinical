@@ -3,6 +3,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { useRouter } from 'next/router';
 import type { ReactNode } from 'react';
+import NewsletterSignup from './NewsletterSignup';
 
 interface ClinicalShellProps {
   title?: string;
@@ -135,6 +136,9 @@ export function ClinicalShell({
       </header>
 
       <main id="main-content">{children}</main>
+
+      {/* Site-wide newsletter signup (Substack), just above the footer. */}
+      <NewsletterSignup id="newsletter" variant="band" />
 
       <footer className="border-t border-[#3E6830] bg-[#0A1D08] py-8 text-center text-xs text-[#C0BFBC]">
         <div className="mx-auto max-w-7xl space-y-3 px-4">

@@ -66,7 +66,7 @@ export default function BlogIndexPage({ posts }: BlogIndexProps) {
             ))}
           </ul>
           <a href={substackHome} target="_blank" rel="noopener noreferrer" className="mt-6 inline-block text-sm font-semibold text-[#CCDEE0] underline">
-            Subscribe on Substack to get new posts by email
+            See every post on Substack
           </a>
         </section>
 
