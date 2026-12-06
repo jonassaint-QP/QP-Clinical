@@ -7,7 +7,7 @@ date: 2026-12-06
 > **A correction to the episode.** In the audio, one of the hosts says the 2013 study by John Pachankis and Mark Hatzenbuehler came up with the phrase "the best little boy in the world." It didn't. *The Best Little Boy in the World* is a 1973 memoir by Andrew Tobias, first published under the pen name John Reid. The researchers borrowed the title to name the pattern they were testing. We've got it right below.
 
 <figure class="podcast-player">
-<figcaption><strong>Listen: Standing in the Sun: Beyond Conditional Love</strong> (about 34 minutes). Alex, the coat, the lunch, and what it means to stop living in the shade. Unmapped Terrain, Episode 1.</figcaption>
+<figcaption><strong>Listen: Standing in the Sun: Beyond Conditional Love</strong> (about 34 minutes). Alex, the coat, the lunch, and what it means to stop living in the shade.</figcaption>
 <audio controls preload="metadata" src="/podcast/standing-in-the-sun.m4a">Your browser can't play this audio. <a href="/podcast/standing-in-the-sun.m4a">Download the episode</a>.</audio>
 </figure>
 
@@ -124,7 +124,7 @@ This week, pick one place where you still edit yourself. Say one sentence there 
 
 If you want someone in the room while you do this work, our therapists are LGBTQ+ affirming and see clients across Pennsylvania by telehealth. Adjourn the courtroom. [Book your intake assessment](/#therapy-notes-widget).
 
-*Listen to the full conversation on Unmapped Terrain, Episode 1: "Standing in the Sun." Next time: "The Better Boat."* Can't wait? Read [Build a Better Boat](/blog/build-a-better-boat).
+*Listen to the full conversation in the episode at the top of this page.* Keep reading: [Build a Better Boat](/blog/build-a-better-boat).
 
 **If you are wondering whether you are safe tonight,** you don't have to wait for a crisis to reach out. Call or text [988](https://988lifeline.org), in the United States or Canada.
 
