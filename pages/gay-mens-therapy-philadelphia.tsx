@@ -4,7 +4,7 @@ import { ClinicalShell } from '../components/ClinicalShell';
 
 const pageTitle = 'Therapy for Gay, Bi & Queer Men in Philadelphia, PA | Telehealth';
 const pageDescription =
-  'Affirming online therapy for gay, bi, and queer men in Philadelphia and across Pennsylvania. Shame, dating, chemsex, kink, open relationships, ADHD, and couples work with Joshua Jonassaint, LCSW. In-network with Aetna and Highmark BCBS.';
+  'Affirming online therapy for gay, bi, and queer men in Philadelphia and across Pennsylvania. Shame, dating, chemsex, kink, open relationships, ADHD, and couples work with Joshua Jonassaint, LCSW. In-network with Aetna, Highmark BCBS, and Curative.';
 
 const reasons: { title: string; body: string; link?: { href: string; label: string } }[] = [
   {
@@ -43,7 +43,7 @@ const faqs = [
   {
     question: 'Do you take insurance?',
     answer:
-      'Queer Pathways is in-network with Aetna and Highmark Blue Cross Blue Shield in Pennsylvania. For other plans, Thrizer handles out-of-network reimbursement, or we send a superbill to your insurance for you.',
+      'Queer Pathways is in-network with Aetna, Highmark Blue Cross Blue Shield, and Curative in Pennsylvania. For other plans, Thrizer handles out-of-network reimbursement, or we send a superbill to your insurance for you.',
   },
   {
     question: 'Is this only for gay men?',

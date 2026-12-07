@@ -99,7 +99,7 @@ const faqs = [
   {
     question: 'Can I get therapy for chemsex online in Pennsylvania?',
     answer:
-      'Yes. Queer Pathways offers affirming, trauma-informed telehealth therapy for gay, bi, and queer men anywhere in Pennsylvania, including Philadelphia. Queer Pathways is in-network with Aetna and Highmark Blue Cross Blue Shield.',
+      'Yes. Queer Pathways offers affirming, trauma-informed telehealth therapy for gay, bi, and queer men anywhere in Pennsylvania, including Philadelphia. Queer Pathways is in-network with Aetna, Curative, and Highmark Blue Cross Blue Shield.',
   },
   {
     question: 'Are the people in the episodes real clients?',

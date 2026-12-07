@@ -45,7 +45,7 @@ const practiceSchema = {
         'Dialectical Behavior Therapy (DBT)',
         'Emotionally Focused Therapy (EFT)',
       ],
-      paymentAccepted: 'Aetna, Highmark Blue Cross Blue Shield, out-of-network superbills, Thrizer',
+      paymentAccepted: 'Aetna, Highmark Blue Cross Blue Shield, Curative, out-of-network superbills, Thrizer',
       priceRange: '$150 to $225',
       founder: { '@id': `${siteUrl}/#joshua` },
       potentialAction: {
@@ -152,6 +152,7 @@ export function ClinicalShell({
             <Link href="/pittsburgh-queer-therapy" className="hover:underline">Pittsburgh</Link>
             <Link href="/aetna-therapist-pennsylvania" className="hover:underline">Aetna</Link>
             <Link href="/highmark-therapist-pennsylvania" className="hover:underline">Highmark</Link>
+            <Link href="/curative-therapist-pennsylvania" className="hover:underline">Curative</Link>
           </nav>
           {/* Psychology.com Verified Therapist badge (dark version: its dark chip and gold accents match the footer). Links to Joshua's profile. */}
           <p className="flex justify-center pt-1">
