@@ -3,7 +3,7 @@ import Link from 'next/link';
 import type { ReactNode } from 'react';
 import { ClinicalShell } from './ClinicalShell';
 
-// One page per in-network plan (Aetna, Highmark). Each page answers the search
+// One page per in-network plan (Aetna, Highmark, Curative). Each page answers the search
 // "LGBTQ+ therapist that takes <plan> in Pennsylvania" with what that plan's members
 // need to know. Only add a plan here once the practice is actually in-network with it.
 

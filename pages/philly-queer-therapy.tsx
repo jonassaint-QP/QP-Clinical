@@ -5,7 +5,7 @@ export default function PhillyQueerTherapyPage() {
   return (
     <CityTherapyPage
       title="LGBTQ+ Therapist in Pennsylvania | Philadelphia & Statewide Telehealth"
-      description="Affirming online therapy for LGBTQ+ preteens, teens, adults, and couples anywhere in Pennsylvania, from Philadelphia to Pittsburgh, with Joshua Jonassaint, LCSW. In-network with Aetna and Highmark Blue Cross Blue Shield."
+      description="Affirming online therapy for LGBTQ+ preteens, teens, adults, and couples anywhere in Pennsylvania, from Philadelphia to Pittsburgh, with Joshua Jonassaint, LCSW. In-network with Aetna, Curative, and Highmark Blue Cross Blue Shield."
       eyebrow="Statewide • Pennsylvania • LCSW CW023073 • Telehealth"
       heading="LGBTQ+ Therapy Anywhere in Pennsylvania"
       intro={
@@ -15,8 +15,9 @@ export default function PhillyQueerTherapyPage() {
             Joshua Jonassaint, LCSW, and they all happen online, so you can join from anywhere in the state.
           </p>
           <p>
-            We are in-network with <strong className="text-[#CBB26A]">Aetna</strong> and{' '}
-            <strong className="text-[#CBB26A]">Highmark Blue Cross Blue Shield</strong>.
+            We are in-network with <strong className="text-[#CBB26A]">Aetna</strong>,{' '}
+            <strong className="text-[#CBB26A]">Highmark Blue Cross Blue Shield</strong>, and{' '}
+            <strong className="text-[#CBB26A]">Curative</strong>.
           </p>
         </>
       }
@@ -62,10 +63,14 @@ export default function PhillyQueerTherapyPage() {
             See what to ask your plan on the{' '}
             <Link href="/aetna-therapist-pennsylvania" className={linkClass}>
               Aetna page
-            </Link>{' '}
-            or the{' '}
+            </Link>
+            , the{' '}
             <Link href="/highmark-therapist-pennsylvania" className={linkClass}>
               Highmark page
+            </Link>
+            , or the{' '}
+            <Link href="/curative-therapist-pennsylvania" className={linkClass}>
+              Curative page
             </Link>
             . Out-of-network, including IBX? Thrizer can handle it, or we send a superbill to your insurance for you.
           </p>
@@ -80,7 +85,7 @@ export default function PhillyQueerTherapyPage() {
         {
           question: 'Do you take Independence Blue Cross (IBX)?',
           answer:
-            'Not right now. We are in-network with Aetna and Highmark Blue Cross Blue Shield. If your IBX plan has out-of-network benefits, Thrizer can handle it, or we send a superbill to your insurance for you.',
+            'Not right now. We are in-network with Aetna, Highmark Blue Cross Blue Shield, and Curative. If your IBX plan has out-of-network benefits, Thrizer can handle it, or we send a superbill to your insurance for you.',
         },
       ]}
     />

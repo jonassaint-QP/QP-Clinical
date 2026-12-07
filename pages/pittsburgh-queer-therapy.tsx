@@ -5,7 +5,7 @@ export default function PittsburghQueerTherapyPage() {
   return (
     <CityTherapyPage
       title="LGBTQ+ Therapist in Pittsburgh, PA | Telehealth | Takes Highmark"
-      description="Affirming online therapy for LGBTQ+ preteens, teens, adults, and couples in Pittsburgh and western Pennsylvania with Joshua Jonassaint, LCSW. In-network with Highmark Blue Cross Blue Shield and Aetna."
+      description="Affirming online therapy for LGBTQ+ preteens, teens, adults, and couples in Pittsburgh and western Pennsylvania with Joshua Jonassaint, LCSW. In-network with Highmark Blue Cross Blue Shield, Aetna, and Curative."
       eyebrow="Pittsburgh • Western PA • LCSW CW023073 • Telehealth"
       heading="LGBTQ+ Therapy in Pittsburgh and Western Pennsylvania"
       intro={
@@ -16,7 +16,7 @@ export default function PittsburghQueerTherapyPage() {
           </p>
           <p>
             We are in-network with <strong className="text-[#CBB26A]">Highmark Blue Cross Blue Shield</strong>, the plan
-            many people in western Pennsylvania have, and with Aetna.
+            many people in western Pennsylvania have, and with Aetna and Curative.
           </p>
         </>
       }
@@ -37,10 +37,14 @@ export default function PittsburghQueerTherapyPage() {
           See what to ask your plan on the{' '}
           <Link href="/highmark-therapist-pennsylvania" className={linkClass}>
             Highmark page
-          </Link>{' '}
-          or the{' '}
+          </Link>
+          , the{' '}
           <Link href="/aetna-therapist-pennsylvania" className={linkClass}>
             Aetna page
+          </Link>
+          , or the{' '}
+          <Link href="/curative-therapist-pennsylvania" className={linkClass}>
+            Curative page
           </Link>
           . Out-of-network? Thrizer can handle it, or we send a superbill to your insurance for you.
         </p>
@@ -54,7 +58,7 @@ export default function PittsburghQueerTherapyPage() {
         {
           question: 'Do you take Highmark?',
           answer:
-            'Yes. Queer Pathways is in-network with Highmark Blue Cross Blue Shield and with Aetna in Pennsylvania. Out-of-network? Thrizer can handle it, or we send a superbill to your insurance for you.',
+            'Yes. Queer Pathways is in-network with Highmark Blue Cross Blue Shield, Aetna, and Curative in Pennsylvania. Out-of-network? Thrizer can handle it, or we send a superbill to your insurance for you.',
         },
       ]}
     />
