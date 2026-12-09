@@ -40,11 +40,13 @@ export default function ServicesPage() {
         <section className="my-16 border border-[#3E6830] bg-[#153009] p-8 shadow-2xl">
           <h2 className="mb-2 text-center text-3xl font-bold text-[#CBB26A]">DIGNITY INVESTMENT PRICING</h2>
           <p className="mb-8 text-center text-xs text-[#CCDEE0]">Locked through March 30, 2027</p>
-          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {[
-              ['Intake Assessment', '$225', '60 Minutes'],
+              ['Individual Intake', '$225', '60 Minutes'],
               ['Individual Therapy', '$150', '55 Minutes'],
+              ['Relationship Intake', '$250', '60 Minutes'],
               ['Relationship Therapy', '$200', '55 Minutes'],
+              ['Coaching Intake', '$200', 'First Coaching Session'],
               ['Coaching Masterclass', '$150 / $200', '1 Hr / 2 Hr'],
             ].map(([name, price, duration]) => (
               <div key={name} className="border border-[#3E6830] bg-[#0A1D08] p-6 text-center">

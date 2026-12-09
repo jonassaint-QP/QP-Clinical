@@ -46,7 +46,7 @@ const practiceSchema = {
         'Emotionally Focused Therapy (EFT)',
       ],
       paymentAccepted: 'Aetna, Highmark Blue Cross Blue Shield, Curative, out-of-network superbills, Thrizer',
-      priceRange: '$150 to $225',
+      priceRange: '$150 to $250',
       founder: { '@id': `${siteUrl}/#joshua` },
       potentialAction: {
         '@type': 'ReserveAction',
