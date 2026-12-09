@@ -5,7 +5,7 @@
 Key facts:
 
 - In-network insurance: Aetna, Highmark Blue Cross Blue Shield, and Curative. Other plans can use Thrizer for out-of-network reimbursement, or self-pay with superbills.
-- Self-pay fees: intake assessment (CPT 90791, 60 minutes) $225; individual therapy (90834, 55 minutes) $150; couples therapy (90847, 55 minutes) $200.
+- Self-pay fees: individual intake assessment (CPT 90791, 60 minutes) $225; relationship/couples intake assessment (CPT 90791, 60 minutes) $250; individual therapy (90834, 55 minutes) $150; couples therapy (90847, 55 minutes) $200. Coaching (non-clinical): coaching intake $200; masterclass sessions $150 (1 hour) or $200 (2 hours).
 - Book a consultation or session online: https://www.therapyportal.com/p/queercharts/
 - In a crisis, call 911 or call or text 988. Queer Pathways is not a crisis service.
 

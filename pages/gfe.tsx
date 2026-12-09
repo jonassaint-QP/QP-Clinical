@@ -40,11 +40,12 @@ export default function GoodFaithEstimatePage() {
                   </thead>
                   <tbody>
                     {[
-                      ['Intake assessment (diagnostic evaluation), 60 min', '90791', '$225', '1', '$225'],
+                      ['Individual intake assessment (diagnostic evaluation), 60 min', '90791', '$225', '1', '$225'],
+                      ['Relationship/couples intake assessment (diagnostic evaluation), 60 min', '90791', '$250', '1', '$250'],
                       ['Individual therapy, 55 min', '90834', '$150', 'Varies', 'Varies'],
                       ['Relationship/couples therapy, 55 min', '90847', '$200', 'Varies', 'Varies'],
                     ].map(([service, cpt, fee, count, total]) => (
-                      <tr key={cpt} className="border-b border-[#3E6830]/60 align-top">
+                      <tr key={service} className="border-b border-[#3E6830]/60 align-top">
                         <th scope="row" className="py-3 pr-3 font-semibold">{service}</th>
                         <td className="py-3 pr-3 font-mono">{cpt}</td>
                         <td className="py-3 pr-3 font-bold text-[#D3B127]">{fee}</td>
@@ -56,7 +57,7 @@ export default function GoodFaithEstimatePage() {
                 </table>
               </div>
               <p className="text-sm">The number of sessions and estimated total for ongoing therapy depend on your treatment plan, so they are filled in on the personal Good Faith Estimate you receive before scheduling. All fees are in USD.</p>
-              <p className="text-sm"><strong>Autonomy &amp; Executive Coaching Masterclass:</strong> $150 USD (1 hour) / $200 USD (2 hours). Coaching is not a health care service, so it has no CPT code.</p>
+              <p className="text-sm"><strong>Autonomy &amp; Executive Coaching Masterclass:</strong> coaching intake $200 USD; sessions $150 USD (1 hour) / $200 USD (2 hours). Coaching is not a health care service, so it has no CPT code.</p>
             </div>
           ),
         },

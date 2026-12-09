@@ -52,6 +52,7 @@ export default function CoachingPage() {
           body: (
             <div className="space-y-3">
               <ul className="space-y-2">
+                <li><strong className="text-[#CCDEE0]">$200</strong> — coaching intake (your first session)</li>
                 <li><strong className="text-[#CCDEE0]">$150</strong> — one hour session</li>
                 <li><strong className="text-[#CCDEE0]">$200</strong> — two hour session</li>
               </ul>

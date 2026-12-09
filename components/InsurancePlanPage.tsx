@@ -25,7 +25,8 @@ interface InsurancePlanPageProps {
 }
 
 const sessions = [
-  { name: 'First session (intake)', length: '60 minutes', selfPay: '$225' },
+  { name: 'First session (individual intake)', length: '60 minutes', selfPay: '$225' },
+  { name: 'First session (couples or relationship intake)', length: '60 minutes', selfPay: '$250' },
   { name: 'Individual therapy', length: '55 minutes', selfPay: '$150' },
   { name: 'Couples or relationship therapy', length: '55 minutes', selfPay: '$200' },
 ];
@@ -76,7 +77,7 @@ export function InsurancePlanPage({
 
         <section className="mb-12">
           <h2 className="mb-6 text-2xl font-bold text-[#CBB26A]">What You Can Use Your {planName} Plan For</h2>
-          <div className="grid gap-6 md:grid-cols-3">
+          <div className="grid gap-6 sm:grid-cols-2">
             {sessions.map((session) => (
               <div key={session.name} className="somatic-card">
                 <h3 className="mb-2 text-lg font-bold text-[#CBB26A]">{session.name}</h3>

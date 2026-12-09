@@ -88,7 +88,7 @@ export default function LandingPage() {
             <p className="mb-6 -mt-4 text-center text-xs text-[#CCDEE0]">Sliding scale available. Just ask when you reach out.</p>
             <div className="grid gap-4 sm:grid-cols-2">
               <div className="border border-[#3E6830] bg-[#0A1D08] p-6 text-center">
-                <h3 className="font-bold text-[#CBB26A]">Intake Assessment</h3>
+                <h3 className="font-bold text-[#CBB26A]">Individual Intake</h3>
                 <span className="text-2xl font-extrabold text-[#D3B127]">$225</span>
                 <p className="mt-1 text-xs text-[#C0BFBC]">60 Minutes</p>
               </div>
@@ -98,9 +98,19 @@ export default function LandingPage() {
                 <p className="mt-1 text-xs text-[#C0BFBC]">55 Minutes</p>
               </div>
               <div className="border border-[#3E6830] bg-[#0A1D08] p-6 text-center">
+                <h3 className="font-bold text-[#CBB26A]">Relationship Intake</h3>
+                <span className="text-2xl font-extrabold text-[#D3B127]">$250</span>
+                <p className="mt-1 text-xs text-[#C0BFBC]">60 Minutes</p>
+              </div>
+              <div className="border border-[#3E6830] bg-[#0A1D08] p-6 text-center">
                 <h3 className="font-bold text-[#CBB26A]">Relationship Therapy</h3>
                 <span className="text-2xl font-extrabold text-[#D3B127]">$200</span>
                 <p className="mt-1 text-xs text-[#C0BFBC]">55 Minutes</p>
+              </div>
+              <div className="border border-[#3E6830] bg-[#0A1D08] p-6 text-center">
+                <h3 className="font-bold text-[#CBB26A]">Coaching Intake</h3>
+                <span className="text-2xl font-extrabold text-[#D3B127]">$200</span>
+                <p className="mt-1 text-xs text-[#C0BFBC]">First Coaching Session</p>
               </div>
               <div className="border border-[#3E6830] bg-[#0A1D08] p-6 text-center">
                 <h3 className="font-bold text-[#CBB26A]">Coaching Masterclass</h3>
