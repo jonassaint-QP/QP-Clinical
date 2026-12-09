@@ -1,0 +1,61 @@
+{
+  "entries": [
+    {
+      "identifier": "urn:air:queerpathways.org:docs:llms-txt",
+      "displayName": "Queer Pathways site guide for AI agents",
+      "description": "A short Markdown summary of Queer Pathways, an LGBTQ+ affirming telehealth therapy practice in Pennsylvania, with links to its services, insurance, fees, booking, and free resources.",
+      "type": "text/markdown",
+      "url": "https://queerpathways.org/llms.txt",
+      "representativeQueries": [
+        "LGBTQ+ affirming therapist in Philadelphia who takes insurance",
+        "online therapy for gay men in Pennsylvania",
+        "queer couples therapist in PA that takes Aetna or Highmark"
+      ],
+      "tags": ["therapy", "LGBTQ+", "telehealth", "Pennsylvania", "Philadelphia"]
+    },
+    {
+      "identifier": "urn:air:queerpathways.org:web:services",
+      "displayName": "Queer Pathways therapy services and fees",
+      "description": "Individual and couples therapy for LGBTQ+ preteens, teens, and adults by telehealth anywhere in Pennsylvania, with fees and insurance details.",
+      "type": "text/html",
+      "url": "https://queerpathways.org/services",
+      "representativeQueries": [
+        "how much does LGBTQ+ therapy cost at Queer Pathways",
+        "does Queer Pathways offer couples therapy"
+      ]
+    },
+    {
+      "identifier": "urn:air:queerpathways.org:web:booking",
+      "displayName": "Book a session with Queer Pathways",
+      "description": "Online scheduling for a consultation or therapy session with Joshua Jonassaint, LCSW.",
+      "type": "text/html",
+      "url": "https://www.therapyportal.com/p/queercharts/",
+      "representativeQueries": [
+        "book an appointment with an LGBTQ+ therapist in Pennsylvania",
+        "schedule a consultation with Queer Pathways"
+      ]
+    },
+    {
+      "identifier": "urn:air:queerpathways.org:web:resources",
+      "displayName": "Queer Pathways free resource library",
+      "description": "Free mental health guides, worksheets, a fillable safety plan, and LGBTQ+ crisis lines.",
+      "type": "text/html",
+      "url": "https://queerpathways.org/resources",
+      "representativeQueries": [
+        "free LGBTQ+ safety plan worksheet",
+        "LGBTQ+ crisis lines and mental health resources"
+      ]
+    },
+    {
+      "identifier": "urn:air:queerpathways.org:web:sitemap",
+      "displayName": "Queer Pathways sitemap",
+      "description": "Every public page on queerpathways.org.",
+      "type": "application/xml",
+      "url": "https://queerpathways.org/sitemap.xml",
+      "representativeQueries": [
+        "list all pages on queerpathways.org",
+        "find Queer Pathways blog posts"
+      ]
+    }
+  ]
+}
