@@ -105,7 +105,7 @@ export default function ResourceLibraryPage({ latestPost, book, excerptCount }: 
                 <p className="mt-1 text-sm text-[#C0BFBC]">Practical systems for Double-Outsider lives beyond moral effort.</p>
               </li>
               <li>
-                <a href="/resources/glossary" className="font-bold text-[#D3B127] underline">Glossary of Terms of Art</a>
+                <a href="/resources/glossary" className="font-bold text-[#D3B127] underline">Glossary: the words we use</a>
                 <p className="mt-1 text-sm text-[#C0BFBC]">The shared language this practice works in, defined in plain terms.</p>
               </li>
               <li>
