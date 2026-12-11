@@ -291,7 +291,8 @@ const borrowedTerms: Term[] = [
     id: 'radical-acceptance',
     name: 'Radical Acceptance',
     body: [
-      'Stop fighting a fact that’s already true. Pain is part of hard stuff. The extra layer, the “this shouldn’t be happening,” is what grinds you down. Accepting a fact isn’t liking it, and it isn’t giving up. It’s standing on solid ground so you can pick your next move.',
+      'Stop fighting a fact that’s already true. Think about the weather. If it’s pouring rain, you can go outside and yell at the sky that it shouldn’t be raining. That won’t help. It just gets you wet. Or you can look up and say, “Okay, it’s raining.” Now you have options: grab an umbrella, a raincoat, some boots, or stay inside.',
+      'Pain is part of hard stuff. The extra layer, the “this shouldn’t be happening,” is what grinds you down. Accepting a fact isn’t liking it, and it isn’t giving up. It’s standing on solid ground so you can pick your next move.',
     ],
     credit: (
       <>
