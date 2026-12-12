@@ -1,6 +1,7 @@
 import Head from 'next/head';
 import type { AppProps } from 'next/app';
 import { useRouter } from 'next/router';
+import SiteAnalytics from '../components/SiteAnalytics';
 import '../styles/somatic-container.css';
 
 export default function App({ Component, pageProps }: AppProps) {
@@ -21,6 +22,7 @@ export default function App({ Component, pageProps }: AppProps) {
         <link key="canonical" rel="canonical" href={canonicalUrl} />
       </Head>
       <Component {...pageProps} />
+      <SiteAnalytics />
     </>
   );
 }
