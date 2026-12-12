@@ -20,7 +20,7 @@ By stepping into the role of the Service Top, the individual executes a clinical
 
 ## The Truth I Can Not Deny
 
-We must examine the attachment wounds driving this somatic economy. Dr Sue Johnson established through Emotionally Focused Therapy that human beings are fundamentally wired for secure connection. The foundational work of John Bowlby and Mary Ainsworth proves that when early caregivers fail to provide a safe haven, the child internalizes a profound sense of defectiveness. They learn that their messy unmapped neurodivergence is a burden. They learn to shrink. For the LGBTQ+ individual, the minority stress of existing in a heteronormative society exponentially compounds this core wound.
+We must examine the attachment wounds driving this somatic economy. Dr Sue Johnson established through Emotionally Focused Therapy that human beings are fundamentally wired for secure connection. The foundational work of John Bowlby and Mary Ainsworth proves that when early caregivers fail to provide a safe haven, the child internalizes a profound sense of defectiveness. They learn that their messy unmapped neurodivergence is a burden. They learn to shrink. For the 2SLGBTQ+ individual, the minority stress of existing in a heteronormative society exponentially compounds this core wound.
 
 The internal courtroom is established early, with the internal prosecutor demanding perfection to avoid the crushing penalty of exile. The nervous system learns that the authentic self is a contaminant. To secure attachment, the individual relies on transactional utility. They become indispensable. But this dynamic creates a terrifying paradigm where you receive proximity but sacrifice intimacy. You are applauded for your utility but rarely loved for your humanity.
 
