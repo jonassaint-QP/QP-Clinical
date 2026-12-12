@@ -4,7 +4,7 @@ export default function SupervisionPage() {
   return (
     <ClinicalShell
       title="Individual Consultation & Supervision | Queer Pathways"
-      description="One-on-one DBT consultation and supervision for licensed therapists working with LGBTQ+ and neurodivergent adults."
+      description="One-on-one DBT consultation and supervision for licensed therapists working with 2SLGBTQ+ and neurodivergent adults."
     >
       <div className="mx-auto max-w-4xl px-4 py-16">
         <div className="mb-10 text-center">

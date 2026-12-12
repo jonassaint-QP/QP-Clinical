@@ -10,13 +10,13 @@ At Queer Pathways, we are burning the subpoenas. We are moving away from the lit
 
 ## The Perspective of Revolutionary Resilience
 
-Joshua Jonassaint is a Queer Person of Color (POC) who understands that therapy cannot exist in a vacuum. To offer true healing to the LGBTQ+ community in Pennsylvania, a therapist must acknowledge the weight of systemic marginalization and the sheer power required to survive it. Joshua's approach is rooted in revolutionary resilience: the idea that staying authentic in a world that demands conformity is not just a personal victory, but a collective act of defiance.
+Joshua Jonassaint is a Queer Person of Color (POC) who understands that therapy cannot exist in a vacuum. To offer true healing to the 2SLGBTQ+ community in Pennsylvania, a therapist must acknowledge the weight of systemic marginalization and the sheer power required to survive it. Joshua's approach is rooted in revolutionary resilience: the idea that staying authentic in a world that demands conformity is not just a personal victory, but a collective act of defiance.
 
 When we talk about "revolutionary resilience," we aren't talking about "bootstrapping" or simply "getting over it." We are talking about the deep, ancestral strength required to build a life of joy despite the False Statutes written by a society that prioritizes neurotypical, cis-heteronormative standards. Joshua brings this lived perspective into every session, ensuring that your identity is celebrated as a source of power rather than a list of symptoms to be managed.
 
 ## The Internal Courtroom vs. The Digital Sanctuary
 
-Why does it feel like there is a permanent "Internal Auditor" in your head? For many of our clients: high-achieving, neurodivergent, LGBTQ+ adults like Alex: the mind has become a legal system. The Auditor is that voice that tracks every "failed" social interaction, every missed deadline, and every moment of "too-muchness." It uses the "ADHD tax" as evidence of your unworthiness. It treats your sensory needs as inconveniences and your boundaries as crimes.
+Why does it feel like there is a permanent "Internal Auditor" in your head? For many of our clients: high-achieving, neurodivergent, 2SLGBTQ+ adults like Alex: the mind has become a legal system. The Auditor is that voice that tracks every "failed" social interaction, every missed deadline, and every moment of "too-muchness." It uses the "ADHD tax" as evidence of your unworthiness. It treats your sensory needs as inconveniences and your boundaries as crimes.
 
 Joshua's work is about helping you step off the witness stand. We look at the "False Statutes" you've been living by: the internalized rules about how you should look, love, and work: and we start rewriting the code. By moving from litigation to self-advocacy, we transform the Internal Defense Attorney into a voice of compassion and clarity.
 
@@ -30,7 +30,7 @@ Whether you are navigating the high-performance cycles of a demanding career or 
 
 ## Decolonizing the Couch: Sovereignty and Care
 
-You cannot heal the individual without acknowledging the land. Joshua is deeply committed to decolonizing clinical practice. This means recognizing that much of modern psychology is built on colonial foundations that have historically harmed POC and LGBTQ+ individuals.
+You cannot heal the individual without acknowledging the land. Joshua is deeply committed to decolonizing clinical practice. This means recognizing that much of modern psychology is built on colonial foundations that have historically harmed POC and 2SLGBTQ+ individuals.
 
 At Queer Pathways, we honor Indigenous Sovereignty and the principles of Landback. Our practice is trauma-informed and gender-affirming in the truest sense of the words. Joshua provides surgical referral letters and gender-affirming care that recognizes your body as your own sovereign territory. We don't gatekeep; we facilitate. We recognize that the journey to authenticity often involves navigating complex medical systems, and we are here to be your advocates, not your examiners.
 
