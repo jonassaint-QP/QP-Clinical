@@ -153,6 +153,7 @@ export function ClinicalShell({
             <Link href="/aetna-therapist-pennsylvania" className="hover:underline">Aetna</Link>
             <Link href="/highmark-therapist-pennsylvania" className="hover:underline">Highmark</Link>
             <Link href="/curative-therapist-pennsylvania" className="hover:underline">Curative</Link>
+            <Link href="/faq" className="hover:underline">FAQ</Link>
           </nav>
           {/* Psychology.com Verified Therapist badge (dark version: its dark chip and gold accents match the footer). Links to Joshua's profile. */}
           <p className="flex justify-center pt-1">

@@ -11,7 +11,13 @@
         "online therapy for gay men in Pennsylvania",
         "queer couples therapist in PA that takes Aetna or Highmark"
       ],
-      "tags": ["therapy", "LGBTQ+", "telehealth", "Pennsylvania", "Philadelphia"]
+      "tags": [
+        "therapy",
+        "LGBTQ+",
+        "telehealth",
+        "Pennsylvania",
+        "Philadelphia"
+      ]
     },
     {
       "identifier": "urn:air:queerpathways.org:web:services",
@@ -22,6 +28,18 @@
       "representativeQueries": [
         "how much does LGBTQ+ therapy cost at Queer Pathways",
         "does Queer Pathways offer couples therapy"
+      ]
+    },
+    {
+      "identifier": "urn:air:queerpathways.org:web:faq",
+      "displayName": "Queer Pathways frequently asked questions",
+      "description": "Plain answers about insurance (Aetna, Highmark BCBS, Curative), self-pay fees, online therapy across Pennsylvania, couples therapy, and therapy for gay, bi, and queer men.",
+      "type": "text/html",
+      "url": "https://queerpathways.org/faq",
+      "representativeQueries": [
+        "does Queer Pathways take insurance",
+        "is Queer Pathways therapy online or in person",
+        "LGBTQ+ therapist in Philadelphia cost"
       ]
     },
     {

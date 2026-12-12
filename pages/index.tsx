@@ -3,6 +3,7 @@ import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { ClinicalShell } from '../components/ClinicalShell';
+import { homeFaqs } from '../lib/faqs';
 
 export default function LandingPage() {
   const scrollToBookingWidget = () => {
@@ -118,6 +119,26 @@ export default function LandingPage() {
                 <p className="mt-1 text-xs text-[#C0BFBC]">1 Hr / 2 Hr</p>
               </div>
             </div>
+          </section>
+
+          {/* Quick answers: plain-language facts for searchers and AI answers. Full list on /faq. */}
+          <section className="my-16 text-left" aria-labelledby="quick-answers">
+            <h2 id="quick-answers" className="mb-6 text-center text-3xl font-bold text-[#CBB26A]">
+              Quick Answers
+            </h2>
+            <div className="grid gap-4 md:grid-cols-2">
+              {homeFaqs.map((faq) => (
+                <div key={faq.question} className="border border-[#3E6830] bg-[#0A1D08] p-5">
+                  <h3 className="mb-2 font-bold text-[#CBB26A]">{faq.question}</h3>
+                  <p className="text-sm leading-relaxed text-[#C0BFBC]">{faq.answer}</p>
+                </div>
+              ))}
+            </div>
+            <p className="mt-6 text-center text-sm">
+              <Link href="/faq" className="font-semibold text-[#D3B127] hover:underline">
+                More questions about insurance, couples therapy, and how it works →
+              </Link>
+            </p>
           </section>
 
           {/* Capacity and Safety Net */}
