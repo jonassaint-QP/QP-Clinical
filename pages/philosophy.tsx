@@ -134,7 +134,7 @@ export default function PhilosophyPage() {
               <h3 className="mb-4 text-xl font-bold text-[#CBB26A]">Why double outsiders</h3>
               <div className="space-y-4">
                 <p>I&apos;m queer, Black, non-binary, and neurodivergent. I know what it&apos;s like to be on the outside. And I know what it&apos;s like to be on the outside in more than one way at once.</p>
-                <p>When you carry more than one of these, the stress stacks up. You might not feel fully at home in the queer world, or in your own culture, or anywhere. That&apos;s what I mean by a double outsider. I&apos;m not writing about it from far away. I live it.</p>
+                <p>Being queer and neurodivergent means living in a world built for neither. You&apos;re too loud for the boardroom, but too buttoned up for the protest. That&apos;s what I mean by a double outsider. It sits under the bigger umbrella of minority stress. I&apos;m not writing about it from far away. I live it.</p>
                 <p>I&apos;m a therapist because there&apos;s a huge gap in care for people like us. Too often, a queer client pays for an hour of therapy and spends it teaching. Explaining their relationships. Their sex life. Their family. Their brain. Their words for who they are. That&apos;s the Ambiguity Tax, and you shouldn&apos;t have to pay it in my office.</p>
                 <p>With me, you don&apos;t start by explaining yourself. You start where you actually are.</p>
                 <p>Gay men hold a special place in my life and my work. But my door is open to all queer lives.</p>
