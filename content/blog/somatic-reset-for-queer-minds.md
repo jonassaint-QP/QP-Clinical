@@ -20,7 +20,7 @@ Read the Body Dashboard before you read the self-criticism.
 
 Notice your shoulders. Unclench your jaw. Press both feet into the floor. Lengthen the exhale by one beat. Let your eyes land on five ordinary objects in the room. These are not magical solutions. They are somatic reset techniques. They tell the body that this moment is survivable.
 
-For many queer people, especially those carrying chronic vigilance, nervous system regulation LGBTQ+ care needs to be practical. Keep it simple. Cold water on the wrists. A heavier blanket. A walk around the block without your phone. Music with a predictable rhythm. A hand on the chest and another on the belly. The point is not to become perfectly calm. The point is to interrupt the spiral before the spiral becomes the whole day.
+For many queer people, especially those carrying chronic vigilance, nervous system regulation in queer care needs to be practical. Keep it simple. Cold water on the wrists. A heavier blanket. A walk around the block without your phone. Music with a predictable rhythm. A hand on the chest and another on the belly. The point is not to become perfectly calm. The point is to interrupt the spiral before the spiral becomes the whole day.
 
 This is where queer embodiment healing becomes less abstract. The body is not an inconvenient container for the brain. The body is the place where safety gets practiced.
 

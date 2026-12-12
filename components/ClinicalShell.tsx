@@ -11,7 +11,7 @@ interface ClinicalShellProps {
   children: ReactNode;
 }
 
-const defaultTitle = 'LGBTQ+ & Gay-Affirming Therapist in Philadelphia, PA | Telehealth | Queer Pathways';
+const defaultTitle = 'Queer & Gay-Affirming Therapist in Philadelphia, PA | Telehealth | Queer Pathways';
 const defaultDescription = 'Affirming online therapy for gay, bi, trans, and queer preteens, teens, and adults in Philadelphia and across Pennsylvania.';
 
 // Practice details search engines can read (schema.org JSON-LD), on every page that uses this shell.
@@ -29,7 +29,7 @@ const practiceSchema = {
       logo: `${siteUrl}/images/217059319_padded_logo.png`,
       image: `${siteUrl}/images/217059319_padded_logo.png`,
       description:
-        'Online therapy for LGBTQ+ preteens, teens, adults, and couples in Philadelphia and across Pennsylvania, with Joshua Jonassaint, LCSW.',
+        'Online therapy for queer preteens, teens, adults, and couples in Philadelphia and across Pennsylvania, with Joshua Jonassaint, LCSW.',
       email: 'Joshua@QueerPathways.org',
       areaServed: { '@type': 'State', name: 'Pennsylvania' },
       medicalSpecialty: 'Psychiatric',
@@ -38,7 +38,7 @@ const practiceSchema = {
         { '@type': 'MedicalTherapy', name: 'Couples therapy (telehealth)' },
       ],
       knowsAbout: [
-        'LGBTQ+ affirming therapy',
+        'queer-affirming therapy',
         'Couples therapy',
         'ADHD and autism',
         'Substance use',

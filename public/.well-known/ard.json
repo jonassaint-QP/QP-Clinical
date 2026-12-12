@@ -3,17 +3,17 @@
     {
       "identifier": "urn:air:queerpathways.org:docs:llms-txt",
       "displayName": "Queer Pathways site guide for AI agents",
-      "description": "A short Markdown summary of Queer Pathways, an LGBTQ+ affirming telehealth therapy practice in Pennsylvania, with links to its services, insurance, fees, booking, and free resources.",
+      "description": "A short Markdown summary of Queer Pathways, a queer-affirming telehealth therapy practice in Pennsylvania, with links to its services, insurance, fees, booking, and free resources.",
       "type": "text/markdown",
       "url": "https://queerpathways.org/llms.txt",
       "representativeQueries": [
-        "LGBTQ+ affirming therapist in Philadelphia who takes insurance",
+        "queer-affirming therapist in Philadelphia who takes insurance",
         "online therapy for gay men in Pennsylvania",
         "queer couples therapist in PA that takes Aetna or Highmark"
       ],
       "tags": [
         "therapy",
-        "LGBTQ+",
+        "2SLGBTQ+",
         "telehealth",
         "Pennsylvania",
         "Philadelphia"
@@ -22,11 +22,11 @@
     {
       "identifier": "urn:air:queerpathways.org:web:services",
       "displayName": "Queer Pathways therapy services and fees",
-      "description": "Individual and couples therapy for LGBTQ+ preteens, teens, and adults by telehealth anywhere in Pennsylvania, with fees and insurance details.",
+      "description": "Individual and couples therapy for queer preteens, teens, and adults by telehealth anywhere in Pennsylvania, with fees and insurance details.",
       "type": "text/html",
       "url": "https://queerpathways.org/services",
       "representativeQueries": [
-        "how much does LGBTQ+ therapy cost at Queer Pathways",
+        "how much does queer therapy cost at Queer Pathways",
         "does Queer Pathways offer couples therapy"
       ]
     },
@@ -39,7 +39,7 @@
       "representativeQueries": [
         "does Queer Pathways take insurance",
         "is Queer Pathways therapy online or in person",
-        "LGBTQ+ therapist in Philadelphia cost"
+        "queer-affirming therapist in Philadelphia cost"
       ]
     },
     {
@@ -49,19 +49,19 @@
       "type": "text/html",
       "url": "https://www.therapyportal.com/p/queercharts/",
       "representativeQueries": [
-        "book an appointment with an LGBTQ+ therapist in Pennsylvania",
+        "book an appointment with a queer-affirming therapist in Pennsylvania",
         "schedule a consultation with Queer Pathways"
       ]
     },
     {
       "identifier": "urn:air:queerpathways.org:web:resources",
       "displayName": "Queer Pathways free resource library",
-      "description": "Free mental health guides, worksheets, a fillable safety plan, and LGBTQ+ crisis lines.",
+      "description": "Free mental health guides, worksheets, a fillable safety plan, and queer crisis lines.",
       "type": "text/html",
       "url": "https://queerpathways.org/resources",
       "representativeQueries": [
-        "free LGBTQ+ safety plan worksheet",
-        "LGBTQ+ crisis lines and mental health resources"
+        "free queer safety plan worksheet",
+        "queer crisis lines and mental health resources"
       ]
     },
     {

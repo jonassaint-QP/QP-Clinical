@@ -15,7 +15,7 @@ export default function LandingPage() {
 
   return (
     <ClinicalShell
-      title="LGBTQ+ & Gay-Affirming Therapist in Philadelphia, PA | Telehealth | Queer Pathways"
+      title="Queer & Gay-Affirming Therapist in Philadelphia, PA | Telehealth | Queer Pathways"
       description="Affirming online therapy for gay, bi, trans, and queer preteens, teens, and adults in Philadelphia and across Pennsylvania. Individual and couples therapy with Joshua Jonassaint, LCSW."
     >
         <div className="mx-auto max-w-5xl px-4 py-16 text-center">

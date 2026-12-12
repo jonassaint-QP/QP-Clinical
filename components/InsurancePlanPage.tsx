@@ -198,7 +198,7 @@ export function InsurancePlanPage({
         <section className="mb-12 border border-[#3E6830] bg-[#0A1D08] p-6 sm:p-8">
           <h2 className="mb-4 text-2xl font-bold text-[#CBB26A]">Who You&apos;ll Work With</h2>
           <p className="text-sm leading-relaxed text-[#C0BFBC]">
-            Joshua Jonassaint, LCSW (Pennsylvania license CW023073), works with LGBTQ+ preteens, teens, adults, and couples, including people
+            Joshua Jonassaint, LCSW (Pennsylvania license CW023073), works with queer preteens, teens, adults, and couples, including people
             with ADHD or autism, people working on substance use, and people in kink, leather, or open relationships. Read
             more on the{' '}
             <Link href="/philosophy" className={linkClass}>

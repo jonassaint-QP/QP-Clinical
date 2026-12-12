@@ -8,7 +8,7 @@ export default function ServicesPage() {
 
   return (
     <ClinicalShell
-      title="Individual & Couples Therapy for LGBTQ+ Preteens, Teens & Adults in PA | Queer Pathways"
+      title="Individual & Couples Therapy for Queer Preteens, Teens & Adults in PA | Queer Pathways"
       description="Telehealth individual and couples therapy for gay, bi, trans, and queer preteens, teens, and adults in Philadelphia and across Pennsylvania. Trauma, shame, ADHD, burnout, relationships, kink, and gender care."
     >
       <div className="mx-auto max-w-5xl px-4 py-16">

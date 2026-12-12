@@ -10,7 +10,7 @@ A lot of us talk to AI. Queer folks do. Autistic and ADHD folks do. And that mak
 
 ## Lots Of Us Are Already Doing It
 
-**The numbers are big.** In a [November 2026 Trevor Project study](https://www.thetrevorproject.org/research-briefs/ai-chatbot-use-for-mental-health-among-lgbtq-young-people/), 40% of LGBTQ+ young people had used an AI chatbot for mental health support. Black and Latinx queer youth used it the most. Of the young people who used it, about 7 in 10 said it helped at least somewhat.
+**The numbers are big.** In a [November 2026 Trevor Project study](https://www.thetrevorproject.org/research-briefs/ai-chatbot-use-for-mental-health-among-lgbtq-young-people/), 40% of queer young people had used an AI chatbot for mental health support. Black and Latinx queer youth used it the most. Of the young people who used it, about 7 in 10 said it helped at least somewhat.
 
 **Not everyone, though.** Trans, nonbinary and questioning young people used it way less. Only 19% had tried it, compared with 59% of cisgender peers. We'll come back to why. Spoiler: they might be the smartest people in the room.
 
@@ -86,6 +86,6 @@ If you've been rehearsing your life with a chatbot, you deserve a real person to
 
 **Keep reading:** [What AI Therapy Can't Do](/blog/what-ai-therapy-cant-do) · [When You Can't Name Your Feelings](/blog/alexithymia-cant-name-your-feelings) · [Why Mindfulness Backfires for ADHD](/blog/why-mindfulness-backfires-for-adhd) · [Your safety plan](/resources/safety-plan)
 
-**If you're in crisis:** call or text [988](https://988lifeline.org), anytime. LGBTQ+ young people can reach [The Trevor Project](https://www.thetrevorproject.org). Trans folks can reach [Trans Lifeline](https://translifeline.org).
+**If you're in crisis:** call or text [988](https://988lifeline.org), anytime. Queer young people can reach [The Trevor Project](https://www.thetrevorproject.org). Trans folks can reach [Trans Lifeline](https://translifeline.org).
 
 *This article is for education. It is not therapy or medical advice.* Joshua Jonassaint, LCSW (PA #CW023073).

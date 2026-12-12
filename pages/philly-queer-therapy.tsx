@@ -4,14 +4,14 @@ import { CityTherapyPage, linkClass } from '../components/CityTherapyPage';
 export default function PhillyQueerTherapyPage() {
   return (
     <CityTherapyPage
-      title="LGBTQ+ Therapist in Pennsylvania | Philadelphia & Statewide Telehealth"
-      description="Affirming online therapy for LGBTQ+ preteens, teens, adults, and couples anywhere in Pennsylvania, from Philadelphia to Pittsburgh, with Joshua Jonassaint, LCSW. In-network with Aetna, Curative, and Highmark Blue Cross Blue Shield."
+      title="Queer-Affirming Therapist in Pennsylvania | Philadelphia & Statewide Telehealth"
+      description="Affirming online therapy for queer preteens, teens, adults, and couples anywhere in Pennsylvania, from Philadelphia to Pittsburgh, with Joshua Jonassaint, LCSW. In-network with Aetna, Curative, and Highmark Blue Cross Blue Shield."
       eyebrow="Statewide • Pennsylvania • LCSW CW023073 • Telehealth"
-      heading="LGBTQ+ Therapy Anywhere in Pennsylvania"
+      heading="Queer Therapy Anywhere in Pennsylvania"
       intro={
         <>
           <p>
-            Queer Pathways offers affirming therapy for LGBTQ+ preteens, teens, adults, and couples. Sessions are with
+            Queer Pathways offers affirming therapy for queer preteens, teens, adults, and couples. Sessions are with
             Joshua Jonassaint, LCSW, and they all happen online, so you can join from anywhere in the state.
           </p>
           <p>

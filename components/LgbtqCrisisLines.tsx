@@ -20,8 +20,8 @@ const linkClass = 'whitespace-nowrap font-bold text-[#D3B127] underline';
 
 const lines: CrisisLine[] = [
   {
-    name: '988 LGBTQ+ youth line',
-    who: 'For LGBTQ+ young people, with counselors trained for queer and trans lives.',
+    name: '988 line for queer youth',
+    who: 'For queer young people, with counselors trained for queer and trans lives.',
     reach: (
       <>
         Call <a href="tel:988" className={linkClass}>988</a> and press <strong>3</strong>, or text <strong>PRIDE</strong> to <a href="sms:988" className={linkClass}>988</a>.
@@ -32,7 +32,7 @@ const lines: CrisisLine[] = [
   },
   {
     name: 'The Trevor Project',
-    who: 'Free, confidential crisis counseling for LGBTQ+ young people, anywhere in the US.',
+    who: 'Free, confidential crisis counseling for queer young people, anywhere in the US.',
     reach: (
       <>
         Call <a href="tel:+18664887386" className={linkClass}>1-866-488-7386</a>, text <strong>START</strong> to <a href="sms:678678" className={linkClass}>678-678</a>, or chat online.
@@ -54,7 +54,7 @@ const lines: CrisisLine[] = [
   },
   {
     name: 'LGBT National Hotline',
-    who: 'Confidential peer support for LGBTQ+ people of any age, from coming out to relationships to just needing someone who gets it. They do not call 911 on your behalf.',
+    who: 'Confidential peer support for queer people of any age, from coming out to relationships to just needing someone who gets it. They do not call 911 on your behalf.',
     reach: (
       <>
         Call <a href="tel:+18888434564" className={linkClass}>888-843-4564</a>, or use their online peer chat.
@@ -68,8 +68,8 @@ const lines: CrisisLine[] = [
 export function LgbtqCrisisLines({ headingClassName = 'font-bold text-[#CBB26A]' }: { headingClassName?: string }) {
   return (
     <div className="mt-4">
-      <p className={headingClassName}>LGBTQ+ crisis and support lines</p>
-      <p className="mt-1 text-sm">Sometimes you want to talk to someone who already gets it. These lines are built for LGBTQ+ folks, and several are staffed by our own community.</p>
+      <p className={headingClassName}>Queer crisis and support lines</p>
+      <p className="mt-1 text-sm">Sometimes you want to talk to someone who already gets it. These lines are built for queer folks, and several are staffed by our own community.</p>
       <ul className="mt-3 space-y-3">
         {lines.map((line) => (
           <li key={line.name} className="border-l-2 border-[#3E6830] pl-3">

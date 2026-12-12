@@ -6,13 +6,13 @@ date: 2026-11-17
 
 You finally decided to talk to someone. Good. That part is genuinely hard, and you did it.
 
-Then you open a directory, type "therapist Philadelphia," and get four hundred smiling headshots that all say "LGBTQ+ friendly." Some of them mean it. Some of them added the rainbow because a marketing course told them to. And you are supposed to figure out which is which before you spend $150 and an hour of your one wild and precious life.
+Then you open a directory, type "therapist Philadelphia," and get four hundred smiling headshots that all say "queer friendly." Some of them mean it. Some of them added the rainbow because a marketing course told them to. And you are supposed to figure out which is which before you spend $150 and an hour of your one wild and precious life.
 
 This guide is for gay, bi, and queer men in Philadelphia and anywhere in Pennsylvania who want a therapist who won't need a glossary to understand their life.
 
 ## "Friendly" is not the same as "affirming"
 
-An LGBTQ+ friendly therapist won't be shocked that you're gay. That's the floor, and frankly it's a low one.
+A queer-friendly therapist won't be shocked that you're gay. That's the floor, and frankly it's a low one.
 
 An affirming therapist understands that the problem was never your identity. The problem is what you were taught about it: the shame you absorbed early, the way you learned to perform being fine, the scanning for safety in every new room. Affirming care treats those as real clinical material, not as background noise.
 

@@ -26,13 +26,13 @@ export const getStaticProps: GetStaticProps<BlogIndexProps> = async () => ({
 export default function BlogIndexPage({ posts }: BlogIndexProps) {
   return (
     <ClinicalShell
-      title="LGBTQ+ Mental Health Blog"
+      title="Queer Mental Health Blog"
       description="Writing for gay, bi, trans, and queer adults on shame, sobriety, chemsex, dating apps, ADHD, and desire, from a Pennsylvania-licensed therapist in Philadelphia."
     >
       <div className="mx-auto max-w-4xl px-4 py-16 sm:py-20">
         <header className="mb-12 border-l-4 border-[#D3B127] bg-[#0A1D08] p-6 sm:p-8">
           <p className="mb-3 text-xs font-bold uppercase text-[#D3B127]">Pathways to Connection</p>
-          <h1 className="mb-5 text-3xl font-extrabold tracking-normal text-[#CBB26A] sm:text-4xl">LGBTQ+ Mental Health Blog</h1>
+          <h1 className="mb-5 text-3xl font-extrabold tracking-normal text-[#CBB26A] sm:text-4xl">Queer Mental Health Blog</h1>
           <p className="max-w-3xl text-lg leading-relaxed text-[#C0BFBC]">
             Plain-spoken writing for gay, bi, trans, and queer adults on shame, sobriety, chemsex, dating apps, ADHD, desire, and the messages we were handed about who we&apos;re supposed to be. Written by Joshua Jonassaint, LCSW, a Pennsylvania-licensed therapist.
           </p>

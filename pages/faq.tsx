@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { ClinicalShell } from '../components/ClinicalShell';
 import { faqs, faqPageJsonLd } from '../lib/faqs';
 
-const pageTitle = 'FAQ: LGBTQ+ Therapy in Philadelphia & Pennsylvania | Insurance, Cost, Telehealth | Queer Pathways';
+const pageTitle = 'FAQ: Queer Therapy in Philadelphia & Pennsylvania | Insurance, Cost, Telehealth | Queer Pathways';
 const pageDescription =
   'Straight answers about Queer Pathways: insurance (Aetna, Highmark BCBS, Curative), fees, online therapy across Pennsylvania, couples therapy, and therapy for gay, bi, and queer men.';
 
@@ -17,7 +17,7 @@ export default function FaqPage() {
         <header className="mb-12 border-l-4 border-[#D3B127] bg-[#0A1D08] p-6 sm:p-8">
           <p className="mb-3 text-xs font-bold uppercase text-[#D3B127]">Pennsylvania • LCSW CW023073 • Telehealth</p>
           <h1 className="mb-5 text-3xl font-extrabold tracking-normal text-[#CBB26A] sm:text-4xl">
-            Frequently Asked Questions About LGBTQ+ Therapy at Queer Pathways
+            Frequently Asked Questions About Queer Therapy at Queer Pathways
           </h1>
           <p className="max-w-3xl text-lg leading-relaxed text-[#C0BFBC]">
             Insurance, cost, how online therapy works, and who we work with. The short, honest answers, no fine print

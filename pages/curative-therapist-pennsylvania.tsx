@@ -33,14 +33,14 @@ export default function CurativeTherapistPage() {
   return (
     <InsurancePlanPage
       planName="Curative"
-      title="LGBTQ+ Therapist Who Takes Curative in Pennsylvania | Telehealth"
-      description="Online therapy with Joshua Jonassaint, LCSW, in-network with Curative. Individual and couples therapy for LGBTQ+ preteens, teens, and adults in Philadelphia and anywhere in PA."
-      heading="LGBTQ+ Therapy That Takes Curative, in Philadelphia and Across Pennsylvania"
+      title="Queer-Affirming Therapist Who Takes Curative in Pennsylvania | Telehealth"
+      description="Online therapy with Joshua Jonassaint, LCSW, in-network with Curative. Individual and couples therapy for queer preteens, teens, and adults in Philadelphia and anywhere in PA."
+      heading="Queer Therapy That Takes Curative, in Philadelphia and Across Pennsylvania"
       intro={
         <>
           <p>
             Queer Pathways is in-network with Curative. You can use your Curative plan for therapy with Joshua
-            Jonassaint, LCSW, an affirming therapist for LGBTQ+ preteens, teens, adults, and couples.
+            Jonassaint, LCSW, an affirming therapist for queer preteens, teens, adults, and couples.
           </p>
           <p>
             All sessions are online, so you can join from{' '}

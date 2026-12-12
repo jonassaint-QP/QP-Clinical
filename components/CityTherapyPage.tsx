@@ -64,7 +64,7 @@ const sharedFaqs: CityFaq[] = [
   {
     question: 'Who do you see?',
     answer:
-      'LGBTQ+ preteens, teens, and adults, and couples, including polyamorous relationships. Many clients are neurodivergent, and many are working on substance use.',
+      'Queer preteens, teens, and adults, and couples, including polyamorous relationships. Many clients are neurodivergent, and many are working on substance use.',
   },
   {
     question: 'How soon will I hear back?',

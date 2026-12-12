@@ -38,14 +38,14 @@ export default function AetnaTherapistPage() {
   return (
     <InsurancePlanPage
       planName="Aetna"
-      title="LGBTQ+ Therapist Who Takes Aetna in Pennsylvania | Telehealth"
-      description="Online therapy with Joshua Jonassaint, LCSW, in-network with Aetna in Pennsylvania. Individual and couples therapy for LGBTQ+ preteens, teens, and adults in Philadelphia and anywhere in PA."
-      heading="LGBTQ+ Therapy That Takes Aetna, in Philadelphia and Across Pennsylvania"
+      title="Queer-Affirming Therapist Who Takes Aetna in Pennsylvania | Telehealth"
+      description="Online therapy with Joshua Jonassaint, LCSW, in-network with Aetna in Pennsylvania. Individual and couples therapy for queer preteens, teens, and adults in Philadelphia and anywhere in PA."
+      heading="Queer Therapy That Takes Aetna, in Philadelphia and Across Pennsylvania"
       intro={
         <>
           <p>
             Queer Pathways is in-network with Aetna in Pennsylvania. You can use your Aetna plan for therapy with Joshua
-            Jonassaint, LCSW, an affirming therapist for LGBTQ+ preteens, teens, adults, and couples.
+            Jonassaint, LCSW, an affirming therapist for queer preteens, teens, adults, and couples.
           </p>
           <p>All sessions are online, so you can join from anywhere in Pennsylvania.</p>
         </>
