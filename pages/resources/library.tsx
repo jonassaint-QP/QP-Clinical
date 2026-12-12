@@ -30,7 +30,7 @@ export default function ResourceLibraryPage({ latestPost, book, excerptCount }: 
       title="The Resource Library"
       description="Approved educational resources for neurodivergent and kink-fluent lives."
       eyebrow="Queer Pathways resource library"
-      introduction="This curated set of approved educational resources and reflection tools is for 2SLGBTQI+ men, non-binary people, neurodivergent professionals, and anyone building a life with less translation."
+      introduction="This curated set of approved educational resources and reflection tools is for LGBTQ+ men, non-binary people, neurodivergent professionals, and anyone building a life with less translation."
       sections={[
         ...(book
           ? [{
