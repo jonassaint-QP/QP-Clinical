@@ -156,7 +156,7 @@ export default function LovingThemOutLoudPage({ hasGuide }: LovingThemOutLoudPro
         </section>
 
         <section className="mt-12 border border-[#3E6830] bg-[#0A1D08] p-6">
-          <h2 className="mb-3 text-xl font-bold text-[#CBB26A]">More LGBTQ+ crisis and support lines</h2>
+          <h2 className="mb-3 text-xl font-bold text-[#CBB26A]">More queer crisis and support lines</h2>
           <p className="text-sm leading-relaxed text-[#C0BFBC]">
             Call <strong>911</strong>, or call or text <strong>988</strong>, any time, day or night. Queer Pathways does not provide 24/7 crisis support.
           </p>

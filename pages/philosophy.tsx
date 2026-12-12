@@ -21,7 +21,7 @@ const personJsonLd = JSON.stringify({
   worksFor: { '@type': 'Organization', name: 'Queer Pathways', url: 'https://queerpathways.org' },
   alumniOf: { '@type': 'CollegeOrUniversity', name: 'Rutgers University' },
   knowsAbout: [
-    'LGBTQ+ affirming therapy',
+    'queer-affirming therapy',
     'Therapy for gay and bisexual men',
     'Dialectical Behavior Therapy (DBT)',
     'Trauma-informed therapy',
@@ -41,7 +41,7 @@ export default function PhilosophyPage() {
   return (
     <ClinicalShell
       title="Philosophy & About Joshua Jonassaint, LCSW | Queer Pathways"
-      description="We don't believe in broken. Meet Joshua Jonassaint, LCSW, an LGBTQ+ affirming, trauma-informed therapist for queer and neurodivergent preteens, teens, and adults in Philadelphia and across Pennsylvania."
+      description="We don't believe in broken. Meet Joshua Jonassaint, LCSW, a queer-affirming, trauma-informed therapist for queer and neurodivergent preteens, teens, and adults in Philadelphia and across Pennsylvania."
     >
       <Head>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: personJsonLd }} />

@@ -10,7 +10,7 @@ I love AI. I use it every day. It can really help you. But it can't know you the
 
 ## First, The Good News
 
-**Lots of us use AI.** In new research from [The Trevor Project](https://www.thetrevorproject.org/research-briefs/ai-chatbot-use-for-mental-health-among-lgbtq-young-people/), 40% of LGBTQ+ young people had used AI for mental health support. Queer adults say it feels like a place with no judgment. Some use it to [practice coming out](https://arxiv.org/pdf/2402.09260) before they do it for real.
+**Lots of us use AI.** In new research from [The Trevor Project](https://www.thetrevorproject.org/research-briefs/ai-chatbot-use-for-mental-health-among-lgbtq-young-people/), 40% of queer young people had used AI for mental health support. Queer adults say it feels like a place with no judgment. Some use it to [practice coming out](https://arxiv.org/pdf/2402.09260) before they do it for real.
 
 **Neurodivergent folks find it useful too.** Autistic people use it to [soften a blunt text or decode sarcasm](https://arxiv.org/html/2601.17946v1). ADHD brains use it to [break a big task into tiny steps](https://arxiv.org/html/2602.09381). That's not cheating. That's a tool.
 
@@ -110,6 +110,6 @@ If you've been pouring your heart into a chatbot at 2 a.m., you deserve someone 
 
 **Keep reading:** [When You Can't Name Your Feelings](/blog/alexithymia-cant-name-your-feelings) · [Why Mindfulness Backfires for ADHD](/blog/why-mindfulness-backfires-for-adhd) · [Your safety plan](/resources/safety-plan)
 
-**If you're in crisis:** call or text [988](https://988lifeline.org), anytime. LGBTQ+ young people can reach [The Trevor Project](https://www.thetrevorproject.org). Trans folks can reach [Trans Lifeline](https://translifeline.org).
+**If you're in crisis:** call or text [988](https://988lifeline.org), anytime. Queer young people can reach [The Trevor Project](https://www.thetrevorproject.org). Trans folks can reach [Trans Lifeline](https://translifeline.org).
 
 *This article is for education. It is not therapy or medical advice.* Joshua Jonassaint, LCSW (PA #CW023073).

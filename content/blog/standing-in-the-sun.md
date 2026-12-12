@@ -122,7 +122,7 @@ If you read this and thought *I'm still mostly in the shade*, that's not a failu
 
 This week, pick one place where you still edit yourself. Say one sentence there without the edit. It doesn't need an audience, and it doesn't need anyone to stand with you.
 
-If you want someone in the room while you do this work, our therapists are LGBTQ+ affirming and see clients across Pennsylvania by telehealth. Adjourn the courtroom. [Book your intake assessment](/#therapy-notes-widget).
+If you want someone in the room while you do this work, our therapists are queer-affirming and see clients across Pennsylvania by telehealth. Adjourn the courtroom. [Book your intake assessment](/#therapy-notes-widget).
 
 *Listen to the full conversation in the episode at the top of this page.* Keep reading: [Build a Better Boat](/blog/build-a-better-boat).
 

@@ -31,18 +31,18 @@ export const faqs: Faq[] = [
     question: 'Do you see clients in Philadelphia?',
     answer:
       'Yes. Queer Pathways works with clients in Philadelphia and the surrounding counties, and anywhere else in Pennsylvania, from Philly to Pittsburgh.',
-    link: { href: '/philly-queer-therapy', label: 'LGBTQ+ therapy in Philadelphia and Pennsylvania' },
+    link: { href: '/philly-queer-therapy', label: 'Queer therapy in Philadelphia and Pennsylvania' },
   },
   {
     question: 'Who is the therapist?',
     answer:
-      'Joshua Jonassaint, LCSW, a licensed clinical social worker in Pennsylvania (license CW023073). Joshua offers trauma-informed, LGBTQ+ affirming individual and couples therapy.',
+      'Joshua Jonassaint, LCSW, a licensed clinical social worker in Pennsylvania (license CW023073). Joshua offers trauma-informed, queer-affirming individual and couples therapy.',
     link: { href: '/philosophy#about', label: 'About Joshua' },
   },
   {
     question: 'Who do you work with?',
     answer:
-      'LGBTQ+ preteens, teens, and adults, plus couples, including polyamorous relationships. Many clients are gay, bi, and queer men, trans and non-binary folks, and neurodivergent people with ADHD or autism. Allies are welcome too.',
+      'Queer preteens, teens, and adults, plus couples, including polyamorous relationships. Many clients are gay, bi, and queer men, trans and non-binary folks, and neurodivergent people with ADHD or autism. Allies are welcome too.',
   },
   {
     question: 'Do you specialize in therapy for gay, bi, and queer men?',
@@ -95,7 +95,7 @@ export const faqs: Faq[] = [
   {
     question: 'Is Queer Pathways a crisis service?',
     answer:
-      'No. If you are in crisis, call 911 or call or text 988 any time. The resource library also lists LGBTQ+ crisis lines and a free, fillable safety plan.',
+      'No. If you are in crisis, call 911 or call or text 988 any time. The resource library also lists queer crisis lines and a free, fillable safety plan.',
     link: { href: '/resources/library', label: 'Crisis lines and free resources' },
   },
 ];
