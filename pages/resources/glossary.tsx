@@ -46,9 +46,7 @@ const houseGroups: Group[] = [
         id: 'double-outsider',
         name: 'Double Outsider',
         body: [
-          'Being queer and neurodivergent at the same time, and never quite fitting in anywhere. Neurodivergent means your brain works in a different way, like with ADHD or autism.',
-          'You’re a little too queer for the boardroom. Too bright, too soft around the edges, too much color. But you’re a little too buttoned-up for the protest. You show up to Pride or drag brunch and don’t fully fit there either. It’s like being fluent in two languages. You know you speak both. But there’s still that little nag that you don’t quite belong in either room.',
-          'Part of it is how your brain works. Think math and art: a math brain dropped into an art world has to keep building bridges just to see what everyone else sees. You’re not broken. You’re bilingual, and that’s tiring.',
+          'Being queer and neurodivergent in a world built for neither. You’re too loud for the boardroom, but too buttoned up for the protest. It sits under the bigger umbrella of minority stress. It brings friction, and it also builds sharp insight and adaptive intelligence.',
         ],
       },
     ],
