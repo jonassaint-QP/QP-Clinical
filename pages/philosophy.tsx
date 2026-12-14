@@ -59,13 +59,21 @@ export default function PhilosophyPage() {
         <section className="space-y-10 text-left">
           <div className="border border-[#3E6830] bg-[#153009] p-8 shadow-xl">
             <h2 className="mb-4 text-2xl font-bold text-[#CBB26A]">The Double-Outsider Framework</h2>
-            <p className="leading-relaxed text-[#C0BFBC]">You are queer in spaces built for straight neurotypicals. You are neurodivergent in spaces that penalize your actual wiring. You are brilliant in a culture that calls your processing speed a disability. That is not a contradiction. That is pattern recognition in a world that does not want to be examined.</p>
+            <p className="leading-relaxed text-[#C0BFBC]">Being a double outsider means being queer and neurodivergent in a world built for neither. You&apos;re too loud for the boardroom, but too buttoned up for the protest. Both parts of you can be hidden from the world. If people find out, it can change your relationships, and sometimes it can be dangerous.</p>
+            <p className="mt-4 leading-relaxed text-[#C0BFBC]">The double outsider sits under a bigger umbrella called minority stress. Minority stress is the extra stress that comes from being treated as different, again and again.</p>
+            <p className="mt-4 leading-relaxed text-[#C0BFBC]">You are queer in spaces built for straight neurotypicals. You are neurodivergent in spaces that penalize your actual wiring. You are brilliant in a culture that calls your processing speed a disability. That is not a contradiction. That is pattern recognition in a world that does not want to be examined.</p>
             <p className="mt-4 leading-relaxed text-[#C0BFBC]">The Double-Outsider does not lack insight. You oversee. You have learned to scan every room for exits, decode social scripts in real time, and carry the mental load of existing at intersections that most people never have to consider. That hypervigilance is your survival architecture. It kept you safe. And it is also exhausting you.</p>
           </div>
 
           <div className="border border-[#3E6830] bg-[#153009] p-8 shadow-xl">
+            <h2 className="mb-4 text-2xl font-bold text-[#CBB26A]">The Auditor</h2>
+            <p className="leading-relaxed text-[#C0BFBC]">The Auditor is not a person. It&apos;s a mechanism in your head that stays with you all the time. It watches over your shoulder. It makes sure you don&apos;t talk too loud, talk too fast, or wave your hands too much. And it writes it all down.</p>
+            <p className="mt-4 leading-relaxed text-[#C0BFBC]">Giving it a name helps you see that the Auditor is not who you are. Then you can talk back to it instead of becoming it.</p>
+          </div>
+
+          <div className="border border-[#3E6830] bg-[#153009] p-8 shadow-xl">
             <h2 className="mb-4 text-2xl font-bold text-[#CBB26A]">The Internal Courtroom</h2>
-            <p className="leading-relaxed text-[#C0BFBC]">This is what we mean when we talk about litigating your existence. Every conversation becomes a cross-examination. Every email draft gets re-litigated. Every moment of feeling too much or not enough plays on a loop with you acting as judge, jury, and defendant all at once.</p>
+            <p className="leading-relaxed text-[#C0BFBC]">The Internal Courtroom is what happens when shame hits. The Auditor pulls everything it wrote down out of the evidence locker and reads you to filth. There is no one there to defend you, and the judge says &quot;guilty&quot; every time.</p>
             <p className="mt-4 font-semibold text-[#D3B127]">We do not help you win the case. We help you adjourn the court.</p>
           </div>
 
@@ -74,10 +82,33 @@ export default function PhilosophyPage() {
             <p className="leading-relaxed text-[#C0BFBC]">There is a specific cost to existing as a double-outsider, and it is not just emotional. It is cognitive, financial, and relational. It is the extra forty-five minutes you spend decoding a group text. The career ceiling that appears when you stop masking. The clinical intake where you have to explain your own identity before you can receive basic care. We name the Ambiguity Tax so you can stop paying it in silence.</p>
           </div>
 
+          <div className="border border-[#3E6830] bg-[#153009] p-8 shadow-xl">
+            <h2 className="mb-4 text-2xl font-bold text-[#CBB26A]">The Centaur Framework</h2>
+            <p className="leading-relaxed text-[#C0BFBC]">The Centaur Framework is how we think about an ADHD mind and body. Picture a centaur. The top half is human. That&apos;s your thinking brain. It&apos;s smart and curious, and it loves to solve hard problems. The bottom half is a horse. That&apos;s your body. It has power and speed, and it wants to run and explore.</p>
+            <p className="mt-4 leading-relaxed text-[#C0BFBC]">The two halves want different things, and you can&apos;t cut off either one. The work is to radically accept both halves and get them pulling the same way. So the question we always come back to is this: how do we honor both halves of the centaur?</p>
+          </div>
+
+          <div className="border border-[#3E6830] bg-[#153009] p-8 shadow-xl">
+            <h2 className="mb-4 text-2xl font-bold text-[#CBB26A]">The Weather: Radical Acceptance</h2>
+            <p className="leading-relaxed text-[#C0BFBC]">Radical acceptance is a skill from Dialectical Behavior Therapy (DBT). It doesn&apos;t mean you like what&apos;s happening. It means you let the moment be exactly what it is, without fighting it.</p>
+            <p className="mt-4 leading-relaxed text-[#C0BFBC]">We call this the Weather. You can&apos;t argue with the weather, but you can check the forecast and bring a jacket.</p>
+          </div>
+
+          <div className="border border-[#3E6830] bg-[#153009] p-8 shadow-xl">
+            <h2 className="mb-4 text-2xl font-bold text-[#CBB26A]">The Three Dials</h2>
+            <p className="leading-relaxed text-[#C0BFBC]">A lot of people think three things come as a set. If you act tough, people assume you dominate. If you dominate, people assume you top. We push back on that.</p>
+            <p className="mt-4 leading-relaxed text-[#C0BFBC]">We use three dials. Behavior is how you act and carry yourself. Power and submission is how you lead, submit, or dominate. Position is the role you take during sex. These are three separate things. Each dial turns on its own, and you get to set each one for yourself.</p>
+          </div>
+
+          <div className="border border-[#3E6830] bg-[#153009] p-8 shadow-xl">
+            <h2 className="mb-4 text-2xl font-bold text-[#CBB26A]">Safety First</h2>
+            <p className="leading-relaxed text-[#C0BFBC]">Safety first means we build emotional safety before we try to solve problems. It&apos;s a big part of how I do relationship therapy. The fixing can wait. First, the people in the room need to feel safe with each other.</p>
+          </div>
+
           <div className="border border-[#3E6830] bg-[#0A1D08] p-8 shadow-2xl">
             <h2 className="mb-6 text-2xl font-bold text-[#CBB26A]">What We Offer Instead</h2>
             <ul className="space-y-4 text-sm text-[#C0BFBC]">
-              <li><strong className="text-[#CCDEE0]">Scaffolding, not fixing:</strong> We do not believe your executive function needs correction. We build systems around your actual operating system.</li>
+              <li><strong className="text-[#CCDEE0]">Scaffolding, not fixing:</strong> Scaffolding is the coping skills or outside cues we place in our lives to make life easier. We do not believe your executive function needs correction. We build systems around your actual operating system.</li>
               <li><strong className="text-[#CCDEE0]">Relational sovereignty:</strong> Desire is not an edge case in this room. Kink, polyamory, non-monogamy, and your specific relational architecture are yours to design.</li>
               <li><strong className="text-[#CCDEE0]">Gender on your timeline:</strong> No required waiting periods. No gatekeeping. No proving you are trans enough.</li>
               <li><strong className="text-[#CCDEE0]">Trauma-informed by default:</strong> Not a checkbox or a wall certification. It is how we structure every session.</li>
