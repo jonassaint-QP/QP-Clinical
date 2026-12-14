@@ -4,7 +4,7 @@ series: ChemSex Series, Episode 1
 byline: Joshua (they/them)
 date: 2026-12-13
 description: The fact sheet for ChemSex Series, Episode 1: what job the drug is doing, key facts, the ideas we lean on, and where to get help.
-listenUrl: https://drive.google.com/file/d/12_B0E8k7sVqsHiXl0SA7HVOKz4CW8JbC/view
+listenUrl: /chemsex-recovery#chemsex-01-why-queer-men-turn-to-chemsex
 listenLabel: Listen to Episode 1
 ---
 ## Our words

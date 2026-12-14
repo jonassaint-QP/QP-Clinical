@@ -39,14 +39,14 @@ const episodes: Episode[] = [
   },
   {
     number: 2,
-    slug: 'chemsex-02-the-comedown-and-shame-loop',
-    title: 'The Chemsex Comedown and Shame Loop',
-    tagline: "The Monday after isn't a punishment.",
+    slug: 'chemsex-02-risks-and-harm-reduction',
+    title: 'Chemsex Risks and Harm Reduction',
+    tagline: "You can't make good choices about something nobody will describe to you plainly.",
     summary: [
-      "It's a body and a brain running on empty, and a shame loop that's easy to mistake for the truth about you. This episode explains what the crash actually is, why the low after a weekend can feel so dark, and why that feeling deserves to be taken seriously rather than toughed out alone.",
-      'Then we map the loop itself: shame, use, quiet, crash, more shame. We talk about what happens in your head after a slip, and why the verdict your Internal Courtroom hands down is not the same as the facts. Change is a range, not a switch, and you get to decide what it looks like for you.',
+      'This is the plain description, with no lecture attached. We talk about the drugs most often involved in chemsex, why mixing them is where much of the danger lives, and the unwritten rules at a party that make it hard for anyone to speak up.',
+      'We cover sexual health without the scare (PrEP, PEP and regular testing), why your body still needs sleep, food and water even when the drugs switch its warning lights off, and how to recognize an emergency and get help. Harm-reduction points come from public-health guidance, not from us, and none of this is medical advice. Nobody has to want to stop to deserve safety and respect.',
     ],
-    topics: ['What the crash is', 'Why the low can feel dangerous', 'The shame loop', 'Changing your use, your way', 'Where the help is'],
+    topics: ['The drugs, plainly', 'Why mixing is risky', 'Sexual health without the scare', 'When someone won’t wake up'],
   },
   {
     number: 3,
@@ -63,7 +63,18 @@ const episodes: Episode[] = [
   },
   {
     number: 4,
-    slug: 'chemsex-04-why-sober-sex-feels-flat',
+    slug: 'chemsex-04-the-comedown-and-shame-loop',
+    title: 'The Chemsex Comedown and Shame Loop',
+    tagline: "The Monday after isn't a punishment.",
+    summary: [
+      "It's a body and a brain running on empty, and a shame loop that's easy to mistake for the truth about you. This episode explains what the crash actually is, why the low after a weekend can feel so dark, and why that feeling deserves to be taken seriously rather than toughed out alone.",
+      'Then we map the loop itself: shame, use, quiet, crash, more shame. We talk about what happens in your head after a slip, and why the verdict your Internal Courtroom hands down is not the same as the facts. Change is a range, not a switch, and you get to decide what it looks like for you.',
+    ],
+    topics: ['What the crash is', 'Why the low can feel dangerous', 'The shame loop', 'Changing your use, your way', 'Where the help is'],
+  },
+  {
+    number: 5,
+    slug: 'chemsex-05-why-sober-sex-feels-flat',
     title: 'Why Sober Sex Feels Flat After Chemsex',
     tagline: 'Both can be relearned.',
     summary: [
@@ -71,17 +82,6 @@ const episodes: Episode[] = [
       'We look at letting touch be neutral before it has to be exciting, and then turn to partners, friends and family: how to love someone who uses without becoming the police, how to have the honest conversation, and what closeness needs to feel safe again.',
     ],
     topics: ['Why sober sex can feel flat', 'Desire as accelerator and brakes', 'Letting touch be neutral first', 'For the people who love someone who uses'],
-  },
-  {
-    number: 5,
-    slug: 'chemsex-05-risks-and-harm-reduction',
-    title: 'Chemsex Risks and Harm Reduction',
-    tagline: "You can't make good choices about something nobody will describe to you plainly.",
-    summary: [
-      'This is the plain description, with no lecture attached. We talk about the drugs most often involved in chemsex, why mixing them is where much of the danger lives, and the unwritten rules at a party that make it hard for anyone to speak up.',
-      'We cover sexual health without the scare (PrEP, PEP and regular testing), why your body still needs sleep, food and water even when the drugs switch its warning lights off, and how to recognize an emergency and get help. Harm-reduction points come from public-health guidance, not from us, and none of this is medical advice. Nobody has to want to stop to deserve safety and respect.',
-    ],
-    topics: ['The drugs, plainly', 'Why mixing is risky', 'Sexual health without the scare', 'When someone won’t wake up'],
   },
 ];
 
