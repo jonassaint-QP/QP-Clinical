@@ -8,7 +8,7 @@ const faqs = [
       'Yes. Queer Pathways is in-network with Aetna in Pennsylvania. Your Aetna plan can be used for your first session, individual therapy, and couples therapy when your plan covers it.',
   },
   {
-    question: 'Do I need to live in Philadelphia?',
+    question: 'Do I need to live in a certain city?',
     answer:
       'No. All sessions are online, so you can be anywhere in Pennsylvania. You need to be in Pennsylvania during each session.',
   },
@@ -39,8 +39,8 @@ export default function AetnaTherapistPage() {
     <InsurancePlanPage
       planName="Aetna"
       title="Queer-Affirming Therapist Who Takes Aetna in Pennsylvania | Telehealth"
-      description="Online therapy with Joshua Jonassaint, LCSW, in-network with Aetna in Pennsylvania. Individual and couples therapy for queer preteens, teens, and adults in Philadelphia and anywhere in PA."
-      heading="Queer Therapy That Takes Aetna, in Philadelphia and Across Pennsylvania"
+      description="Online therapy with Joshua Jonassaint, LCSW, in-network with Aetna in Pennsylvania. Individual and couples therapy for queer preteens, teens, and adults anywhere in Pennsylvania."
+      heading="Queer Therapy That Takes Aetna, Across Pennsylvania"
       intro={
         <>
           <p>
@@ -91,7 +91,7 @@ export default function AetnaTherapistPage() {
                 one for therapy questions. It usually gets you a faster, clearer answer.
               </p>
               <p>
-                Lots of Philadelphia-area employers, universities, and hospitals offer Aetna plans. If you got your plan
+                Lots of Pennsylvania employers, universities, and hospitals offer Aetna plans. If you got your plan
                 through work, your HR or benefits office can also tell you what your mental health coverage looks like.
               </p>
             </>

@@ -13,7 +13,7 @@ const faqs = [
       'No. Independence Blue Cross (IBX) is a different company, and most Blue Cross cards in Philadelphia and its suburbs are from IBX. We are not in-network with IBX right now. If your IBX plan has out-of-network benefits, you can still use Thrizer or a superbill.',
   },
   {
-    question: 'Do I need to live near Pittsburgh or Philadelphia?',
+    question: 'Do I need to live in a certain city?',
     answer:
       'No. All sessions are online, so you can be anywhere in Pennsylvania. You need to be in Pennsylvania during each session.',
   },
@@ -48,11 +48,7 @@ export default function HighmarkTherapistPage() {
             plan for therapy with Joshua Jonassaint, LCSW, an affirming therapist for queer preteens, teens, adults, and couples.
           </p>
           <p>
-            All sessions are online, so you can join from{' '}
-            <Link href="/pittsburgh-queer-therapy" className="font-semibold text-[#D3B127] hover:underline">
-              Pittsburgh
-            </Link>
-            , Erie, Harrisburg, Philadelphia, or anywhere in between.
+            All sessions are online, so you can join from anywhere in Pennsylvania.
           </p>
         </>
       }

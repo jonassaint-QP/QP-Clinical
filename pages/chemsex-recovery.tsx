@@ -8,9 +8,9 @@ import { LgbtqCrisisLines } from '../components/LgbtqCrisisLines';
 
 const siteUrl = 'https://queerpathways.org';
 const pagePath = '/chemsex-recovery';
-const pageTitle = 'Chemsex & Recovery Podcast for Gay and Queer Men | Philadelphia Therapy';
+const pageTitle = 'Chemsex & Recovery Podcast for Gay and Queer Men | Pennsylvania Therapy';
 const pageDescription =
-  'Unmapped Terrain, a free podcast series on chemsex and recovery for gay, bi, and queer men: why we use, the comedown, consent, sober sex, and harm reduction. Judgment-free telehealth therapy in Philadelphia and across Pennsylvania.';
+  'Unmapped Terrain, a free podcast series on chemsex and recovery for gay, bi, and queer men: why we use, the comedown, consent, sober sex, and harm reduction. Judgment-free telehealth therapy anywhere in Pennsylvania.';
 
 // Episodes of the Unmapped Terrain chemsex series. Audio files live in public/podcast/.
 // An episode's player only appears once its file is there, so the written summary can go
@@ -99,7 +99,7 @@ const faqs = [
   {
     question: 'Can I get therapy for chemsex online in Pennsylvania?',
     answer:
-      'Yes. Queer Pathways offers affirming, trauma-informed telehealth therapy for gay, bi, and queer men anywhere in Pennsylvania, including Philadelphia. Queer Pathways is in-network with Aetna, Curative, and Highmark Blue Cross Blue Shield.',
+      'Yes. Queer Pathways offers affirming, trauma-informed telehealth therapy for gay, bi, and queer men anywhere in Pennsylvania. Queer Pathways is in-network with Aetna, Curative, and Highmark Blue Cross Blue Shield.',
   },
   {
     question: 'Are the people in the episodes real clients?',
@@ -232,7 +232,7 @@ export default function ChemsexRecoveryPage({ audioSlugs }: ChemsexRecoveryProps
         </ol>
 
         <section className="mt-12 border border-[#3E6830] bg-[#153009] p-6 sm:p-8">
-          <h2 className="mb-4 text-2xl font-bold text-[#CBB26A]">Chemsex Therapy in Philadelphia and Across Pennsylvania</h2>
+          <h2 className="mb-4 text-2xl font-bold text-[#CBB26A]">Chemsex Therapy Across Pennsylvania</h2>
           <p className="mb-4 text-sm leading-relaxed text-[#C0BFBC]">
             If the podcast hit close to home, you don&apos;t have to sort it out alone. Joshua Jonassaint, LCSW, offers judgment-free, trauma-informed therapy for gay, bi, and queer men whose sex life and substance use have become tangled together, including what happens to desire and intimacy when you change the pattern. All sessions are by secure telehealth anywhere in Pennsylvania.
           </p>
@@ -243,7 +243,7 @@ export default function ChemsexRecoveryPage({ audioSlugs }: ChemsexRecoveryProps
             </Link>
             ,{' '}
             <Link href="/gay-mens-therapy-philadelphia" className="font-semibold text-[#D3B127] hover:underline">
-              therapy for gay, bi &amp; queer men in Philadelphia
+              therapy for gay, bi &amp; queer men
             </Link>
             , or the free{' '}
             <Link href="/resources/safety-plan" className="font-semibold text-[#D3B127] hover:underline">

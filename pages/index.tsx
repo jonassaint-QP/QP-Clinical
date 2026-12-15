@@ -15,8 +15,8 @@ export default function LandingPage() {
 
   return (
     <ClinicalShell
-      title="Queer & Gay-Affirming Therapist in Philadelphia, PA | Telehealth | Queer Pathways"
-      description="Affirming online therapy for gay, bi, trans, and queer preteens, teens, and adults in Philadelphia and across Pennsylvania. Individual and couples therapy with Joshua Jonassaint, LCSW."
+      title="Queer & Gay-Affirming Therapist in Pennsylvania | Telehealth | Queer Pathways"
+      description="Affirming online therapy for gay, bi, trans, and queer preteens, teens, and adults anywhere in Pennsylvania. Individual and couples therapy with Joshua Jonassaint, LCSW."
     >
         <div className="mx-auto max-w-5xl px-4 py-16 text-center">
           <div className="mb-6 flex justify-center">
@@ -38,10 +38,10 @@ export default function LandingPage() {
             Somatic Sovereignty for the Double-Outsider
           </p>
           <h1 className="mb-6 text-4xl font-extrabold tracking-tight text-[#CBB26A] sm:text-5xl">
-            Queer &amp; Gay-Affirming Therapy in Philadelphia and Across Pennsylvania
+            Queer &amp; Gay-Affirming Therapy Across Pennsylvania
           </h1>
           <p className="mb-8 text-lg leading-relaxed text-[#C0BFBC]">
-            We don't do sterile corporate wellness speak. We don't do clinical pathologizing. We build clinical architecture for survival, agency, and pleasure—specializing in gay, bi, and queer men, non-binary folks, and neurodivergent professionals navigating total identity-homelessness and chronic metabolic burnout across Pennsylvania. Individual and couples therapy by secure telehealth, from Philly to Pittsburgh.
+            We don't do sterile corporate wellness speak. We don't do clinical pathologizing. We build clinical architecture for survival, agency, and pleasure—specializing in gay, bi, and queer men, non-binary folks, and neurodivergent professionals navigating total identity-homelessness and chronic metabolic burnout across Pennsylvania. Individual and couples therapy by secure telehealth, anywhere in Pennsylvania.
           </p>
 
           <div className="mb-8 inline-block border border-[#3E6830] bg-[#0A1D08] px-4 py-2.5 text-xs tracking-wide text-[#CBB26A]">

@@ -34,8 +34,8 @@ export default function CurativeTherapistPage() {
     <InsurancePlanPage
       planName="Curative"
       title="Queer-Affirming Therapist Who Takes Curative in Pennsylvania | Telehealth"
-      description="Online therapy with Joshua Jonassaint, LCSW, in-network with Curative. Individual and couples therapy for queer preteens, teens, and adults in Philadelphia and anywhere in PA."
-      heading="Queer Therapy That Takes Curative, in Philadelphia and Across Pennsylvania"
+      description="Online therapy with Joshua Jonassaint, LCSW, in-network with Curative. Individual and couples therapy for queer preteens, teens, and adults anywhere in Pennsylvania."
+      heading="Queer Therapy That Takes Curative, Across Pennsylvania"
       intro={
         <>
           <p>
@@ -43,15 +43,7 @@ export default function CurativeTherapistPage() {
             Jonassaint, LCSW, an affirming therapist for queer preteens, teens, adults, and couples.
           </p>
           <p>
-            All sessions are online, so you can join from{' '}
-            <Link href="/philly-queer-therapy" className="font-semibold text-[#D3B127] hover:underline">
-              Philadelphia
-            </Link>
-            ,{' '}
-            <Link href="/pittsburgh-queer-therapy" className="font-semibold text-[#D3B127] hover:underline">
-              Pittsburgh
-            </Link>
-            , or anywhere in Pennsylvania.
+            All sessions are online, so you can join from anywhere in Pennsylvania.
           </p>
         </>
       }
