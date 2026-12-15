@@ -209,7 +209,7 @@ export function InsurancePlanPage({
               all services
             </Link>
             , or read{' '}
-            <Link href="/gay-mens-therapy-philadelphia" className={linkClass}>
+            <Link href="/gay-mens-therapy-pennsylvania" className={linkClass}>
               therapy for gay, bi and queer men
             </Link>
             .

@@ -28,10 +28,9 @@ export const faqs: Faq[] = [
       'Online only. Every session is by secure telehealth, and you need to be physically in Pennsylvania during each session. There is no public office, so you can do therapy from your couch or wherever you feel safe and private.',
   },
   {
-    question: 'Do you see clients in Philadelphia?',
+    question: 'Do I need to live in a certain city?',
     answer:
-      'Yes. Queer Pathways works with clients in Philadelphia and the surrounding counties, and anywhere else in Pennsylvania, from Philly to Pittsburgh.',
-    link: { href: '/philly-queer-therapy', label: 'Queer therapy in Philadelphia and Pennsylvania' },
+      'No. Queer Pathways works with clients anywhere in Pennsylvania. All sessions are online; you need to be in Pennsylvania during each session.',
   },
   {
     question: 'Who is the therapist?',
@@ -48,7 +47,7 @@ export const faqs: Faq[] = [
     question: 'Do you specialize in therapy for gay, bi, and queer men?',
     answer:
       'Yes. A lot of the work here is with gay, bi, and queer men, including men who are questioning, coming out later in life, or who have sex with men without using any label. Common topics are shame, dating and the apps, relationships, sex, and identity.',
-    link: { href: '/gay-mens-therapy-philadelphia', label: "Therapy for gay, bi, and queer men" },
+    link: { href: '/gay-mens-therapy-pennsylvania', label: "Therapy for gay, bi, and queer men" },
   },
   {
     question: 'Do you offer couples therapy?',

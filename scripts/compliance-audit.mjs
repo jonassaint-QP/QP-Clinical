@@ -163,7 +163,7 @@ const requiredRoutes = [
   'philosophy.tsx',
   'coaching.tsx',
   'consultation.tsx',
-  'philly-queer-therapy.tsx',
+  'queer-therapy-pennsylvania.tsx',
   'terms.tsx',
   'privacy.tsx',
   'gfe.tsx',

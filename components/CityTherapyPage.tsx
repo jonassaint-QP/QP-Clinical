@@ -3,8 +3,8 @@ import Link from 'next/link';
 import type { ReactNode } from 'react';
 import { ClinicalShell } from './ClinicalShell';
 
-// Shared layout for city pages (Philadelphia, Pittsburgh). The practice is online only,
-// so a city page is about reaching people in that area, never a local office.
+// Layout for the statewide location page (/queer-therapy-pennsylvania). The practice is
+// online only, so this page is about reaching people anywhere in PA, never a local office.
 // No street address anywhere (the compliance audit checks for one).
 
 export interface CityFaq {

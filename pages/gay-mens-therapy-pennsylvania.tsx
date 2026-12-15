@@ -2,9 +2,9 @@ import Head from 'next/head';
 import Link from 'next/link';
 import { ClinicalShell } from '../components/ClinicalShell';
 
-const pageTitle = 'Therapy for Gay, Bi & Queer Men in Philadelphia, PA | Telehealth';
+const pageTitle = 'Therapy for Gay, Bi & Queer Men in Pennsylvania | Telehealth';
 const pageDescription =
-  'Affirming online therapy for gay, bi, and queer men in Philadelphia and across Pennsylvania. Shame, dating, chemsex, kink, open relationships, ADHD, and couples work with Joshua Jonassaint, LCSW. In-network with Aetna, Highmark BCBS, and Curative.';
+  'Affirming online therapy for gay, bi, and queer men anywhere in Pennsylvania. Shame, dating, chemsex, kink, open relationships, ADHD, and couples work with Joshua Jonassaint, LCSW. In-network with Aetna, Highmark BCBS, and Curative.';
 
 const reasons: { title: string; body: string; link?: { href: string; label: string } }[] = [
   {
@@ -36,9 +36,9 @@ const reasons: { title: string; body: string; link?: { href: string; label: stri
 
 const faqs = [
   {
-    question: 'Do you only see clients in Philadelphia?',
+    question: 'Do I need to live in a certain city?',
     answer:
-      'No. All sessions are by secure telehealth, so anyone physically located in Pennsylvania during the session can work with Queer Pathways, from Philly and the surrounding counties to Pittsburgh.',
+      'No. All sessions are by secure telehealth, so you can live anywhere in Pennsylvania. You just need to be in the state during each session.',
   },
   {
     question: 'Do you take insurance?',
@@ -77,10 +77,10 @@ export default function GayMensTherapyPage() {
         <header className="mb-12 border-l-4 border-[#D3B127] bg-[#0A1D08] p-6 sm:p-8">
           <p className="mb-3 text-xs font-bold uppercase text-[#D3B127]">Pennsylvania • LCSW CW023073 • Telehealth</p>
           <h1 className="mb-5 text-3xl font-extrabold tracking-normal text-[#CBB26A] sm:text-4xl">
-            Therapy for Gay, Bi &amp; Queer Men in Philadelphia and Across Pennsylvania
+            Therapy for Gay, Bi &amp; Queer Men Across Pennsylvania
           </h1>
           <p className="max-w-3xl text-lg leading-relaxed text-[#C0BFBC]">
-            It&apos;s exhausting to perform for an invisible audience. You are not a metric to be optimized; you are worthy of messy, uncurated joy. Queer Pathways offers affirming, trauma-informed therapy for gay, bi, and queer men in Philadelphia and anywhere in Pennsylvania, all by secure telehealth. You don&apos;t have to edit yourself to get support.
+            It&apos;s exhausting to perform for an invisible audience. You are not a metric to be optimized; you are worthy of messy, uncurated joy. Queer Pathways offers affirming, trauma-informed therapy for gay, bi, and queer men anywhere in Pennsylvania, all by secure telehealth. You don&apos;t have to edit yourself to get support.
           </p>
         </header>
 

@@ -9,13 +9,13 @@ export default function ServicesPage() {
   return (
     <ClinicalShell
       title="Individual & Couples Therapy for Queer Preteens, Teens & Adults in PA | Queer Pathways"
-      description="Telehealth individual and couples therapy for gay, bi, trans, and queer preteens, teens, and adults in Philadelphia and across Pennsylvania. Trauma, shame, ADHD, burnout, relationships, kink, and gender care."
+      description="Telehealth individual and couples therapy for gay, bi, trans, and queer preteens, teens, and adults anywhere in Pennsylvania. Trauma, shame, ADHD, burnout, relationships, kink, and gender care."
     >
       <div className="mx-auto max-w-5xl px-4 py-16">
         <div className="mb-12 text-center">
           <h1 className="text-3xl font-extrabold tracking-tight text-[#CBB26A] sm:text-5xl">THREE PATHWAYS. ONE RADICAL PREMISE.</h1>
           <p className="mt-4 text-lg text-[#CCDEE0]">Your identity is not a problem to be managed. We build clinical care around the architecture you already have.</p>
-          <p className="mt-4 text-base text-[#C0BFBC]">Individual and couples therapy for gay, bi, trans, and queer preteens, teens, and adults in Philadelphia and anywhere in Pennsylvania, by secure telehealth. Common reasons people reach out: anxiety, depression, trauma, shame, coming out, relationship and couples issues, ADHD, and burnout.</p>
+          <p className="mt-4 text-base text-[#C0BFBC]">Individual and couples therapy for gay, bi, trans, and queer preteens, teens, and adults anywhere in Pennsylvania, by secure telehealth. Common reasons people reach out: anxiety, depression, trauma, shame, coming out, relationship and couples issues, ADHD, and burnout.</p>
           <p className="mt-4 text-base text-[#C0BFBC]"><strong className="text-[#CBB26A]">Preteens and teens:</strong> Joshua spent six years in adolescent psychiatry. Parents and guardians can reach out to book for their child.</p>
         </div>
 

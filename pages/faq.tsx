@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { ClinicalShell } from '../components/ClinicalShell';
 import { faqs, faqPageJsonLd } from '../lib/faqs';
 
-const pageTitle = 'FAQ: Queer Therapy in Philadelphia & Pennsylvania | Insurance, Cost, Telehealth | Queer Pathways';
+const pageTitle = 'FAQ: Queer Therapy in Pennsylvania | Insurance, Cost, Telehealth | Queer Pathways';
 const pageDescription =
   'Straight answers about Queer Pathways: insurance (Aetna, Highmark BCBS, Curative), fees, online therapy across Pennsylvania, couples therapy, and therapy for gay, bi, and queer men.';
 
