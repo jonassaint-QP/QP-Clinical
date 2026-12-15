@@ -15,6 +15,19 @@
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
     Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https:; frame-ancestors 'none'; base-uri 'self'; object-src 'none'"
 
+# The Philadelphia and Pittsburgh pages were merged into one statewide page (2026-12-14).
+[[redirects]]
+  from = "/philly-queer-therapy"
+  to = "/queer-therapy-pennsylvania"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/pittsburgh-queer-therapy"
+  to = "/queer-therapy-pennsylvania"
+  status = 301
+  force = true
+
 # The storefront page was removed; send old links home.
 [[redirects]]
   from = "/shop"

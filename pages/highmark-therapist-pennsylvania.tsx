@@ -91,11 +91,7 @@ export default function HighmarkTherapistPage() {
               <p>
                 Because every session is online, you don&apos;t have to live near us. You can use your Highmark plan from
                 anywhere in the state, as long as you&apos;re in Pennsylvania during each session. See{' '}
-                <Link href="/pittsburgh-queer-therapy" className="font-semibold text-[#D3B127] hover:underline">
-                  therapy in Pittsburgh
-                </Link>{' '}
-                or{' '}
-                <Link href="/philly-queer-therapy" className="font-semibold text-[#D3B127] hover:underline">
+                <Link href="/queer-therapy-pennsylvania" className="font-semibold text-[#D3B127] hover:underline">
                   therapy across Pennsylvania
                 </Link>
                 .

@@ -117,7 +117,7 @@ export function ClinicalShell({
           </Link>
           <nav aria-label="Primary navigation" className="flex flex-wrap items-center gap-x-6 gap-y-2 text-sm font-medium">
             <Link href="/services" className={navigationClass('/services')} aria-current={router.pathname === '/services' ? 'page' : undefined}>Services</Link>
-            <Link href="/philly-queer-therapy" className={navigationClass('/philly-queer-therapy')} aria-current={router.pathname === '/philly-queer-therapy' ? 'page' : undefined}>Pennsylvania</Link>
+            <Link href="/queer-therapy-pennsylvania" className={navigationClass('/queer-therapy-pennsylvania')} aria-current={router.pathname === '/queer-therapy-pennsylvania' ? 'page' : undefined}>Pennsylvania</Link>
             <Link href="/philosophy" className={navigationClass('/philosophy')} aria-current={router.pathname === '/philosophy' ? 'page' : undefined}>Philosophy</Link>
             <Link href="/coaching" className={navigationClass('/coaching')} aria-current={router.pathname === '/coaching' ? 'page' : undefined}>Coaching</Link>
             <Link href="/consultation" className={navigationClass('/consultation')} aria-current={router.pathname === '/consultation' ? 'page' : undefined}>Supervision</Link>
@@ -143,13 +143,12 @@ export function ClinicalShell({
       <footer className="border-t border-[#3E6830] bg-[#0A1D08] py-8 text-center text-xs text-[#C0BFBC]">
         <div className="mx-auto max-w-7xl space-y-3 px-4">
           <p>
-            <Link href="/philly-queer-therapy" className="text-[#CCDEE0] hover:text-[#CBB26A]">
+            <Link href="/queer-therapy-pennsylvania" className="text-[#CCDEE0] hover:text-[#CBB26A]">
               Queer Pathways Telehealth • Pennsylvania (CW023073)
             </Link>
           </p>
           <nav aria-label="Therapy by location and insurance" className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-[#CCDEE0]">
-            <Link href="/philly-queer-therapy" className="hover:underline">Pennsylvania &amp; Philadelphia</Link>
-            <Link href="/pittsburgh-queer-therapy" className="hover:underline">Pittsburgh</Link>
+            <Link href="/queer-therapy-pennsylvania" className="hover:underline">Pennsylvania</Link>
             <Link href="/aetna-therapist-pennsylvania" className="hover:underline">Aetna</Link>
             <Link href="/highmark-therapist-pennsylvania" className="hover:underline">Highmark</Link>
             <Link href="/curative-therapist-pennsylvania" className="hover:underline">Curative</Link>

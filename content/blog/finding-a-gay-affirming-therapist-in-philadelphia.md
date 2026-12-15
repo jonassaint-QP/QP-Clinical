@@ -41,6 +41,6 @@ Research on therapy keeps finding that the relationship between you and your the
 
 ## If you're in Pennsylvania
 
-Queer Pathways offers affirming telehealth therapy for gay, bi, trans, and queer adults anywhere in Pennsylvania, including individual and couples sessions. If this guide sounded like the kind of conversation you want to have, [book an intake assessment](/#therapy-notes-widget) or read more about [therapy in Philadelphia](/philly-queer-therapy).
+Queer Pathways offers affirming telehealth therapy for gay, bi, trans, and queer adults anywhere in Pennsylvania, including individual and couples sessions. If this guide sounded like the kind of conversation you want to have, [book an intake assessment](/#therapy-notes-widget) or read more about [therapy across Pennsylvania](/queer-therapy-pennsylvania).
 
 And if we're not the right fit, keep looking. You deserve someone who gets it on the first try.
