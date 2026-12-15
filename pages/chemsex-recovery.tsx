@@ -242,7 +242,7 @@ export default function ChemsexRecoveryPage({ audioSlugs }: ChemsexRecoveryProps
               What Happens to Desire After Chemsex
             </Link>
             ,{' '}
-            <Link href="/gay-mens-therapy-philadelphia" className="font-semibold text-[#D3B127] hover:underline">
+            <Link href="/gay-mens-therapy-pennsylvania" className="font-semibold text-[#D3B127] hover:underline">
               therapy for gay, bi &amp; queer men
             </Link>
             , or the free{' '}

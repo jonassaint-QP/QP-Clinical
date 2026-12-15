@@ -28,6 +28,12 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/gay-mens-therapy-philadelphia"
+  to = "/gay-mens-therapy-pennsylvania"
+  status = 301
+  force = true
+
 # The storefront page was removed; send old links home.
 [[redirects]]
   from = "/shop"

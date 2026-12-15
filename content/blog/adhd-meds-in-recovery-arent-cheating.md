@@ -92,7 +92,7 @@ This one is an ADHD skill. ADHD brains often blank out in doctor visits. You wal
 
 Chapter 10 is named for "Better Boat" by Kenny Chesney. It's about storms you can't control. You can't stop the waves, so you learn to build a sturdier boat and keep going. That's what Alex did. They couldn't make life calm, so they added ballast. Medicine, clear agreements, trees, and people who show up. It's the pick because it's gentle about getting stronger. You don't have to be tougher. You just need a better boat.
 
-**Keep reading:** our free [ADHD Survival Guide](/resources/adhd-survival-guide), [What Happens to Desire After Chemsex](/blog/what-happens-to-desire-after-chemsex), [The Architecture of Attachment](/blog/the-architecture-of-attachment-moving-from-fixer-to-safe-harbor), and [therapy for gay men in Philadelphia](/gay-mens-therapy-philadelphia). Want the science on ADHD? Start with [Dr. Russell Barkley](https://www.russellbarkley.org/).
+**Keep reading:** our free [ADHD Survival Guide](/resources/adhd-survival-guide), [What Happens to Desire After Chemsex](/blog/what-happens-to-desire-after-chemsex), [The Architecture of Attachment](/blog/the-architecture-of-attachment-moving-from-fixer-to-safe-harbor), and [therapy for gay men in Pennsylvania](/gay-mens-therapy-pennsylvania). Want the science on ADHD? Start with [Dr. Russell Barkley](https://www.russellbarkley.org/).
 
 This is part 5 of our *Pathways to Presence* series. Previous: [Why Good Love Feels Scary](/blog/why-good-love-feels-scary) · Next: [Chosen Family Can Heal Old Wounds](/blog/chosen-family-can-heal-old-wounds).
 

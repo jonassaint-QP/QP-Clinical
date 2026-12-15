@@ -29,7 +29,7 @@ export default function PennsylvaniaQueerTherapyPage() {
           body: (
             <>
               Shame, dating apps, chemsex, kink, and open relationships, with no explaining. See{' '}
-              <Link href="/gay-mens-therapy-philadelphia" className={linkClass}>
+              <Link href="/gay-mens-therapy-pennsylvania" className={linkClass}>
                 therapy for gay, bi &amp; queer men
               </Link>
               .

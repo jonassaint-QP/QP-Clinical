@@ -47,7 +47,7 @@ export const faqs: Faq[] = [
     question: 'Do you specialize in therapy for gay, bi, and queer men?',
     answer:
       'Yes. A lot of the work here is with gay, bi, and queer men, including men who are questioning, coming out later in life, or who have sex with men without using any label. Common topics are shame, dating and the apps, relationships, sex, and identity.',
-    link: { href: '/gay-mens-therapy-philadelphia', label: "Therapy for gay, bi, and queer men" },
+    link: { href: '/gay-mens-therapy-pennsylvania', label: "Therapy for gay, bi, and queer men" },
   },
   {
     question: 'Do you offer couples therapy?',
