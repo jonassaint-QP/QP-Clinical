@@ -29,6 +29,7 @@ export default function ServicesPage() {
             <h2 className="mb-3 text-xl font-bold text-[#CBB26A]">2. Relational Sovereignty</h2>
             <p className="mb-4 text-xs font-semibold text-[#D3B127]">Kink, Polyamory, Attachment Repair & Desire</p>
             <p className="text-sm leading-relaxed text-[#C0BFBC]">Non-monogamy and kink are not disclosures here; they are data. Kink-fluent care with zero Ambiguity Tax, polyamory and NRE management, attachment repair for the multiply relational brain, and sex therapy for queer bodies.</p>
+            <Link href="/kink-affirming-therapy-pennsylvania" className="mt-4 inline-block text-sm font-semibold text-[#D3B127] hover:underline">Kink-affirming therapy</Link>
           </section>
           <section className="flex flex-col justify-between border border-[#3E6830] bg-[#153009] p-6 shadow-xl">
             <h2 className="mb-3 text-xl font-bold text-[#CBB26A]">3. Gender Story Prep</h2>

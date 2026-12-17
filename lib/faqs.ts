@@ -58,6 +58,7 @@ export const faqs: Faq[] = [
     question: 'Are you kink-friendly and poly-affirming?',
     answer:
       'Yes. Kink, leather, open relationships, and polyamory are welcome here without judgment. You will not have to explain or defend how you love.',
+    link: { href: '/kink-affirming-therapy-pennsylvania', label: 'Kink-affirming therapy' },
   },
   {
     question: 'Do I have to be sober to start therapy?',
