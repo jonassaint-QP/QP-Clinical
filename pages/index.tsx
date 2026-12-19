@@ -48,13 +48,19 @@ export default function LandingPage() {
             Joshua Jonassaint, LCSW • Pennsylvania License CW023073
           </div>
 
-          <div>
+          <div className="flex flex-col items-center justify-center gap-4 sm:flex-row">
             <button
               onClick={scrollToBookingWidget}
               className="inline-block border-0 bg-[#D3B127] px-8 py-4 text-lg font-bold text-[#020501] shadow-lg transition-all duration-200 hover:bg-[#CBB26A] hover:shadow-[0_0_16px_rgba(203,178,106,0.4)]"
             >
               Book Your First Session
             </button>
+            <Link
+              href="/blog/nothing-here-is-broken-only-unmapped"
+              className="inline-block border-2 border-[#D3B127] bg-transparent px-8 py-4 text-lg font-bold text-[#D3B127] shadow-lg transition-all duration-200 hover:bg-[#153009] hover:shadow-[0_0_16px_rgba(203,178,106,0.4)]"
+            >
+              Get to Know Queer Pathways
+            </Link>
           </div>
 
           {/* Bespoke Standards of Care Cards */}
