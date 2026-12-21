@@ -2,6 +2,8 @@
 title: The Second Ring: Navigating the Anatomy of the Unmapped
 description: Step into the dimly lit corridor of the West Philly night where the air carries the scent of rain on hot asphalt and the faint hum of a city that never…
 date: 2026-05-01
+image: /images/blog/the-second-ring-navigating-the-anatomy-of-the-unmapped.jpg
+imageAlt: A man in a long dark coat walks a lit garden path at twilight.
 ---
 
 Step into the dimly lit corridor of the West Philly night where the air carries the scent of rain on hot asphalt and the faint hum of a city that never quite sleeps. We are not here to discuss the sanitized, suburban versions of intimacy found in glossy magazines. We are here to map the territory the medical establishment left for dead. Welcome to the first installment of our fifteen-episode Sovereign Bodies arc. This is more than a blog post. This is a clinical intervention into the topography of the body. We are moving away from the Internal Courtroom where the Auditor sits in judgment and into a space of clinical architecture. Nothing here is broken, only Unmapped.

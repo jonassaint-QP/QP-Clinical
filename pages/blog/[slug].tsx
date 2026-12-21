@@ -3,7 +3,7 @@ import Head from 'next/head';
 import Link from 'next/link';
 import { ClinicalShell } from '../../components/ClinicalShell';
 import { getAllPosts, getPost } from '../../lib/blog';
-import { formatPostDate, type Post } from '../../lib/blog-types';
+import { formatPostDate, ogImageFor, type Post } from '../../lib/blog-types';
 
 interface BlogPostProps {
   post: Post;
@@ -21,6 +21,8 @@ export const getStaticProps: GetStaticProps<BlogPostProps> = async ({ params }) 
 
 export default function BlogPostPage({ post }: BlogPostProps) {
   const url = `https://queerpathways.org/blog/${post.slug}`;
+  const imageUrl = post.image ? `https://queerpathways.org${post.image}` : null;
+  const ogImageUrl = post.image ? `https://queerpathways.org${ogImageFor(post.image)}` : null;
   const articleSchema = {
     '@context': 'https://schema.org',
     '@type': 'BlogPosting',
@@ -28,6 +30,7 @@ export default function BlogPostPage({ post }: BlogPostProps) {
     description: post.description,
     datePublished: post.date,
     mainEntityOfPage: url,
+    ...(imageUrl ? { image: [imageUrl, ogImageUrl] } : {}),
     url,
     author: {
       '@type': 'Person',
@@ -50,6 +53,17 @@ export default function BlogPostPage({ post }: BlogPostProps) {
         <meta property="og:title" content={post.title} />
         <meta property="og:description" content={post.description} />
         <meta property="og:url" content={url} />
+        {ogImageUrl ? (
+          <>
+            <meta property="og:image" content={ogImageUrl} />
+            <meta property="og:image:width" content="1200" />
+            <meta property="og:image:height" content="630" />
+            <meta property="og:image:alt" content={post.imageAlt} />
+            <meta name="twitter:card" content="summary_large_image" />
+            <meta name="twitter:image" content={ogImageUrl} />
+            <meta name="twitter:image:alt" content={post.imageAlt} />
+          </>
+        ) : null}
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleSchema).replace(/</g, '\\u003c') }} />
       </Head>
 
@@ -62,6 +76,19 @@ export default function BlogPostPage({ post }: BlogPostProps) {
           <h1 className="mb-4 text-3xl font-extrabold tracking-normal text-[#CBB26A] sm:text-4xl">{post.title}</h1>
           <p className="text-sm text-[#C0BFBC]">By Joshua Jonassaint, LCSW &bull; Pennsylvania License CW023073</p>
         </header>
+
+        {post.image ? (
+          <figure className="mb-10">
+            <img
+              src={post.image}
+              alt={post.imageAlt}
+              width={1500}
+              height={1000}
+              fetchPriority="high"
+              className="h-auto w-full border border-[#3E6830]"
+            />
+          </figure>
+        ) : null}
 
         <div className="blog-prose" dangerouslySetInnerHTML={{ __html: post.html }} />
 

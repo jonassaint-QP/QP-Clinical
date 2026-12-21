@@ -3,6 +3,8 @@ title: Consent Before Contact
 description: How gay men can use dating, hookup, and kink apps with consent first: profiles as armor, negotiation before meeting, aftercare, and DBT skills for the grid.
 date: 2026-09-01
 substackUrl: https://queerpathways.substack.com/p/consent-before-contact
+image: /images/blog/consent-before-contact.jpg
+imageAlt: A therapist and client talk across a table in a plant-filled office, negotiating before anything begins.
 ---
 
 Open the app.

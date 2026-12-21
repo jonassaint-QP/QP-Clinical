@@ -2,6 +2,8 @@
 title: The Erotic Architect: Decoding the 'What Are You Into?' Trap
 description: Ask a gay man with ADHD what he is into, and watch the system overheat.
 date: 2026-05-25
+image: /images/blog/the-erotic-architect-decoding-the-what-are-you-into-trap.jpg
+imageAlt: A bearded man sits at a desk in a plant-filled loft, chin in hand, thinking.
 ---
 
 ## Front-load the bullshit first

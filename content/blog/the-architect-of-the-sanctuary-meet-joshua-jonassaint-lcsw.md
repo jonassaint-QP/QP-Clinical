@@ -2,6 +2,8 @@
 title: The Architect of the Sanctuary: Meet Joshua Jonassaint, LCSW
 description: Most people walk into therapy feeling like they are walking into a cross-examination. For years, the world has put you on the stand, demanding you justify…
 date: 2026-03-21
+image: /images/blog/the-architect-of-the-sanctuary-meet-joshua-jonassaint-lcsw.jpg
+imageAlt: The Queer Pathways office: green walls, leather armchairs, bookshelves and the gold centaur logo.
 ---
 
 Most people walk into therapy feeling like they are walking into a cross-examination. For years, the world has put you on the stand, demanding you justify your existence, your identity, and your brain's unique way of processing the world. You've been living in an internal courtroom where the Internal Prosecutor is always loud, the Evidence Locker is overflowing with past medical gaslighting, and the Internal Auditor is obsessively checking the books for any sign of a deficit.

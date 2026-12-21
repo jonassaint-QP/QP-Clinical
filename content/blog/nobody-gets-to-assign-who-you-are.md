@@ -2,6 +2,8 @@
 title: Nobody Gets to Assign Who You Are
 description: "Three things the world mixes up: sex assigned by others, gender and gender expression. A queer therapist explains each one in plain words, with real examples."
 date: 2026-12-22
+image: /images/blog/nobody-gets-to-assign-who-you-are.jpg
+imageAlt: A young trans man in a denim vest stands in a doorway, steady and self-possessed.
 ---
 
 Before you could talk, someone looked at your body and wrote down a word. Boy or girl. You didn't get a vote.

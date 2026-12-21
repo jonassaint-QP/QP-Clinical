@@ -2,6 +2,8 @@
 title: Why Queer and ND Folks Use AI
 description: AI feels safer for queer, autistic and ADHD folks, and that makes sense. Here's how to use it as a bridge back to people, not a place to hide.
 date: 2026-12-07
+image: /images/blog/why-queer-nd-folks-use-ai.jpg
+imageAlt: A man in a dark polo sits at a table by tall windows, calm and present.
 ---
 
 *By Joshua Jonassaint, LCSW*

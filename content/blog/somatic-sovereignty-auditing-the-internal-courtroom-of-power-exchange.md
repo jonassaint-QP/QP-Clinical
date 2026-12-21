@@ -2,6 +2,8 @@
 title: Somatic Sovereignty: Auditing the Internal Courtroom of Power Exchange
 description: The cold dread of the Internal Prosecutor begins the moment the door clicks shut. For the queer, neurodivergent heart, the shift from the public…
 date: 2026-05-19
+image: /images/blog/somatic-sovereignty-auditing-the-internal-courtroom-of-power-exchange.jpg
+imageAlt: A man in full leather gear and cap sits upright in a bright room full of plants.
 ---
 
 The cold dread of the Internal Prosecutor begins the moment the door clicks shut. For the queer, neurodivergent heart, the shift from the public performance of "okay" to the private landscape of desire is often met with a crushing audit. You sit in the silence of your own skin and feel the weight of every societal "should" and "must" pressing against your ribs. This is the bullshit we front-load today: the realization that your internal landscape is not a sanctuary but a courtroom where you are perpetually on trial for the crime of wanting. This internal prosecution uses the smoke detector of your brain, the amygdala, to scream danger at the very moments you reach for intimacy or power exchange. You are not broken, but you are currently being governed by a system designed to keep you small and safe through the mechanism of shame.

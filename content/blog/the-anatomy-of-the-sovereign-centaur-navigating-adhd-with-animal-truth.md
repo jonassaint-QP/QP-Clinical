@@ -2,6 +2,8 @@
 title: The Anatomy of the Sovereign Centaur: Navigating ADHD with Animal Truth
 description: We wake up in a body that feels like a biological contradiction. It is the grit of a Sunday morning where the light hits the dust motes in a leather bound…
 date: 2026-05-27
+image: /images/blog/the-anatomy-of-the-sovereign-centaur-navigating-adhd-with-animal-truth.jpg
+imageAlt: A muscular man in a leather cap and green tee sits in a chair by a window of plants.
 ---
 
 ## The Heavy Weight of the Anatomically Incorrect

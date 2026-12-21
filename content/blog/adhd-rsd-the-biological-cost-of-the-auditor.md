@@ -2,6 +2,8 @@
 title: ADHD/RSD: The Biological Cost of “The Auditor“
 description: If you live with a neurodivergent brain, you are likely already intimately acquainted with a tenant who lives in your mind without paying rent. We call…
 date: 2026-03-03
+image: /images/blog/adhd-rsd-the-biological-cost-of-the-auditor.jpg
+imageAlt: A man sits alone in a dark study, hand over his mouth, bent over an open ledger beneath a sign reading Auditor.
 ---
 
 If you live with a neurodivergent brain, you are likely already intimately acquainted with a tenant who lives in your mind without paying rent. We call this figure The Auditor. The Auditor is a biological alarm system (a primitive neurological mechanism designed to detect environmental threats) that is permanently stuck on the scan-for-threat setting. For those of us with ADHD, this internal system is not just vigilant; it is calibrated to an impossible standard. It is set to trigger a full-body alert approximately fifteen miles per hour before you actually hit the speed limit. It is the part of your brain that insists the house is burning down simply because a pot on the stove has reached a hard boil (a state of vigorous turbulence in a liquid caused by rapid heating).

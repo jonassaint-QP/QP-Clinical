@@ -2,6 +2,8 @@
 title: Rule 9: Front-Loading the Bullshit (The ADHD Metabolic Guide to Not Catfishing Yourself)
 description: The primary reason you are exhausted is not because you have too much to do. It is because you are carrying a metabolic debt that your Internal Auditor…
 date: 2026-05-25
+image: /images/blog/rule-9-front-loading-the-bullshit-the-adhd-metabolic-guide-to-not-catfishing-yourself.jpg
+imageAlt: A broad-shouldered man in a green tee stands in a brick garage in front of a black pickup truck.
 ---
 
 The primary reason you are exhausted is not because you have too much to do. It is because you are carrying a metabolic debt that your Internal Auditor has been compounding for months. In the world of high-performance ADHD management, we refer to this as the metabolic cost of executive dysfunction. When you have a brain that treats a mounting pile of unreturned emails or a cluttered kitchen as a life-threatening predator, your Smoke Detector of the Brain stays in a state of perpetual alarm. This is the "Bullshit" of daily existence. It is the administrative debt, the sensory over-capacity, and the boring tasks that your neurobiology views as an existential threat. If you do not learn to front-load this Bullshit, the Hero inside you will never show up.

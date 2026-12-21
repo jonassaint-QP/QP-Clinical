@@ -2,6 +2,8 @@
 title: The Emergency Exit: ADHD, Capacity Catfishing, and the Dopamine Trap
 description: Rule 9: Front of the Bullshit, Reward the Hero. This is our clinical starting point. Name the metabolic cost of executive dysfunction first. Name the…
 date: 2026-05-25
+image: /images/blog/the-emergency-exit-adhd-capacity-catfishing-and-the-dopamine-trap.jpg
+imageAlt: A man walks past a pickup truck toward the windows of a dim brick garage.
 ---
 
 ## When the Persona Fails, the Brain Seeks the Fail-Safe

@@ -2,6 +2,8 @@
 title: Sunday Somatic Reset: You Are Not a Broken Machine
 description: Sunday evening often arrives with a specific acoustic ecology. It is the sound of the world narrowing down into a series of looming demands. For the…
 date: 2026-05-24
+image: /images/blog/sunday-somatic-reset-you-are-not-a-broken-machine.jpg
+imageAlt: A man stands at a workbench of scattered parts in a brick garage beside a pickup truck.
 ---
 
 Sunday evening often arrives with a specific acoustic ecology. It is the sound of the world narrowing down into a series of looming demands. For the double-outsider, the queer and neurodivergent professional, this transition is not just a shift in the calendar. It is a biological event. You might feel it as a cold dread in the pit of your stomach or a high-frequency hum of overwhelm that makes the simple act of checking your inbox feel like walking into a gale. As Jason Isbell (2017) captures in his song "Anxiety," the experience is often one where even in safety, you remain wide awake and terrified of everything. This is the moment where the Internal Auditor begins its opening statements, litigating every unfinished task and every perceived social failure of the week prior. We are here to offer a different framework for this reset. We are here to remind you that your biology is not a broken machine requiring a repair manual. It is a landscape requiring a Better Captain.

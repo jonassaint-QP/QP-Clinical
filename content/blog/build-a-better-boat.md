@@ -3,6 +3,8 @@ title: "Build a Better Boat"
 description: "You can't calm the water. You can build something that floats in it."
 date: 2026-11-30
 substackUrl: https://queerpathways.substack.com/p/build-a-better-boat
+image: /images/blog/build-a-better-boat.jpg
+imageAlt: A bearded man in a blue button-down sits by a sunny window, calm and settled.
 ---
 
 Most of us were sold the wrong goal. The goal was calm water: a life with no storms, a brain that stops making waves, a family that finally gets it. So we spend years trying to flatten the ocean. That's like trying to keep it from raining by yelling at the sky.

@@ -2,6 +2,8 @@
 title: The TPE Paradox: How Negotiated Surrender Adjourns the Internal Courtroom
 description: For many of us navigating the world as 2SLGBTQ+ individuals with neurodivergent brains, the mind isn’t a quiet sanctuary. It is a high-stakes, 24/7…
 date: 2026-03-26
+image: /images/blog/the-tpe-paradox-how-negotiated-surrender-adjourns-the-internal-courtroom.jpg
+imageAlt: A man in a leather vest and cap sits with hands folded in a modern office.
 ---
 
 For many of us navigating the world as 2SLGBTQ+ individuals with neurodivergent brains, the mind isn't a quiet sanctuary. It is a high-stakes, 24/7 courtroom where the trial never ends. We have spoken before about the Internal Legal System, that relentless architecture of the mind where the Internal Prosecutor cross-examines every social interaction and the Internal Auditor counts the cost of every "lost" minute of productivity. We see this most clearly in clients like Alex. Alex is a high-achieving professional, the kind of person who masks so effectively that their colleagues think they have it all figured out. But inside, Alex is exhausted. Every word they speak is vetted by the Auditor before it leaves their lips. Every movement is calculated to ensure they aren't "too much" or "not enough." Alex is essentially a litigator who has become the very person they are trying to manage, unable to find the exit to their own courtroom.

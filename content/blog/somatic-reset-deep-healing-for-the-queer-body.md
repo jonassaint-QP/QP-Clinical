@@ -2,6 +2,8 @@
 title: Somatic Reset: Deep Healing for the Queer Body
 description: Your body has been collecting data.
 date: 2026-08-09
+image: /images/blog/somatic-reset-deep-healing-for-the-queer-body.jpg
+imageAlt: Two men rest together on a couch in soft golden light, foreheads close.
 ---
 
 Your body has been collecting data.

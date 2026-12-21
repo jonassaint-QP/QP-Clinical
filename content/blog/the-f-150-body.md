@@ -2,6 +2,8 @@
 title: The F-150 Body
 description: The week does not start with a bang. It starts with an idle. For the archetype we call Justin, Monday morning is a diagnostic check. You sit in the…
 date: 2026-05-21
+image: /images/blog/the-f-150-body.jpg
+imageAlt: Three men in leather sit on the tailgate of a pickup truck outside a leather bar at dusk.
 ---
 
 The week does not start with a bang. It starts with an idle. For the archetype we call Justin, Monday morning is a diagnostic check. You sit in the driveway of your own consciousness, hands gripped tight on a steering wheel made of executive function and repressed tremors. You are not just a person. You have engineered yourself into the F-150 of your department. You are heavy duty. You are high utility. You are the one people call when the logistics fail or the boardroom feels like it is drifting into a ditch. You have spent decades reinforcing the frame, swapping out the soft, vulnerable components of your queer identity for an aluminum alloy that can withstand the salt and grit of corporate Pennsylvania.

@@ -2,6 +2,8 @@
 title: Peer Pressure Wasn't My Problem
 description: "A queer-affirming therapist answers Hunter Green's \"Peer Pressure Is Bullshit\" with their own story: the vampire switch, getting sober, and standing in the sun."
 date: 2026-12-11
+image: /images/blog/peer-pressure-wasnt-my-problem.jpg
+imageAlt: A man in a white shirt sits at a bar with a drink, looking relaxed.
 ---
 
 *A response to Hunter Green's "Peer Pressure Is Bullshit" on Leatherbound. Content note: this piece mentions drinking, drugs, chemsex, and a sexual assault. Nothing is described in detail.*

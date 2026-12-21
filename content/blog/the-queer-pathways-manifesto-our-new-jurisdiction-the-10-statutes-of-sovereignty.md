@@ -2,6 +2,8 @@
 title: The Queer Pathways Manifesto: Our New Jurisdiction & The 10 Statutes of Sovereignty
 description: We are officially declaring a secession. This is not a rebellion against the world out there, but a peaceful, resolute departure from the internal…
 date: 2026-03-27
+image: /images/blog/the-queer-pathways-manifesto-our-new-jurisdiction-the-10-statutes-of-sovereignty.jpg
+imageAlt: A green study with a desk, brass lamp, leather chairs and the gold Queer Pathways sign.
 ---
 
 We are officially declaring a secession. This is not a rebellion against the world out there, but a peaceful, resolute departure from the internal jurisdiction that has governed your life for too long. For years, most of our community has lived under a legal system they didn't write, presided over by a judge they didn't elect, and prosecuted by an Internal Auditor who uses their own trauma as evidence. Today, the Queer Pathways team is handing you the keys to the new territory. This is the Grand Finale of our Internal Courtroom series, and it is time to move from the litigation of your worth to the architecture of your joy.

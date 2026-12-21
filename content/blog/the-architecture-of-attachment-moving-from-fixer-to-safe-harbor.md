@@ -2,6 +2,8 @@
 title: The Architecture of Attachment: Moving from “Fixer“ to “Safe Harbor“
 description: If you are a high-achieving professional, your entire career has been a testament to your ability to control outcomes. You are the structural steel of…
 date: 2026-05-27
+image: /images/blog/the-architecture-of-attachment-moving-from-fixer-to-safe-harbor.jpg
+imageAlt: Two men laugh together in a cozy restaurant booth.
 ---
 
 ## Building identity-fluent security for the queer and trans child

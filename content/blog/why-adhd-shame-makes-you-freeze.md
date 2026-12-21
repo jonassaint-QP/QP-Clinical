@@ -2,6 +2,8 @@
 title: Why ADHD Shame Makes You Freeze
 description: Missed a deadline, sent the angry email, then froze? A queer-affirming therapist on the ADHD shame spiral, the mean voice in your head, and two skills that help.
 date: 2026-11-25
+image: /images/blog/why-adhd-shame-makes-you-freeze.jpg
+imageAlt: Close portrait of a bearded man wearing a chain-and-padlock collar, gazing steadily at the camera.
 ---
 
 You missed the deadline. You fired off an angry email. Then you froze at your desk and couldn't move. Sound familiar?

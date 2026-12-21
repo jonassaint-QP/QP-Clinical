@@ -2,6 +2,8 @@
 title: The Vampire Switch
 description: "Why numbing the pain also numbs the joy. A queer-affirming therapist on the vampire switch, where it starts, what it costs, and what helps. With a podcast episode."
 date: 2026-12-02
+image: /images/blog/the-vampire-switch.jpg
+imageAlt: Two men sit across from each other in a red diner booth late at night.
 ---
 
 *Content note: this article and the episode below talk about sexual assault, without details. If any of this brings up feelings for you, or you feel you need more help, you can call or text 988 in the US or Canada.*

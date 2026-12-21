@@ -2,6 +2,8 @@
 title: Radical Trust: Negotiation as a Love Language
 description: We often talk about vulnerability as if it ends with disclosure, as if saying the hard thing is the final act of courage. But by Week 4 of April, we are…
 date: 2026-04-26
+image: /images/blog/radical-trust-negotiation-as-a-love-language.jpg
+imageAlt: Two men talk over coffee at a wooden table in a busy cafe.
 ---
 
 We often talk about vulnerability as if it ends with disclosure, as if saying the hard thing is the final act of courage. But by Week 4 of April, we are somewhere deeper in the month's arc. We are at the place where vulnerability stops being a one-time reveal and becomes an ongoing practice of trust. For many of us, especially those carrying queer history, neurodivergent patterning, trauma, and the pressure to perform competence at all costs, trust does not arrive as a soft, glowing feeling. It arrives in the body first. It arrives as a slight drop in the shoulders, a little more breath in the ribs, a little less cold dread in the stomach. It begins when the Body Dashboard tells us that we are no longer bracing quite so hard.

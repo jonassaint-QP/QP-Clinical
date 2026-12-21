@@ -3,6 +3,8 @@ title: Why Mindfulness Backfires for ADHD Brains
 description: Meditation feel impossible with ADHD? You're not broken. Here's why sitting still can backfire, and two short skills that fit your brain.
 date: 2026-11-25
 substackUrl: https://queerpathways.substack.com/p/why-mindfulness-backfires-for-adhd
+image: /images/blog/why-mindfulness-backfires-for-adhd.jpg
+imageAlt: A young man in a work vest stands with arms crossed in a brick loading dock at night.
 ---
 
 You sit down to meditate. Two breaths in, your brain is planning dinner, rewriting a text, and humming "Simple" by Florida Georgia Line. Then the guilt shows up: *I can't even breathe right.*

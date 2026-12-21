@@ -2,6 +2,8 @@
 title: Loud and Heavy: Breaking Through the Numbness
 description: The fluorescent lights of a Tuesday morning do not just illuminate a workspace. They act as a high frequency interrogation lamp. For the neuro queer…
 date: 2026-05-05
+image: /images/blog/loud-and-heavy-breaking-through-the-numbness.jpg
+imageAlt: A crowded, warmly lit leather bar full of men talking.
 ---
 
 ## Original Clinical Deep Dive

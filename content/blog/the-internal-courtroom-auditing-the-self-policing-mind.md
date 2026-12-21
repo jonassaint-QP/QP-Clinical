@@ -2,6 +2,8 @@
 title: The Internal Courtroom: Auditing the Self-Policing Mind
 description: The clock on the wall ticks with a heavy, rhythmic thud that feels less like time passing and more like a gavel striking wood. You are sitting at your…
 date: 2026-05-18
+image: /images/blog/the-internal-courtroom-auditing-the-self-policing-mind.jpg
+imageAlt: A man in glasses reviews papers and takes notes at a desk stacked with books.
 ---
 
 The clock on the wall ticks with a heavy, rhythmic thud that feels less like time passing and more like a gavel striking wood. You are sitting at your desk, the blue light of the monitor illuminating the cold dread pooling in your stomach because the task list hasn't moved in three hours. This is the Pittsburgh vs. Cleveland of the neurodivergent soul, the moment where we must choose to radically accept the reality of our current capacity or descend into the basement of our own psyche to face the music. For the queer, neurodivergent person, this is not just a moment of procrastination. It is the beginning of a trial. We live within an Internal Courtroom, a high-stakes psychological architecture where every missed email and every sensory overwhelm is logged as a criminal offense. We are not just living; we are being monitored by a system that was built by people who never intended for us to thrive.

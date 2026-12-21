@@ -2,6 +2,8 @@
 title: The Architecture of Arousal
 description: Kink as Secure Base.
 date: 2026-05-20
+image: /images/blog/the-architecture-of-arousal.jpg
+imageAlt: A man in a vest sits on a wooden crate in a brick garage, looking out the window past a pickup truck.
 ---
 
 Kink as Secure Base.

@@ -2,6 +2,8 @@
 title: The Centaur: The Architecture of Integrated Wildness
 description: You have spent most of your life trying to manage a civil war. On one side stands the high achieving professional. The urban navigator. The strategist who…
 date: 2026-05-25
+image: /images/blog/the-centaur-the-architecture-of-integrated-wildness.jpg
+imageAlt: A bearded man in an open leather vest stands among lush plants in a sunny loft.
 ---
 
 You have spent most of your life trying to manage a civil war. On one side stands the high achieving professional. The urban navigator. The strategist who understands the boardroom and the nuances of social expectation. On the other side is the animal. The sensory body that hums with intensity, the desires that do not follow a linear path, and the instincts that feel too loud for the polite company you keep. This is the split that defines the modern queer experience. We are taught that the human must ride the horse, that the intellect must whip the instinct into submission to remain productive and palatable.

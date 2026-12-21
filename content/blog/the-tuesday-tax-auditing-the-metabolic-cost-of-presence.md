@@ -2,6 +2,8 @@
 title: The Tuesday Tax: Auditing the Metabolic Cost of Presence
 description: Feel the weight in your limbs right now. You woke up today with a leaden anchor in your chest. Your jaw is locked in a silent scream from a weekend you…
 date: 2026-05-19
+image: /images/blog/the-tuesday-tax-auditing-the-metabolic-cost-of-presence.jpg
+imageAlt: A Black man in a three-piece suit sits by a cafe window with a coffee.
 ---
 
 **Feel the weight in your limbs right now.** You woke up today with a leaden anchor in your chest. Your jaw is locked in a silent scream from a weekend you did not actually enjoy. You white-knuckled your way through Monday like a professional athlete of the spirit. You performed. You smiled. You answered the Slack notifications with an efficiency that would make a machine weep. Now it is Tuesday morning and the bill has arrived. This is the Tuesday Tax. It is the physiological interest paid on the debt of survival. For the Masking Visionary, Monday is not a fresh start. Monday is a high-stakes performance that drains the metabolic tank dry. You are not lazy. You are not failing. You are experiencing a systemic shutdown because your body can no longer sustain the high-voltage electricity required to keep your mask from slipping.

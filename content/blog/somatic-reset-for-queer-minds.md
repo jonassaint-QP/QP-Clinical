@@ -2,6 +2,8 @@
 title: Somatic Reset For Queer Minds
 description: Start with the body.
 date: 2026-08-21
+image: /images/blog/somatic-reset-for-queer-minds.jpg
+imageAlt: A bearded man sits calmly with eyes closed in a sunlit wooden cabin.
 ---
 
 ## Front Load The Static

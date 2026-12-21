@@ -2,6 +2,8 @@
 title: How to Find a Gay-Affirming Therapist in Philadelphia (and What to Ask on the First Call)
 description: A plain guide for gay, bi, and queer men in Philly and across Pennsylvania on finding a therapist who actually gets it, plus the questions worth asking first.
 date: 2026-11-17
+image: /images/blog/finding-a-gay-affirming-therapist-in-philadelphia.jpg
+imageAlt: Two men talk at a desk in a green, book-lined Queer Pathways office.
 ---
 
 You finally decided to talk to someone. Good. That part is genuinely hard, and you did it.

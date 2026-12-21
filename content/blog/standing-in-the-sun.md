@@ -2,6 +2,8 @@
 title: "Standing in the Sun"
 description: "Not a speech. Not a slammed door. A place you stand, and an invitation you leave open, even when nobody takes it. With a podcast episode."
 date: 2026-12-06
+image: /images/blog/standing-in-the-sun.jpg
+imageAlt: A bearded man holds a coffee cup on a balcony in the sun, the Philadelphia skyline behind him.
 ---
 
 > **A correction to the episode.** In the audio, one of the hosts says the 2013 study by John Pachankis and Mark Hatzenbuehler came up with the phrase "the best little boy in the world." It didn't. *The Best Little Boy in the World* is a 1973 memoir by Andrew Tobias, first published under the pen name John Reid. The researchers borrowed the title to name the pattern they were testing. We've got it right below.
