@@ -4,7 +4,8 @@ import type { ReactNode } from 'react';
 import { ClinicalShell } from '../../components/ClinicalShell';
 
 // Plain-language glossary of Queer Pathways terms, written at a 6th grade reading level.
-// Source of truth: Joshua's "Core Frameworks" Google Doc (updated 2026-12-19). Each term has an
+// Source of truth: Joshua's "Core Frameworks V2" Google Doc (updated 2026-12-20). Names, meanings and
+// credits are locked there, and terms on its "Terms To Confirm" list stay off this page. Each term has an
 // id so articles can link straight to it, e.g. /resources/glossary#ambiguity-tax.
 // `aliases` keeps old links working after a term is renamed.
 
@@ -35,8 +36,9 @@ const houseGroups: Group[] = [
     title: 'How we see it',
     terms: [
       {
-        id: 'unmapped-not-broken',
-        name: 'Unmapped, Not Broken',
+        id: 'not-broken-only-unmapped',
+        name: 'Not Broken, Only Unmapped',
+        aliases: ['unmapped-not-broken'],
         body: [
           'ADHD and other kinds of neurodivergence aren’t broken versions of a “normal” brain. They are different builds, and nobody drew the map for them yet. Your system doesn’t need fixing. It needs tuning for peacetime, a life where you aren’t always bracing for a fight.',
         ],
@@ -46,7 +48,9 @@ const houseGroups: Group[] = [
         name: 'Fall Forward, Not Back',
         body: [
           'When the harsh voice in your head starts putting your worth on trial, you don’t fight it. You watch those thoughts float by without judging them, like leaves on a stream. Then you ask a better question: what do I need right now that I’m not getting?',
+          'It also means looking at what didn’t work and making the fixes, so it doesn’t happen again.',
         ],
+        credit: 'Joshua’s own. Watching thoughts float by like leaves on a stream is a common mindfulness exercise.',
       },
     ],
   },
@@ -91,7 +95,7 @@ const houseGroups: Group[] = [
         id: 'internal-courtroom',
         name: 'The Internal Courtroom',
         body: [
-          'The room where the trials happen. Shame shows up, the doors swing open, and the charges get read. Here’s the catch: there’s no defense attorney. Nobody speaks up for you. The judge doesn’t care that you were tired or had ten things on your plate. The Prosecutor reads the charges, and the judge says “guilty.” No process. No fair trial. That’s why we don’t try to win this case. We adjourn the court.',
+          'The room where the trials happen. When shame shows up, the Auditor pulls your old hurts out of the Evidence Locker and hands them to the Prosecutor. Court is called to order, and the charges get read. Here’s the catch: there’s no defense attorney. Nobody speaks up for you. The judge doesn’t care that you were tired or had ten things on your plate. The Prosecutor reads the charges, and the judge says “guilty.” No process. No fair trial. That’s why we don’t try to win this case. We adjourn the court.',
         ],
       },
       {
@@ -127,7 +131,7 @@ const houseGroups: Group[] = [
       },
       {
         id: 'internal-defense-attorney',
-        name: 'Sovereign Architect / Internal Defense Attorney',
+        name: 'Internal Defense Attorney',
         aliases: ['sovereign-architect'],
         body: [
           'The voice you bring in to replace the Prosecutor. It speaks up for you. It sees your daily struggles as ways you learned to survive, not as moral failures.',
@@ -137,7 +141,7 @@ const houseGroups: Group[] = [
         id: 'evidence-locker',
         name: 'The Evidence Locker',
         body: [
-          'Where the court keeps its “proof” against you. Old hurts live here. So does every time someone said you were too much or not enough. Try something new, and the Prosecutor pulls out something from ten years ago. That stuff isn’t proof you’re guilty. It’s proof of how hard a scared mind works to make sense of pain.',
+          'Where the Auditor keeps the court’s “proof” against you. Old hurts live here. So does every time someone said you were too much or not enough. Try something new, and the Prosecutor pulls out something from ten years ago. That stuff isn’t proof you’re guilty. It’s proof of how hard a scared mind works to make sense of pain.',
         ],
       },
       {
@@ -154,14 +158,6 @@ const houseGroups: Group[] = [
         name: 'Garbage Code',
         body: [
           'Old programming that still runs in the background and slowly burns the machine down. Think of outdated software on a computer. It made sense once, maybe when you were a kid or still in the closet. “Stay quiet and you’ll stay safe.” “Don’t need anything.” Now it hogs power, crashes the system and keeps you stuck. You didn’t write this code, and it isn’t who you are. The work is to spot it, see what it’s costing you, and stop running it.',
-        ],
-      },
-      {
-        id: 'garbage-coat',
-        name: 'Coat of Many Emotions / Garbage Coat',
-        aliases: ['coat-of-many-emotions'],
-        body: [
-          'A heavy coat made of old feelings you never got to work through. You put it on as a kid, as armor, and it’s stitched together with shame. Many of us are still wearing it, and it drains the brain’s fuel every single day.',
         ],
       },
     ],
@@ -211,8 +207,9 @@ const houseGroups: Group[] = [
         id: 'capacity-catfishing',
         name: 'Capacity Catfishing',
         body: [
-          'Saying yes to something before you’ve checked whether you can actually do it. The name comes from hookup apps. Think of a guy who puts “vers” on his profile, or says he’s “down to flip,” when he really isn’t. But it shows up everywhere: the extra shift, the favor, the plan you already know will wipe you out.',
-          'It happens when the gap between someone’s ask and your answer is too short. You don’t take a beat to check in with yourself, so you say yes on autopilot. It often happens when you’re in Redline. The fix is to widen that gap. Take a pause, and do a quick body scan. What is my body asking for right now? What can it actually give? For a bigger ask, use the 24-Hour Sovereign Pause. Then answer honestly.',
+          'Saying yes before you check whether your body can actually handle it. Nobody sets out to catfish anyone. It just happens. Someone asks you for something, you want to make them happy in that moment, and you say yes, even though your body can’t do it. It shows up everywhere: the extra shift, the favor, the plan you already know will wipe you out.',
+          'The quick yes is how it happens. The cost is a front that is always on, always saying you’re fine, while you’re running on empty inside. That front is what leads to burnout.',
+          'It happens when the gap between someone’s ask and your answer is too short. You don’t take a beat to check in with yourself, so you say yes on autopilot. It often happens when you’re in Redline. The fix is to widen that gap. Take a pause, and do a quick body scan. What is my body asking for right now? What can it actually give? Then answer honestly.',
         ],
       },
       {
@@ -244,11 +241,12 @@ const houseGroups: Group[] = [
         ],
       },
       {
-        id: 'f-150-framework',
-        name: 'F-150 Framework',
-        aliases: ['rented-f-150'],
+        id: 'f-150-protocol',
+        name: 'The F-150 Protocol',
+        aliases: ['f-150-framework', 'rented-f-150'],
         body: [
-          'Treating your body like a work truck. You only gas it up to haul your brain to its next meeting, instead of living in it. The truck isn’t the problem. The problem is using your body only to carry your brain around.',
+          'Armor, even though it’s called a protocol. You become the truck: heavy duty and useful, the one people call when the plans fall apart, so no one notices you white-knuckling it. You treat your body like a work truck. You only gas it up to haul your brain to the next meeting, instead of living in it. And you’re scared that if the engine turns off, it won’t start again.',
+          'The name sounds like a kink protocol on purpose. It can feel like a protocol that holds you up and makes you better. But it’s a mask. It keeps the people you love, and your community, from getting close enough to see you or feel your hurt.',
         ],
       },
       {
@@ -257,6 +255,7 @@ const houseGroups: Group[] = [
         body: [
           'Your body’s alarm after a lot of stress or hurt. It gets so touchy it goes off when you make toast. A small change in someone’s voice can set off the whole house, like the fire is already in the room.',
         ],
+        credit: <>Joshua’s term. The smoke detector image for the brain’s alarm comes from psychiatrist {ext('https://www.besselvanderkolk.com/', 'Bessel van der Kolk')}.</>,
       },
     ],
   },
@@ -265,46 +264,28 @@ const houseGroups: Group[] = [
     title: 'What we build together',
     terms: [
       {
-        id: 'somatic-scaffolding',
-        name: 'Somatic Scaffolding',
+        id: 'scaffolding',
+        name: 'Scaffolding',
+        aliases: ['somatic-scaffolding'],
         body: [
-          'Support you build outside your body, because willpower can’t hold up a house that wasn’t built for you. Think routines, written plans, boundaries, a weighted blanket, or clear deals with the people you love. Like scaffolding on a building, it holds the weight while you get stronger. It fits what your body needs right now. No one-size-fits-all.',
+          'Coping ahead. You build supports into your life while you have the energy, so daily life takes less work when you don’t. Real scaffolding holds up the workers while a building gets fixed. Your scaffolding holds you up.',
+          'It can be simple. A phone alarm that says “Start winding down.” A water bottle that lives on your desk. A home for your things, like keys on a hook by the door and meds next to your toothbrush. Scaffolding isn’t about trying harder. It’s letting your space do some of the remembering for you.',
         ],
+        credit: <>Joshua’s own. It draws on coping ahead, a DBT skill from psychologist {ext('https://linehaninstitute.org/', 'Marsha Linehan')}.</>,
       },
       {
         id: 'body-dashboard',
         name: 'The Body Dashboard',
         body: [
-          'A quick check of the gauges on your body. Take a moment and scan from your feet up. Where are you holding tension? Where are you tired? What’s your energy level right now? You can give each gauge a number from 1 to 10, so you don’t need fancy feeling words. The dashboard tells you what your body needs before the warning lights start flashing.',
+          'A quick check of the gauges on your body. Take a moment and scan from your feet up. Where are you holding tension? Where are you tired? What’s your energy level right now? You can give each gauge a number from 1 to 10, so you don’t need fancy feeling words. The dashboard tells you what your body needs before you hit your limit.',
         ],
-        credit: 'Inspired by the control console in Pixar’s Inside Out, which Joshua used for a whole semester with 3rd to 5th graders.',
+        credit: 'Joshua’s own tool. It was first inspired by the control console in Pixar’s Inside Out, which Joshua used for a whole semester with 3rd to 5th graders, and it has grown into its own thing.',
       },
       {
         id: 'somatic-sovereignty',
         name: 'Somatic Sovereignty',
         body: [
           'Your body is your own land, and you guard the border. You decide what comes in, what stays out, and when the gate closes. Not your boss. Not the voice in your head. Not the clock. This is where the work is headed: past just getting by, to owning your body and your pleasure.',
-        ],
-      },
-      {
-        id: 'commanding-the-perimeter',
-        name: 'Commanding the Perimeter',
-        body: [
-          'Building a safe home base inside yourself. Your thinking half and your body half agree on the edges first. Once the edges are set, you can let your guard down inside them.',
-        ],
-      },
-      {
-        id: 'leather-to-skin-protocol',
-        name: 'The Leather-to-Skin Protocol',
-        body: [
-          'A grounding tool from leather and kink culture. Firm, heavy pressure on the body can calm the alarm when your thinking brain has checked out. That could be a harness, tight gear, boots or weight. This is support, not medicine. Here, kink is a skill set, not a symptom.',
-        ],
-      },
-      {
-        id: '24-hour-sovereign-pause',
-        name: 'The 24-Hour Sovereign Pause',
-        body: [
-          'Wait one full day before you answer, decide or act on something that set off your alarm. You don’t fix an overheated engine on the side of the road. You let it cool, then look under the hood. This is for fake emergencies, like the email, the text, or “we need to talk.” It’s not for real ones.',
         ],
       },
       {
@@ -320,6 +301,7 @@ const houseGroups: Group[] = [
         body: [
           'Nothing important should live only in your head. Put plans, choices and next steps where you can see them, like on paper, a phone or a wall. Your working memory is a small desk. Stop trying to fit the whole filing cabinet on it.',
         ],
+        credit: <>Joshua’s wording, built on ADHD researcher {ext('https://www.russellbarkley.org/', 'Russell Barkley')}’s idea of the point of performance.</>,
       },
       {
         id: 'somatic-buffer',
@@ -335,20 +317,6 @@ const houseGroups: Group[] = [
     title: 'Bodies, intimacy and relationships',
     terms: [
       {
-        id: 'biometric-spectator',
-        name: 'Biometric Spectator',
-        body: [
-          'Watching and grading yourself during sex instead of feeling it. You keep checking your arousal, how your body looks and how you’re doing. Meanwhile, you miss the moment. It’s one way the Performance Paradox shows up in the bedroom.',
-        ],
-      },
-      {
-        id: 'telemetry-loss',
-        name: 'Telemetry Loss',
-        body: [
-          'In a relationship, you and your partner send each other small, steady signals that help you both stay calm. When a partner pulls away with no explanation, those signals cut out. Your body goes on high alert, and your mind starts building a case to explain the silence. That case-building is the court in your head at work.',
-        ],
-      },
-      {
         id: 'second-closet',
         name: 'The Medical Trial & Second Closet',
         aliases: ['medical-trial'],
@@ -363,36 +331,11 @@ const houseGroups: Group[] = [
           'Stress that builds up in the body when your nervous system doesn’t get safe, affirming care. It can show up as tension in the pelvis that won’t let go, or as trouble with your gut.',
         ],
       },
-      {
-        id: 'sovereign-bodies-protocol',
-        name: 'The Sovereign Bodies Protocol',
-        body: [
-          'A three-part way we work with the body, pleasure and relationships.',
-          'Internal Audit: mapping your minority stress and the places where the Auditor oversteps.',
-          'Somatic Sovereignty: getting back in touch with feeling in your body, using the Integrated Pleasure Model.',
-          'Relational Engineering: making clear agreements with partners, written like plans that lower risk.',
-        ],
-      },
-      {
-        id: 'total-power-exchange',
-        name: 'Total Power Exchange (TPE) / Better Captain / Secure Base in the Dungeon',
-        aliases: ['better-captain', 'secure-base-in-the-dungeon'],
-        body: [
-          'Power exchange, with full consent, can be a planned and safe structure. You hand control of your Body Dashboard to a partner you trust for a set time. For that time, the Auditor is fired. That makes a safe space to let your guard down and be vulnerable.',
-        ],
-      },
     ],
   },
 ];
 
 const borrowedTerms: Term[] = [
-  {
-    id: 'body-first-mind-second',
-    name: 'Body first, mind second',
-    body: [
-      'Our founder Joshua’s rule for where to start. Check the body before the mind. That means seeing a medical doctor to rule things out, then doing therapy. When you ground yourself, go from the bottom up: feet, then stomach, then heart, then eyes, then mind.',
-    ],
-  },
   {
     id: 'dbt',
     name: 'DBT (Dialectical Behavior Therapy)',
@@ -406,7 +349,7 @@ const borrowedTerms: Term[] = [
     name: 'Radical Acceptance',
     body: [
       'Stop fighting a fact that’s already true. Accepting a fact isn’t liking it, and it isn’t giving up. It’s standing on solid ground so you can pick your next move.',
-      'Think about the weather. If it’s pouring rain, you can go outside and yell at the sky that it shouldn’t be raining. That won’t help. It just gets you wet. Or you can look up and say, “Okay, it’s raining.” Now you have options: check the forecast, grab a jacket or some boots, or stay inside.',
+      'Think about the weather. If it’s pouring rain, you can go outside and yell at the sky that it shouldn’t be raining. That won’t help. It just gets you wet. Or you can look up and say, “Okay, it’s raining.” Now you have options: check the forecast, grab a jacket or some boots, or stay inside. The weather is our founder Joshua’s way of explaining it.',
       'Pain is part of hard stuff. The extra layer, the “this shouldn’t be happening,” is what grinds you down.',
     ],
     credit: (
@@ -440,39 +383,39 @@ const borrowedTerms: Term[] = [
     credit: <>From EFT (Emotionally Focused Therapy), created by {ext('https://iceeft.com/', 'Sue Johnson')}.</>,
   },
   {
-    id: 'demon-dialogue',
-    name: 'Demon Dialogue / Codependency Dance',
-    aliases: ['codependency-dance'],
+    id: 'demon-dialogues',
+    name: 'Demon Dialogues',
+    aliases: ['demon-dialogue', 'codependency-dance'],
     body: ['A fight pattern that keeps itself going. Often one partner chases and the other pulls away. Each person’s fear feeds the other person’s fear, so the loop keeps spinning.'],
-    credit: <>Demon Dialogue comes from EFT, created by {ext('https://iceeft.com/', 'Sue Johnson')}.</>,
+    credit: <>From EFT, created by {ext('https://iceeft.com/', 'Sue Johnson')}.</>,
   },
   {
     id: 'shame-vs-guilt',
-    name: 'Shame vs. guilt',
+    name: 'Shame vs. Guilt',
     body: ['Guilt says “I did something bad.” Shame says “I am bad.” Guilt can help you change. Shame keeps you stuck and hiding.'],
     credit: <>From researcher {ext('https://brenebrown.com/', 'Brené Brown')}.</>,
   },
   {
     id: 'vulnerability-hangover',
-    name: 'Vulnerability hangover',
+    name: 'Vulnerability Hangover',
     body: ['That “oh no, why did I share that” feeling after you open up. It’s normal. It doesn’t mean you were wrong to share.'],
     credit: <>Also from {ext('https://brenebrown.com/', 'Brené Brown')}.</>,
   },
   {
     id: 'shame-resilience',
-    name: 'Shame resilience',
+    name: 'Shame Resilience',
     body: ['Shame will still show up. Shame resilience means you notice it in your body and your feelings, then move through it with kindness toward yourself. The goal isn’t to never feel shame again.'],
     credit: <>Also from {ext('https://brenebrown.com/', 'Brené Brown')}.</>,
   },
   {
     id: 'belonging-vs-fitting-in',
-    name: 'Belonging vs. fitting in',
+    name: 'Belonging vs. Fitting In',
     body: ['Fitting in means you bend yourself into a shape other people can easily swallow. Belonging starts when you accept yourself as you are. That includes how your brain is wired and how you learned to bond with people.'],
     credit: <>Also from {ext('https://brenebrown.com/', 'Brené Brown')}.</>,
   },
   {
     id: 'the-body-keeps-the-score',
-    name: 'The body keeps the score',
+    name: 'The Body Keeps the Score',
     body: ['Trauma doesn’t just live in memories. It lives in the body too. That’s why tight shoulders, a racing heart or a knot in your gut can show up long after the danger is gone.'],
     credit: <>From psychiatrist {ext('https://www.besselvanderkolk.com/', 'Bessel van der Kolk')}.</>,
   },
@@ -480,10 +423,11 @@ const borrowedTerms: Term[] = [
     id: 'masking',
     name: 'Masking',
     body: ['Hiding how you really feel, think or work so you can fit in. Many queer, ADHD and autistic folks learned it to stay safe. It works. It also wears you out.'],
+    credit: 'A term from the neurodivergent community.',
   },
   {
     id: 'point-of-performance',
-    name: 'Point of performance',
+    name: 'Point of Performance',
     body: ['ADHD is not a problem of knowing what to do. It’s a problem of doing it at the moment it counts. So help has to show up right there, at that moment.'],
     credit: <>From ADHD researcher {ext('https://www.russellbarkley.org/', 'Russell Barkley')}.</>,
   },
@@ -491,12 +435,13 @@ const borrowedTerms: Term[] = [
     id: 'rejection-sensitive-dysphoria',
     name: 'Rejection Sensitive Dysphoria (RSD)',
     body: ['A sharp, fast sting from feeling rejected or criticized. It’s common with ADHD. A short text like “ok.” can feel like a punch.'],
+    credit: 'Psychiatrist William Dodson made this term popular.',
   },
   {
     id: 'alexithymia',
     name: 'Alexithymia',
     body: ['Having a hard time naming what you feel. It’s common in autistic folks and trauma survivors. The fix isn’t more feeling words. It’s body clues, like a 1 to 10 scale.'],
-    credit: <>Read more in <Link href="/blog/alexithymia-cant-name-your-feelings" className="text-[#D3B127] underline">When You Can’t Name Your Feelings</Link>.</>,
+    credit: <>Psychiatrist Peter Sifneos coined the term. Read more in <Link href="/blog/alexithymia-cant-name-your-feelings" className="text-[#D3B127] underline">When You Can’t Name Your Feelings</Link>.</>,
   },
   {
     id: 'interoception',
@@ -506,13 +451,13 @@ const borrowedTerms: Term[] = [
   },
   {
     id: 'window-of-tolerance',
-    name: 'Window of tolerance',
+    name: 'Window of Tolerance',
     body: ['The zone where you can feel stuff and still think straight. Above it, you’re flooded or panicky. Below it, you’re numb or shut down. Skills help you get back in the zone.'],
     credit: <>Psychiatrist {ext('https://drdansiegel.com/', 'Dan Siegel')} coined the term in his 1999 book The Developing Mind. Pat Ogden later built body-based ways to widen the window in Trauma and the Body (2006).</>,
   },
   {
     id: 'minority-stress',
-    name: 'Minority stress',
+    name: 'Minority Stress',
     body: [
       'The ongoing stress of living with prejudice and stigma. It comes from two places. Distal stress comes from outside you, like discrimination or harassment. Proximal stress lives inside you, like shame you’ve taken in from the world and always bracing to be rejected.',
       'Being queer, being neurodivergent and your race all sit under this umbrella. The Double Outsider is one part of it.',
@@ -521,9 +466,9 @@ const borrowedTerms: Term[] = [
   },
   {
     id: 'earned-security',
-    name: 'Earned security',
+    name: 'Earned Security',
     body: ['Attachment is the way you bond with the people closest to you. Maybe you learned a shaky way to bond as a kid. Earned security means you see that old style as a way you learned to survive. Then, as an adult, you build a secure one.'],
-    credit: 'From attachment research.',
+    credit: 'From attachment research (Mary Main and colleagues).',
   },
 ];
 
