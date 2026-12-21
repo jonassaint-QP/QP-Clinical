@@ -48,7 +48,7 @@ export default function PrivacyPage() {
             </div>
           ),
         },
-        { title: 'Website Data', body: <><p>Routine hosting logs may process technical information needed for security and delivery. Do not place sensitive clinical details in general website fields.</p><p>We use Cloudflare Web Analytics to count visits and see which websites send people here. It sets no cookies, does not track you across sites and does not collect names, emails or anything you type. It never sees your clinical record.</p></> },
+        { title: 'Website Data', body: <><p>Routine hosting logs may process technical information needed for security and delivery. Do not place sensitive clinical details in general website fields.</p><p>We use Cloudflare Web Analytics to count visits and see which websites send people here. It sets no cookies, does not track you across sites and does not collect names, emails or anything you type. It never sees your clinical record.</p><p>The verification badges in the footer load from Psychology.com and Psychology Today, so those sites can see that the page was visited, the same way any linked image works. They receive nothing you type here.</p></> },
         { title: 'Out-of-Network Reimbursement', body: <p>For out-of-network PPO insurance plans in Pennsylvania, we issue itemized superbills and insurance-ready invoices directly upon payment, and Queer Pathways submits the superbill to your insurance on your behalf for out-of-network reimbursement.</p> },
         {
           title: 'Privacy Requests',
