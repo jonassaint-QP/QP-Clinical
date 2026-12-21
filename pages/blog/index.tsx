@@ -43,12 +43,27 @@ export default function BlogIndexPage({ posts }: BlogIndexProps) {
             <h2 id="latest-posts" className="mb-6 text-2xl font-bold text-[#CBB26A]">Latest posts</h2>
             <ul className="space-y-8">
               {posts.map((post) => (
-                <li key={post.slug} className="somatic-card">
-                  <p className="text-xs font-bold uppercase text-[#D3B127]">{formatPostDate(post.date)}</p>
-                  <h3 className="mt-2 text-xl font-bold text-[#CBB26A]">
-                    <Link href={`/blog/${post.slug}`} className="hover:underline">{post.title}</Link>
-                  </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-[#C0BFBC]">{post.description}</p>
+                <li key={post.slug} className="somatic-card sm:flex sm:items-start sm:gap-6">
+                  {post.image ? (
+                    <Link href={`/blog/${post.slug}`} className="mb-4 block shrink-0 sm:mb-0 sm:w-56" tabIndex={-1} aria-hidden="true">
+                      <img
+                        src={post.image}
+                        alt=""
+                        width={1500}
+                        height={1000}
+                        loading="lazy"
+                        decoding="async"
+                        className="h-auto w-full border border-[#3E6830]"
+                      />
+                    </Link>
+                  ) : null}
+                  <div>
+                    <p className="text-xs font-bold uppercase text-[#D3B127]">{formatPostDate(post.date)}</p>
+                    <h3 className="mt-2 text-xl font-bold text-[#CBB26A]">
+                      <Link href={`/blog/${post.slug}`} className="hover:underline">{post.title}</Link>
+                    </h3>
+                    <p className="mt-2 text-sm leading-relaxed text-[#C0BFBC]">{post.description}</p>
+                  </div>
                 </li>
               ))}
             </ul>

@@ -2,6 +2,8 @@
 title: The Monopolizing Consumer: Unpacking the 'Selfish Bottom' Archetype
 description: You feel it before you can name it. It is that cold weight in the center of your chest when you realize you have been working for an hour and there has…
 date: 2026-05-29
+image: /images/blog/the-monopolizing-consumer-unpacking-the-selfish-bottom-archetype.jpg
+imageAlt: A Black man in a leather jacket and cap sits at a bar, smiling.
 ---
 
 You feel it before you can name it. It is that cold weight in the center of your chest when you realize you have been working for an hour and there has been zero return on your somatic investment. You are the partner providing the labor, the presence, and the technical skill, but the person on the receiving end isn't just receiving, they are vacuuming. This is the body-level dread of the one-way street. In our clinical framework, we call this the Monopolizing Consumer.

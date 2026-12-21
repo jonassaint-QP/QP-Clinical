@@ -2,6 +2,8 @@
 title: Chosen Family Can Heal Old Wounds
 description: "Done waiting for your family to change? A queer-affirming therapist on differentiation, radical acceptance, and how chosen family heals old wounds."
 date: 2026-11-25
+image: /images/blog/chosen-family-can-heal-old-wounds.jpg
+imageAlt: A group of friends laughing together on a sunny rooftop.
 ---
 
 The holidays can sting when your family won't fully see you. You keep hoping this year will be different. And then it isn't.

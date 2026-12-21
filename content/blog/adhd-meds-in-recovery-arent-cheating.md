@@ -2,6 +2,8 @@
 title: "ADHD Meds in Recovery Aren't Cheating"
 description: "Sober and scared that ADHD meds are cheating? A queer-affirming therapist on medicine as ballast, the man box, and how to talk with your prescriber."
 date: 2026-11-25
+image: /images/blog/adhd-meds-in-recovery-arent-cheating.jpg
+imageAlt: A bearded man in a black sweater holds a coffee mug in a warm wooden kitchen, looking thoughtful.
 ---
 
 You're sober and proud of it. But your ADHD is wrecking your days. Then someone says ADHD meds are "just another drug." Ugh.

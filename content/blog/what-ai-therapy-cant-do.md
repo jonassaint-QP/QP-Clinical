@@ -2,6 +2,8 @@
 title: What AI Therapy Can't Do
 description: I love AI, and it can help. But it can't know you, care about you, or push back with love. Here are six gaps, and how to use AI well.
 date: 2026-12-09
+image: /images/blog/what-ai-therapy-cant-do.jpg
+imageAlt: A man in a black long-sleeve shirt sits at a wooden table by a brick wall, smiling softly.
 ---
 
 *By Joshua Jonassaint, LCSW*

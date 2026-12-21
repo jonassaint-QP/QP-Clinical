@@ -2,6 +2,8 @@
 title: Why Good Love Feels Scary
 description: "Things finally go well, and you want to burn it all down. A queer-affirming therapist on the Upper Limit Problem, Wise Mind, and staying when you want to run."
 date: 2026-11-25
+image: /images/blog/why-good-love-feels-scary.jpg
+imageAlt: A smiling man in a gray sweater sits on a leather couch in a book-filled living room.
 ---
 
 Things are finally going well. A sweet guy. A big win at work. And suddenly you want to burn it all down. Why?

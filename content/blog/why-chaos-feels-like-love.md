@@ -2,6 +2,8 @@
 title: Why Chaos Feels Like Love
 description: "Why does the guy who vanishes feel like fire and the kind guy feel boring? A queer-affirming therapist on chaos, numbing, and two skills to get off the roller coaster."
 date: 2026-11-25
+image: /images/blog/why-chaos-feels-like-love.jpg
+imageAlt: Two men lean in toward each other over coffee at a cafe table.
 ---
 
 The kind guy who texts back feels kind of boring. The guy who vanishes for three days feels like fire. What the hell is that about?

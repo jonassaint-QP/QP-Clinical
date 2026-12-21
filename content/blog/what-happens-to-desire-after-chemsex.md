@@ -3,6 +3,8 @@ title: What Happens to Desire After Chemsex
 description: After chemsex, desire can go quiet. A gay-affirming therapist on why your sexuality is not broken, how recovery works, and how to rebuild sober intimacy.
 date: 2026-09-11
 substackUrl: https://queerpathways.substack.com/p/what-happens-to-desire-after-chemsex
+image: /images/blog/what-happens-to-desire-after-chemsex.jpg
+imageAlt: A bearded man in a black tee leans on a kitchen island at night, relaxed.
 ---
 
 If you have recently stepped away from sexualized substance use involving crystal methamphetamine, mephedrone, GHB, or a heavy combination, hear this first:

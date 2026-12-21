@@ -14,6 +14,8 @@ export type { Post, PostSummary } from './blog-types';
 // description: One or two sentences for Google and social previews (aim for under 160 characters).
 // date: 2026-11-17
 // substackUrl: https://queerpathways.substack.com/p/... (optional: the newsletter copy)
+// image: /images/blog/<slug>.jpg (optional: featured image, 1500x1000; also add <slug>-og.jpg at 1200x630)
+// imageAlt: What the image shows, for screen readers and Google Images (required with image)
 // draft: true (optional: hides the post until removed)
 // ---
 
@@ -45,6 +47,9 @@ function readPost(fileName: string): Post | null {
   if (!/^\d{4}-\d{2}-\d{2}$/.test(fields.date)) {
     throw new Error(`content/blog/${fileName}: date must look like 2026-11-17.`);
   }
+  if (fields.image && !fields.imageAlt) {
+    throw new Error(`content/blog/${fileName}: "image" needs an "imageAlt" description.`);
+  }
   if (fields.draft === 'true') return null;
 
   return {
@@ -53,6 +58,8 @@ function readPost(fileName: string): Post | null {
     description: fields.description,
     date: fields.date,
     substackUrl: fields.substackUrl || null,
+    image: fields.image || null,
+    imageAlt: fields.imageAlt || '',
     html: marked.parse(body, { async: false }) as string,
   };
 }

@@ -2,6 +2,8 @@
 title: How to Say No to Family
 description: "Family wants you home and quiet for the holidays? A queer-affirming therapist on the drama triangle, DEAR MAN, and how to say a clear, kind no."
 date: 2026-11-25
+image: /images/blog/how-to-say-no-to-family.jpg
+imageAlt: A man in a dark coat walks alone along a garden path at dusk, hands in his pockets.
 ---
 
 It's the holidays. The family group chat is buzzing. Someone wants you home, and they want you to act like nothing happened. Your stomach is in knots.

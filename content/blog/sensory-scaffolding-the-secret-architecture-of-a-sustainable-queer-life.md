@@ -2,6 +2,8 @@
 title: Sensory Scaffolding: The Secret Architecture of a Sustainable Queer Life
 description: The air in the room feels thick, almost like it has a weight you can’t quite name. For Alex, a high-achieving professional who navigates the world with a…
 date: 2026-04-15
+image: /images/blog/sensory-scaffolding-the-secret-architecture-of-a-sustainable-queer-life.jpg
+imageAlt: A man in a black sweater sits on a couch with a mug and laptop in a cozy, lamp-lit room.
 ---
 
 The air in the room feels thick, almost like it has a weight you can't quite name. For Alex, a high-achieving professional who navigates the world with a spicy, neurodivergent brain, this isn't just a metaphor. It is a physical reality. The hum of the refrigerator in the corner sounds like a jet engine, and the tag on the back of their shirt is a jagged saw blade against their skin. This is the sensory reality of the double-outsider: someone living at the intersection of queer identity and neurodivergence. In our work at Queer Pathways, we see this specific brand of overwhelm often. It is a cold dread that pools in the stomach when the world becomes too loud, too bright, or too demanding. This is where the concept of sensory scaffolding becomes more than just a clinical tool. It becomes a survival strategy and a visionary act of self-love.

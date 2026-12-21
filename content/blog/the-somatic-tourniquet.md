@@ -2,6 +2,8 @@
 title: The Somatic Tourniquet
 description: Begin with the somatic experience of burnout. The dull rhythmic vascular constriction behind the eyes spreads downward, locking the trapezius muscles into…
 date: 2026-07-28
+image: /images/blog/the-somatic-tourniquet.jpg
+imageAlt: A man in a black long-sleeve shirt sits on the floor against a brick wall, relaxed and grounded.
 ---
 
 Begin with the somatic experience of burnout. The dull rhythmic vascular constriction behind the eyes spreads downward, locking the trapezius muscles into a permanent state of guarding. The heavy gelatinous drop of the nervous system settling into dorsal vagal shutdown mimics the feeling of moving through wet cement. This is the physiological receipt for a nervous system running entirely on the dirty fuel of cortisol and adrenaline. For the neurodivergent brain navigating the double outsider economy of the queer community, the hum of overwhelm is the baseline state. When Rejection Sensitive Dysphoria flares, the psychological threat is processed in the exact same neural pathways as a physical stab wound. The amygdala bypasses all logic, shutting down the prefrontal cortex, and the body prepares for an attack that is invisible to everyone else in the room.

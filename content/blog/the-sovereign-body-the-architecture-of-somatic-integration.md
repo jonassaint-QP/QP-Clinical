@@ -2,6 +2,8 @@
 title: The Sovereign Body: The Architecture of Somatic Integration
 description: Nothing here is broken, only Unmapped: Identity-fluent care for the Queer, Neurodivergent, and Kink communities.
 date: 2026-05-27
+image: /images/blog/the-sovereign-body-the-architecture-of-somatic-integration.jpg
+imageAlt: A muscular Black man in a leather harness and cap sits calmly at a desk by city windows.
 ---
 
 Nothing here is broken, only Unmapped: Identity-fluent care for the Queer, Neurodivergent, and Kink communities.

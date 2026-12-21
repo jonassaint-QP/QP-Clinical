@@ -6,6 +6,10 @@ export interface PostSummary {
   description: string;
   date: string;
   substackUrl: string | null;
+  // Featured image under /public (e.g. /images/blog/<slug>.jpg, 1500x1000) and its alt text.
+  // A matching <slug>-og.jpg (1200x630) is used for social previews.
+  image: string | null;
+  imageAlt: string;
 }
 
 export interface Post extends PostSummary {
@@ -19,4 +23,9 @@ export function formatPostDate(date: string) {
     day: 'numeric',
     timeZone: 'UTC',
   });
+}
+
+// Social preview image: /images/blog/<slug>.jpg -> /images/blog/<slug>-og.jpg (1200x630).
+export function ogImageFor(image: string) {
+  return image.replace(/\.jpg$/, '-og.jpg');
 }

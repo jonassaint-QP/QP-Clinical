@@ -2,6 +2,8 @@
 title: Sunday Somatic Reset: Radical Acceptance
 description: Sunday morning usually arrives with a specific kind of quiet. For many of us in the queer and neurodivergent community, that quiet is immediately filled…
 date: 2026-04-12
+image: /images/blog/sunday-somatic-reset-radical-acceptance.jpg
+imageAlt: A man in a leather cap holds a mug of tea at a sunny table.
 ---
 
 Sunday morning usually arrives with a specific kind of quiet. For many of us in the queer and neurodivergent community, that quiet is immediately filled by the hum of the Internal Auditor. It is that part of our brain that wakes up before we do, clutching a clipboard and a long list of everything we didn't quite finish during the week. It starts tallying the ADHD tax we paid on forgotten groceries or missed emails. It begins reviewing the Evidence Locker of our past social interactions, looking for any sign that we were too much or not enough. This is the Sunday Scaries in its most litigious form, and it is exhausting.

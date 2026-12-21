@@ -2,6 +2,8 @@
 title: "Nothing Here Is Broken, Only Unmapped"
 description: "What Queer Pathways offers: affirming telehealth therapy for queer and neurodivergent people across Pennsylvania, for individuals, couples and therapists."
 date: 2026-12-19
+image: /images/blog/nothing-here-is-broken-only-unmapped.jpg
+imageAlt: Two men stand close together on the deck of a ship at night.
 ---
 
 <figure class="podcast-player">

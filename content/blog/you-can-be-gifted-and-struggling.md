@@ -2,6 +2,8 @@
 title: You Can Be Gifted AND Struggling
 description: "Brilliant at work but can't open one boring email? A queer-affirming therapist on ADHD, rejection sensitivity, and the one small word that lets both be true."
 date: 2026-11-25
+image: /images/blog/you-can-be-gifted-and-struggling.jpg
+imageAlt: A man in glasses and a green sweater reads at a desk piled with books.
 ---
 
 You lead a whole team at work. You also can't make yourself open one boring email. So which one is the real you?

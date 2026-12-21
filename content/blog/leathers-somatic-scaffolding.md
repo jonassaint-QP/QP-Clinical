@@ -2,6 +2,8 @@
 title: Leather's Somatic Scaffolding
 description: The sensory noise of a major event like CLAW leather weekend can feel like an all-out assault on the neurodivergent nervous system.
 date: 2026-07-24
+image: /images/blog/leathers-somatic-scaffolding.jpg
+imageAlt: A Black man in a leather jacket and leather cap relaxes in an armchair, smiling.
 ---
 
 The sensory noise of a major event like CLAW leather weekend can feel like an all-out assault on the neurodivergent nervous system.

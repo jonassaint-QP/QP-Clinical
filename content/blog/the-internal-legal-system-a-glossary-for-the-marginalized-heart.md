@@ -2,6 +2,8 @@
 title: The Internal Legal System: A Glossary for the Marginalized Heart
 description: We are not just living our lives. For many of us in the 2SLGBTQ+ community, especially those navigating the world with neurodivergent brains, we are…
 date: 2026-03-27
+image: /images/blog/the-internal-legal-system-a-glossary-for-the-marginalized-heart.jpg
+imageAlt: A dim bookshelf of worn volumes and journals.
 ---
 
 We are not just living our lives. For many of us in the 2SLGBTQ+ community, especially those navigating the world with neurodivergent brains, we are litigating our lives. Every interaction, every flicker of desire, and every missed deadline feels like it is being tried in a high-stakes courtroom where the verdict is always our unworthiness. At Queer Pathways, we call this the Internal Legal System of the Marginalized Heart. It is a proprietary framework we use to help high-achieving Brians and Alexes move from internal litigation to somatic sovereignty. If you find yourself constantly defending your right to exist, your right to rest, or your right to pleasure, you are likely caught in this cycle. This glossary is your map to the courtroom. It is the legalese of your own survival, translated so you can finally adjourn the session and find peace in Pennsylvania therapy.

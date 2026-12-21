@@ -2,6 +2,8 @@
 title: The 6 Levels of Validation
 description: "Validation isn't agreement. Six levels from DBT, plus EFT for couples, to help you show up for the people you love and for yourself."
 date: 2026-12-19
+image: /images/blog/the-6-levels-of-validation.jpg
+imageAlt: Two men talk over mugs at a kitchen table at night.
 ---
 
 You tell someone about a hard day. Before you finish, they're fixing it, or telling you it wasn't that bad, or saying "everything happens for a reason." You stop talking. You feel a little more alone than you did before you started.

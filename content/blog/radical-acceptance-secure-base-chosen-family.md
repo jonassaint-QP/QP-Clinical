@@ -2,6 +2,8 @@
 title: Radical Acceptance: Secure Base & Chosen Family
 description: You wake up with that familiar hum of tension sitting right behind your sternum. The nervous system remembers every single rejection long before the…
 date: 2026-08-06
+image: /images/blog/radical-acceptance-secure-base-chosen-family.jpg
+imageAlt: Three men talk warmly together in a brick-walled community space.
 ---
 
 ## The Weight of the Unmapped Beginning

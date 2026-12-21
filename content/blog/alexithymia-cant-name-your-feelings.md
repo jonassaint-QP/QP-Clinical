@@ -2,6 +2,8 @@
 title: When You Can't Name Your Feelings
 description: Can't name your feelings? That may be alexithymia. A queer-affirming Philly therapist shares two body-based tools, number scales and body check-ins.
 date: 2026-12-01
+image: /images/blog/alexithymia-cant-name-your-feelings.jpg
+imageAlt: A bearded man in a dark blazer rests his hand on his chest, with the Philadelphia skyline behind him.
 ---
 
 Someone asks, "What are you feeling?" And your mind goes blank. Not sad. Not mad. Just static.
