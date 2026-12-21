@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { useRouter } from 'next/router';
 import type { ReactNode } from 'react';
 import NewsletterSignup from './NewsletterSignup';
+import PsychologyTodaySeal from './PsychologyTodaySeal';
 
 interface ClinicalShellProps {
   title?: string;
@@ -155,8 +156,8 @@ export function ClinicalShell({
             <Link href="/kink-affirming-therapy-pennsylvania" className="hover:underline">Kink-affirming</Link>
             <Link href="/faq" className="hover:underline">FAQ</Link>
           </nav>
-          {/* Psychology.com Verified Therapist badge (dark version: its dark chip and gold accents match the footer). Links to Joshua's profile. */}
-          <p className="flex justify-center pt-1">
+          {/* Verification badges: Psychology.com Verified Therapist (dark version: its dark chip and gold accents match the footer) and the Psychology Today verified seal. Both link to Joshua's profiles. */}
+          <p className="flex flex-wrap items-center justify-center gap-4 pt-1">
             <a
               href="https://psychology.com/therapist/profile/joshua-jonassaint"
               target="_blank"
@@ -172,6 +173,7 @@ export function ClinicalShell({
                 decoding="async"
               />
             </a>
+            <PsychologyTodaySeal />
           </p>
           <nav aria-label="Legal"className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-[#CBB26A]">
             <Link href="/terms" className="hover:underline">Terms of Service</Link>
