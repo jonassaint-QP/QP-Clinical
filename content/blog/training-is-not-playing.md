@@ -1,7 +1,7 @@
 ---
 title: Training Is Not Playing
 description: "People ask for training when they want to play. A queer therapist in Pennsylvania explains the practice room, the show, and how to ask for each."
-date: 2027-03-02
+date: 2026-12-22
 image: /images/blog/training-is-not-playing.jpg
 imageAlt: Marcus leans on a bar in an open leather vest, smoking a cigar and looking at the camera.
 ---
