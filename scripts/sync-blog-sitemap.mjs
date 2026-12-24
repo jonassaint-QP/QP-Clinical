@@ -6,6 +6,11 @@ import { existsSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 
 const root = resolve(import.meta.dirname, '..');
+
+// Same rule as lib/blog.ts: a post dated after today (Eastern time) is not listed yet.
+const todayEastern = process.env.BLOG_TODAY
+  || new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date());
+const showFuture = process.env.CONTEXT === 'deploy-preview' || process.env.BLOG_SHOW_FUTURE === 'true';
 const postsDirectory = join(root, 'content/blog');
 const sitemapPath = join(root, 'public/sitemap.xml');
 
@@ -17,7 +22,7 @@ const entries = (existsSync(postsDirectory) ? readdirSync(postsDirectory) : [])
     const field = (name) => frontMatter.match(new RegExp(`^${name}:\\s*(.+)$`, 'm'))?.[1].trim().replace(/^["']|["']$/g, '');
     return { slug: fileName.replace(/\.md$/, ''), date: field('date'), draft: field('draft') === 'true' };
   })
-  .filter((post) => !post.draft && post.date)
+  .filter((post) => !post.draft && post.date && (showFuture || post.date <= todayEastern))
   .sort((a, b) => b.date.localeCompare(a.date))
   .map((post) => `  <url><loc>https://queerpathways.org/blog/${post.slug}</loc><lastmod>${post.date}</lastmod></url>`);
 
