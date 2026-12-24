@@ -1,0 +1,53 @@
+# Puts a blog post live on the morning of its date, with nobody there.
+#
+# A post in content/blog dated in the future is hidden until that date (see lib/blog.ts).
+# Each morning scripts/publish-due-posts.mjs looks for posts whose date has arrived that
+# aren't in .github/published-posts.txt yet. If it finds one, the job commits the updated
+# list and sitemap to main, and that push makes Netlify rebuild the site, which now shows
+# the post. On days with nothing due, it changes nothing.
+#
+# Runs at 11:30 and 12:30 UTC: 6:30 and 7:30 AM Eastern in winter, 7:30 and 8:30 AM in
+# summer. The second run is a backup in case GitHub delays the first; it does nothing if
+# the first already published.
+name: Publish dated blog posts
+
+on:
+  schedule:
+    - cron: '30 11 * * *'
+    - cron: '30 12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-dated-posts
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Find posts that are due today (Eastern)
+        run: node scripts/publish-due-posts.mjs
+
+      - name: Commit and push if a post became due
+        run: |
+          if git diff --quiet -- .github/published-posts.txt public/sitemap.xml; then
+            echo "No post is due today."
+            exit 0
+          fi
+          today=$(TZ=America/New_York date +%F)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .github/published-posts.txt public/sitemap.xml
+          git commit -m "Publish blog posts dated ${today}"
+          git push origin HEAD:main

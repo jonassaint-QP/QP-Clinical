@@ -18,8 +18,24 @@ export type { Post, PostSummary } from './blog-types';
 // imageAlt: What the image shows, for screen readers and Google Images (required with image)
 // draft: true (optional: hides the post until removed)
 // ---
+//
+// A post dated in the future stays hidden (blog list, its own page, the sitemap) until that
+// date arrives in Eastern time. Merge it any time; a daily GitHub workflow
+// (.github/workflows/publish-dated-posts.yml) rebuilds the site the morning it is due.
+// Netlify deploy previews show future posts, so a draft PR can still be checked.
 
 const postsDirectory = join(process.cwd(), 'content/blog');
+
+// Today's date (YYYY-MM-DD) in Philadelphia. BLOG_TODAY overrides it for testing.
+export function todayInEastern(): string {
+  if (process.env.BLOG_TODAY) return process.env.BLOG_TODAY;
+  return new Intl.DateTimeFormat('en-CA', { timeZone: 'America/New_York' }).format(new Date());
+}
+
+// Netlify sets CONTEXT=deploy-preview on pull request previews.
+function showFuturePosts(): boolean {
+  return process.env.CONTEXT === 'deploy-preview' || process.env.BLOG_SHOW_FUTURE === 'true';
+}
 
 export function parseFrontMatter(source: string) {
   const match = source.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/);
@@ -51,6 +67,7 @@ function readPost(fileName: string): Post | null {
     throw new Error(`content/blog/${fileName}: "image" needs an "imageAlt" description.`);
   }
   if (fields.draft === 'true') return null;
+  if (!showFuturePosts() && fields.date > todayInEastern()) return null;
 
   return {
     slug,
