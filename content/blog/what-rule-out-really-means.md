@@ -3,10 +3,12 @@ title: What “Rule Out” Really Means
 description: “Rule out ADHD” doesn’t mean no. A queer therapist in Pennsylvania explains rule-out and unspecified diagnoses, and what to ask next.
 date: 2027-03-16
 image: /images/blog/what-rule-out-really-means.jpg
-imageAlt: Ken sits at a kitchen table in lamplight, stopped on one line of a report.
+imageAlt: Ken sits in a leather chair in a quiet green study, hands on his knees, looking off to the side.
 ---
 
 *It means still looking. It doesn’t mean no.*
+
+**By Joshua (they/them)**
 
 Ken is at his kitchen table with his autism report. He likes that it has headings. He’s on his second read when he stops at one line near the end.
 
@@ -86,6 +88,12 @@ You didn’t trick anybody. You did what kept you safe, and it worked. But the e
 
 > “I look calm right now, and I’m working hard at it” is useful information.
 
+<figure><img src="/images/blog/what-rule-out-really-means-marcus.jpg" alt="Marcus sits straight and composed in a quiet office, looking calm on the outside." width="1200" height="1600" loading="lazy"></figure>
+
+Marcus knows that performance, too. He’s a Black bisexual litigator in Center City, late thirties, with ADHD, inattentive type. In a room with a new clinician, he doesn’t fidget or miss a beat. He sits up straight, answers every question in two clean sentences, and looks like a man who has his whole week under control.
+
+That’s the **F-150 Protocol** at work—treating himself like a heavy-duty work truck that just has to keep hauling, even when the engine is running hot. On top of masking his ADHD and his bisexuality, he’s spent years carrying the extra weight of minority stress as a Black man in rooms that rarely give him room to be anything less than composed. So the evaluator sees a sharp, steady lawyer and misses the fact that he’s been white-knuckling his focus for months. It takes real time—and honest questions—to look under the hood.
+
 ## My First Six Months With You
 
 Ken’s evaluator wrote “rule out.” I don’t use that one with my own clients. I use “unspecified,” and I put a clock on it.
@@ -102,7 +110,7 @@ I make a list of all the diagnoses I think it could be, and then I start ruling 
 - The **Adult ADHD Masking Measure, or AAMM**, asks how hard you work to hide your ADHD. It’s new and still being tested, so I use it to start a conversation. It doesn’t decide anything ([Behavioral Health Consulting Solutions](https://www.bhcsmt.com/aamm)).
 - The **Survey of Autistic Strengths, Skills, and Interests** asks what you’re good at and what you love. Its authors say to use it along with tools that ask about the hard parts ([Woods & Estes, 2023](https://www.frontiersin.org/articles/10.3389/fpsyt.2023.1264516/full)).
 
-None of my assessments are tools to diagnose. All of them tell me what to inquire more about. That’s why I use a few, and why I take my time.
+None of my assessments are tools to diagnose. All of them tell me where to look closer. That’s why I use a few, and why I take my time.
 
 At six months, we look at all of it together. What happens next depends on what I find. With ADHD, “unspecified” becomes a full diagnosis most of the time. When it doesn’t, we talk about what fits better.
 
@@ -162,7 +170,7 @@ Without that page, he’d be paying the **Ambiguity Tax**. That’s my name for 
 
 You can ask to see the words for yourself, too. In the U.S., you have the right to get a copy of most of your medical records and to ask for a change if something is wrong. A therapist’s separate, private psychotherapy notes are the main exception ([U.S. Department of Health and Human Services](https://www.hhs.gov/hipaa/for-individuals/medical-records/index.html)).
 
-## Body First, Mind Second
+## Start With Your Doctor
 
 Some of the ruling out belongs to a medical doctor. If your focus is a mess, start there. Ask about your sleep, your mood, your medicines, and anything in your body that has changed. Don’t stop a medicine on your own. Then bring the rest to a therapist or an evaluator.
 
@@ -192,7 +200,7 @@ Nothing here is broken, only unmapped. Identity-fluent care for the queer, neuro
 
 I take [Aetna](https://www.aetna.com/), [Highmark Blue Cross Blue Shield](https://www.highmark.com/), and [Curative](https://curative.com/). If you’re out of network, we use [Thrizer](https://www.thrizer.com/), a service that files your out-of-network claims for you so you don’t have to chase down paperwork. [Queer Pathways](https://queerpathways.org) serves Philadelphia and all of Pennsylvania by telehealth. You can book an intake assessment at [**queerpathways.org**](https://queerpathways.org).
 
-*Ken is a composite character, not a client. This article is for learning. It can’t diagnose you or replace care from someone who knows you.*
+*Ken and Marcus are composite characters, not clients. This article is for learning. It can’t diagnose you or replace care from someone who knows you.*
 
 Joshua (they/them) is a Licensed Clinical Social Worker (LCSW) in Pennsylvania, license CW023073.
 
@@ -217,11 +225,11 @@ Joshua (they/them) is a Licensed Clinical Social Worker (LCSW) in Pennsylvania, 
 - Lai, M.-C., Kassee, C., Besney, R., Bonato, S., Hull, L., Mandy, W., Szatmari, P., & Ameis, S. H. (2019). Prevalence of co-occurring mental health diagnoses in the autism population: A systematic review and meta-analysis. *The Lancet Psychiatry*.
 - Linehan, M. M. (2015). *DBT skills training manual* (2nd ed.). Guilford Press.
 - MedlinePlus. What is a differential diagnosis? [https://medlineplus.gov/lab-tests/differential-diagnosis/](https://medlineplus.gov/lab-tests/differential-diagnosis/)
-- Rajakannan, T., et al. (2016). National trends in psychiatric not otherwise specified (NOS) diagnosis and medication use among adults in outpatient treatment. *Psychiatric Services*, 67(3). [https://doi.org/10.1176/appi.ps.201500045](https://doi.org/10.1176/appi.ps.201500045)
+- Rajakannan, T., et al. (2016). National trends in psychiatric not otherwise specified (NOS) diagnosis and medication use among adults in outpatient treatment. *Psychiatric Services*, 67(3). [https://doi.org/10.1176/appi.ps.201500045](https://doi.org/10.1176/appi.ps.201500045)
 - Rong, Y., Yang, C. J., Jin, Y., & Wang, Y. (2021). Prevalence of attention-deficit/hyperactivity disorder in individuals with autism spectrum disorder: A meta-analysis. *Research in Autism Spectrum Disorders*, 83, 101759. [https://doi.org/10.1016/j.rasd.2021.101759](https://doi.org/10.1016/j.rasd.2021.101759)
 - TherapyAppointment. Superbills for therapists: What to include and how clients get reimbursed. [https://www.therapyappointment.com/blog/superbill-for-therapists](https://www.therapyappointment.com/blog/superbill-for-therapists)
 - U.S. Department of Health and Human Services. Your medical records. [https://www.hhs.gov/hipaa/for-individuals/medical-records/index.html](https://www.hhs.gov/hipaa/for-individuals/medical-records/index.html)
 - Woods, S. E. O., & Estes, A. (2023). Toward a more comprehensive autism assessment: The survey of autistic strengths, skills, and interests. *Frontiers in Psychiatry*, 14, 1264516. [https://doi.org/10.3389/fpsyt.2023.1264516](https://doi.org/10.3389/fpsyt.2023.1264516)
-- Young, S., et al. (2020). Guidance for identification and treatment of individuals with attention deficit/hyperactivity disorder and autism spectrum disorder based upon expert consensus. *BMC Medicine*, 18, 146. [https://doi.org/10.1186/s12916-020-01585-y](https://doi.org/10.1186/s12916-020-01585-y)
+- Young, S., et al. (2020). Guidance for identification and treatment of individuals with attention deficit/hyperactivity disorder and autism spectrum disorder based upon expert consensus. *BMC Medicine*, 18, 146. [https://doi.org/10.1186/s12916-020-01585-y](https://doi.org/10.1186/s12916-020-01585-y)
 - Yousaf, O., Grunfeld, E. A., & Hunter, M. S. (2013). A systematic review of the factors associated with delays in medical and psychological help-seeking among men. *Health Psychology Review*. [https://doi.org/10.1080/17437199.2013.840954](https://doi.org/10.1080/17437199.2013.840954)
 - Zhong, Q., & Porter, M. (2024). Autism spectrum disorder symptoms in individuals with a primary diagnosis of attention-deficit/hyperactivity disorder: A systematic review. *Review Journal of Autism and Developmental Disorders*. [https://doi.org/10.1007/s40489-024-00443-4](https://doi.org/10.1007/s40489-024-00443-4)
