@@ -40,14 +40,11 @@ export default function LandingPage() {
           <h1 className="mb-6 text-4xl font-extrabold tracking-tight text-[#CBB26A] sm:text-5xl">
             Queer &amp; Gay-Affirming Therapy Across Pennsylvania
           </h1>
-          <p className="mb-6 text-xl leading-relaxed text-[#CCDEE0]">
+          <p className="mb-8 text-xl leading-relaxed text-[#CCDEE0]">
             Being a Double Outsider means being queer and neurodivergent in a world built for neither. You&apos;re too loud for the boardroom, but too buttoned up for the protest.{' '}
             <Link href="/philosophy" className="text-[#D3B127] underline hover:text-[#CBB26A]">
               More about Double Outsiders
             </Link>
-          </p>
-          <p className="mb-8 text-lg leading-relaxed text-[#C0BFBC]">
-            We don't do sterile corporate wellness speak. We don't do clinical pathologizing. We build clinical architecture for survival, agency, and pleasure—specializing in gay, bi, and queer men, non-binary folks, and neurodivergent professionals navigating total identity-homelessness and chronic metabolic burnout across Pennsylvania. Individual and couples therapy by secure telehealth, anywhere in Pennsylvania.
           </p>
 
           <div className="mb-8 inline-block border border-[#3E6830] bg-[#0A1D08] px-4 py-2.5 text-xs tracking-wide text-[#CBB26A]">
