@@ -1,6 +1,7 @@
 import Head from 'next/head';
 import Link from 'next/link';
 import { ClinicalShell } from '../components/ClinicalShell';
+import { DoubleOutsiderNote } from '../components/DoubleOutsiderNote';
 
 const pageTitle = 'Kink-Affirming Therapy for Queer People in Pennsylvania | Telehealth';
 const pageDescription =
@@ -142,6 +143,7 @@ export default function KinkAffirmingTherapyPage() {
           <p className="max-w-3xl text-lg leading-relaxed text-[#C0BFBC]">
             Your harness is not a red flag. Neither is your collar, your rope, or the thing you have never said out loud. Queer Pathways offers kink-aware, BDSM-affirming therapy for gay, bi, trans, and queer people anywhere in Pennsylvania, all by secure telehealth. No raised eyebrows, no explaining what a Dom is, and no Ambiguity Tax.
           </p>
+          <DoubleOutsiderNote className="mt-4 max-w-3xl" />
         </header>
 
         <section>

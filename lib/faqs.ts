@@ -9,6 +9,14 @@ export interface Faq {
   link?: { href: string; label: string };
 }
 
+// Also shown on the Pennsylvania page.
+export const doubleOutsiderFaq: Faq = {
+  question: 'What is a Double Outsider?',
+  answer:
+    'Someone who is queer and neurodivergent, in a world built for neither. Both parts of you can be hidden, and being found out can change your relationships or be costly. A lot of the work here is with Double Outsiders, and you don’t have to explain either part of yourself first.',
+  link: { href: '/double-outsider', label: 'More about Double Outsiders' },
+};
+
 export const faqs: Faq[] = [
   {
     question: 'Do you take insurance?',
@@ -43,6 +51,7 @@ export const faqs: Faq[] = [
     answer:
       'Queer preteens, teens, and adults, plus couples, including polyamorous relationships. Many clients are gay, bi, and queer men, trans and non-binary folks, and neurodivergent people with ADHD or autism. Allies are welcome too.',
   },
+  doubleOutsiderFaq,
   {
     question: 'Do you specialize in therapy for gay, bi, and queer men?',
     answer:

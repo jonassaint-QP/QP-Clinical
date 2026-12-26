@@ -2,6 +2,7 @@ import Head from 'next/head';
 import Link from 'next/link';
 import type { ReactNode } from 'react';
 import { ClinicalShell } from './ClinicalShell';
+import { DoubleOutsiderNote } from './DoubleOutsiderNote';
 
 // One page per in-network plan (Aetna, Highmark, Curative). Each page answers the search
 // "LGBTQ+ therapist that takes <plan> in Pennsylvania" with what that plan's members
@@ -73,6 +74,7 @@ export function InsurancePlanPage({
           <p className="mb-3 text-xs font-bold uppercase text-[#D3B127]">In-network with {planName} • Pennsylvania • Telehealth</p>
           <h1 className="mb-5 text-3xl font-extrabold tracking-normal text-[#CBB26A] sm:text-4xl">{heading}</h1>
           <div className="max-w-3xl space-y-4 text-lg leading-relaxed text-[#C0BFBC]">{intro}</div>
+          <DoubleOutsiderNote className="mt-4 max-w-3xl" />
         </header>
 
         <section className="mb-12">
