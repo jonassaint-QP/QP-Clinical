@@ -10,7 +10,7 @@ imageAlt: A bearded man sits calmly with eyes closed in a sunlit wooden cabin.
 
 Start with the body.
 
-When queer people live as Double-Outsiders, the nervous system often learns to scan first and rest later. Minority stress does not always arrive as one dramatic event. More often, it settles in as a low electrical hum. It shows up as jaw tension, shallow breathing, overexplaining, doom-scrolling, ghosting your own needs, or hearing the Internal Courtroom start arguing before breakfast. That is why somatic healing queer body work matters. It gives us a way back to ourselves that does not begin with performance.
+When queer people live as Double Outsiders, the nervous system often learns to scan first and rest later. Minority stress does not always arrive as one dramatic event. More often, it settles in as a low electrical hum. It shows up as jaw tension, shallow breathing, overexplaining, doom-scrolling, ghosting your own needs, or hearing the Internal Courtroom start arguing before breakfast. That is why somatic healing queer body work matters. It gives us a way back to ourselves that does not begin with performance.
 
 Somatic Sovereignty asks a different question. Instead of asking, *What is wrong with me?* ask, *What is my body protecting me from right now?* That shift matters. It moves us away from shame and toward information.
 

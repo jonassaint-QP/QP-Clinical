@@ -35,7 +35,7 @@ export default function LandingPage() {
             </p>
           </div>
           <p className="mb-3 text-xs font-bold uppercase tracking-wide text-[#D3B127]">
-            Somatic Sovereignty for the Double-Outsider
+            Somatic Sovereignty for the Double Outsider
           </p>
           <h1 className="mb-6 text-4xl font-extrabold tracking-tight text-[#CBB26A] sm:text-5xl">
             Queer &amp; Gay-Affirming Therapy Across Pennsylvania

@@ -6,7 +6,7 @@ image: /images/blog/sensory-scaffolding-the-secret-architecture-of-a-sustainable
 imageAlt: A man in a black sweater sits on a couch with a mug and laptop in a cozy, lamp-lit room.
 ---
 
-The air in the room feels thick, almost like it has a weight you can't quite name. For Alex, a high-achieving professional who navigates the world with a spicy, neurodivergent brain, this isn't just a metaphor. It is a physical reality. The hum of the refrigerator in the corner sounds like a jet engine, and the tag on the back of their shirt is a jagged saw blade against their skin. This is the sensory reality of the double-outsider: someone living at the intersection of queer identity and neurodivergence. In our work at Queer Pathways, we see this specific brand of overwhelm often. It is a cold dread that pools in the stomach when the world becomes too loud, too bright, or too demanding. This is where the concept of sensory scaffolding becomes more than just a clinical tool. It becomes a survival strategy and a visionary act of self-love.
+The air in the room feels thick, almost like it has a weight you can't quite name. For Alex, a high-achieving professional who navigates the world with a spicy, neurodivergent brain, this isn't just a metaphor. It is a physical reality. The hum of the refrigerator in the corner sounds like a jet engine, and the tag on the back of their shirt is a jagged saw blade against their skin. This is the sensory reality of the double outsider: someone living at the intersection of queer identity and neurodivergence. In our work at Queer Pathways, we see this specific brand of overwhelm often. It is a cold dread that pools in the stomach when the world becomes too loud, too bright, or too demanding. This is where the concept of sensory scaffolding becomes more than just a clinical tool. It becomes a survival strategy and a visionary act of self-love.
 
 We often think of scaffolding as something temporary used to build a skyscraper, but for the neuroqueer soul, scaffolding is the permanent, external architecture that supports our internal world. When your executive dysfunction makes it feel like you are wading through waist-deep water just to brush your teeth, you don't need more willpower. You need better architecture. We define scaffolding as the intentional, external structures we build to support executive dysfunction and sensory sensitivities. It is the secret framework that allows a sustainable queer life to stand tall even when the wind of overstimulation starts to howl.
 
@@ -22,9 +22,9 @@ Most of our lives are spent in the extremes. We are either overstimulated and hy
 
 If you are a fan of Nik Hobrecker's work, you know that sensory needs aren't just about avoiding pain. They are about pursuing pleasure and regulation. A sustainable queer life requires us to build a Sensory Sanctuary that caters to our specific needs. For some of us, that means the tactile grounding of leather in play spaces. For others, it is the rhythmic hiss of steam in a sauna or the specific weight of a heavy blanket. These aren't luxuries. They are the clinical architecture of a regulated nervous system. When we build these sanctuaries, we are telling our bodies that their needs are valid. We are practicing what we call "Pittsburgh vs. Cleveland", the radical acceptance of the reality we are in, rather than the one we wish we had.
 
-## The Double-Outsider: Neuro-Affirming and Queer-Affirming Spaces
+## The Double Outsider: Neuro-Affirming and Queer-Affirming Spaces
 
-There is a unique challenge in being both queer and neurodivergent. We are often looking for belonging in spaces that are sensory nightmares. The typical queer club scene is a barrage of strobe lights, bass frequencies that rattle the teeth, and complex social cues. For the double-outsider, these spaces can feel like a test we are destined to fail. Building a sustainable life means creating spaces that are both queer-affirming and neuro-affirming.
+There is a unique challenge in being both queer and neurodivergent. We are often looking for belonging in spaces that are sensory nightmares. The typical queer club scene is a barrage of strobe lights, bass frequencies that rattle the teeth, and complex social cues. For the double outsider, these spaces can feel like a test we are destined to fail. Building a sustainable life means creating spaces that are both queer-affirming and neuro-affirming.
 
 This is where we look at the textures of our lives. We look at the scaffolding we can bring into our social worlds. Maybe it's the "Master the Pause" technique before entering a crowded room. Maybe it's having a "Sensory Menu" that includes pre-planned exits and designated quiet spots. By externalizing our executive function in this way, we reduce the metabolic cost of being ourselves. We stop spending all our "Spoons" just trying to survive the hour and start saving some for the joy of connection.
 
@@ -42,7 +42,7 @@ We don't need a dramatic transformation to live a better life. We need the quiet
 
 ## Building Your Architecture
 
-If you are tired of the internal litigation and the hum of overwhelm, we invite you to start building your own sensory scaffolding. This is a journey from the internal courtroom to the sanctuary. At Queer Pathways, we are here to help you draft the blueprints. Whether you are looking for therapy to process the systemic trauma of being a double-outsider or coaching to master the "Internal Courtroom Audit," we have space for you.
+If you are tired of the internal litigation and the hum of overwhelm, we invite you to start building your own sensory scaffolding. This is a journey from the internal courtroom to the sanctuary. At Queer Pathways, we are here to help you draft the blueprints. Whether you are looking for therapy to process the systemic trauma of being a double outsider or coaching to master the "Internal Courtroom Audit," we have space for you.
 
 ## References
 

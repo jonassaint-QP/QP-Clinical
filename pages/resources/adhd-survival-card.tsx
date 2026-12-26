@@ -10,7 +10,7 @@ export default function AdhdSurvivalCardPage() {
 
   return (
     <ClinicalShell
-      title="The ADHD Survival Card — Somatic Scaffolding for the Double-Outsider"
+      title="The ADHD Survival Card — Somatic Scaffolding for the Double Outsider"
       description={description}
     >
       <Head>
@@ -22,7 +22,7 @@ export default function AdhdSurvivalCardPage() {
           <header className="mb-7">
             <p className="mb-3 text-xs font-bold uppercase text-[#D3B127]">Somatic scaffolding reference</p>
             <h1 className="mb-5 text-3xl font-extrabold leading-tight tracking-normal text-[#CBB26A] sm:text-4xl">
-              The ADHD Survival Card — Somatic Scaffolding for the Double-Outsider
+              The ADHD Survival Card — Somatic Scaffolding for the Double Outsider
             </h1>
             <p className="text-lg font-medium leading-relaxed text-[#CBB26A]">
               A scannable reference for the neurodivergent, kink-affirming, and chronically overstimulated. Not a lecture. A toolkit you can actually keep on your desk.

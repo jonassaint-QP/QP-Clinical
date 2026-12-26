@@ -19,7 +19,7 @@ export default function ThrivingTenRulesPage() {
       title="Ten Rules for Thriving"
       description="Identity-fluent rules for a brain beyond moral effort."
       eyebrow="Operating manual"
-      introduction="Practical systems for neurodivergent and Double-Outsider lives, not a test of moral effort. These rules draw from DBT-informed skills, EFT-informed relational awareness, Somatic Scaffolding, and Identity-Fluent practice. They make room for Somatic Sovereignty and name the Ambiguity Tax where useful."
+      introduction="Practical systems for neurodivergent and Double Outsider lives, not a test of moral effort. These rules draw from DBT-informed skills, EFT-informed relational awareness, Somatic Scaffolding, and Identity-Fluent practice. They make room for Somatic Sovereignty and name the Ambiguity Tax where useful."
       sections={rules.map((rule) => ({
         title: `Rule ${rule.number} - ${rule.title}`,
         body: (

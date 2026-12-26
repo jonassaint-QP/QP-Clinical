@@ -28,7 +28,7 @@ When you stop trying to numb this sensitivity, it transforms into a radical form
 
 The "Internal Auditor" loves a straight line. It loves productivity cycles and standard operating procedures. But the Centaur does not move in a straight line. The Centaur moves with the grace of an animal and the intention of a creator.
 
-For the queer professional, a non-linear brain is often the source of their greatest success. It is the ability to see connections that others miss. It is the creative genius that thrives in the liminal spaces of the "Double-Outsider" experience. When you stop fighting the way your focus wanders, you find that it always wanders toward the things that matter. We do not try to "fix" your focus. We provide the scaffolding to support it.
+For the queer professional, a non-linear brain is often the source of their greatest success. It is the ability to see connections that others miss. It is the creative genius that thrives in the liminal spaces of the "Double Outsider" experience. When you stop fighting the way your focus wanders, you find that it always wanders toward the things that matter. We do not try to "fix" your focus. We provide the scaffolding to support it.
 
 ## Unconventional Desires as Somatic Liberation
 

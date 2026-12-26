@@ -10,7 +10,7 @@ const resources = [
 { title: 'Fact sheet: ChemSex 1, What Job Is the Drug Doing?', description: 'The fact sheet for ChemSex Series, Episode 1: what job the drug is doing, key facts, the ideas we lean on, and where to get help.', href: '/resources/chemsex-episode-1-fact-sheet', label: 'Episode fact sheet' },
 { title: 'Radical acceptance, a first look: this is my brain', description: 'A short DBT read from Pathways to Presence on making peace with your ADHD, autistic, or AuDHD brain, with a one-breath practice to try right now.', href: '/resources/radical-acceptance', label: 'DBT reading' },
 { title: 'The ADHD Survival Card', description: 'A scannable reference for the neurodivergent, kink-affirming, and chronically overstimulated.', href: '/resources/adhd-survival-card', label: 'Downloadable reference' },
-{ title: 'The Thriving Ten', description: 'Practical systems for Double-Outsider lives beyond moral effort.', href: '/resources/thriving-ten-rules', label: 'Practice framework' },
+{ title: 'The Thriving Ten', description: 'Practical systems for Double Outsider lives beyond moral effort.', href: '/resources/thriving-ten-rules', label: 'Practice framework' },
 { title: 'Good Faith Estimate', description: 'The current fee schedule, reimbursement architecture, and Good Faith Estimate notice.', href: '/gfe', label: 'Clinical and billing notice' },
 { title: 'Terms of Service', description: 'The practice telehealth scope, emergency limitations, and clinical boundaries.', href: '/terms', label: 'Practice terms' },
 { title: 'Notice of Privacy Practices', description: 'How clinical information and website data are handled across the practice care systems.', href: '/privacy', label: 'Privacy notice' },

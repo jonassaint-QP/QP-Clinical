@@ -34,4 +34,4 @@ Brown, B. (2012). *Daring Greatly*. Gotham Books.
 
 Jonassaint, J. (2026). *The Internal Legal System of the Marginalized Heart: A Clinical Framework*. Queer Pathways.
 
-Queer Pathways. (2026). *Somatic Scaffolding: Identity-Fluent Care for the Double-Outsider*. https://blog.queerpathways.org
+Queer Pathways. (2026). *Somatic Scaffolding: Identity-Fluent Care for the Double Outsider*. https://blog.queerpathways.org

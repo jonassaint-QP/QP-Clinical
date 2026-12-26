@@ -62,7 +62,7 @@ The Internalized Gaze: The ultimate victory of the internal legal system, the mo
 
 The Panopticon of the Heart: The architectural framework of the internal courtroom where the citizen (the self) becomes their own jailer, fearing a Gaze that may or may not be watching, but is always felt.
 
-The Double-Outsider Economy: Our specialized market. It's for the folks at the intersection of 2SLGBTQ+ identity and neurodivergence who don't fit into "generalist" boxes.
+The Double Outsider Economy: Our specialized market. It's for the folks at the intersection of 2SLGBTQ+ identity and neurodivergence who don't fit into "generalist" boxes.
 
 The Ambiguity Tax: The cognitive and emotional cost paid by neurodivergent clients when navigating unclear intake processes, scheduling hurdles, and insurance jargon.
 
