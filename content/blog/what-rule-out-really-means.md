@@ -3,7 +3,7 @@ title: What “Rule Out” Really Means
 description: “Rule out ADHD” doesn’t mean no. A queer therapist in Pennsylvania explains rule-out and unspecified diagnoses, and what to ask next.
 date: 2027-03-16
 image: /images/blog/what-rule-out-really-means.jpg
-imageAlt: Ken sits in a leather chair in a quiet green study, hands on his knees, looking off to the side.
+imageAlt: Ken sits at a wooden table by a brick wall, pen in hand, looking down at a page.
 ---
 
 *It means still looking. It doesn’t mean no.*
@@ -88,7 +88,7 @@ You didn’t trick anybody. You did what kept you safe, and it worked. But the e
 
 > “I look calm right now, and I’m working hard at it” is useful information.
 
-<figure><img src="/images/blog/what-rule-out-really-means-marcus.jpg" alt="Marcus sits straight and composed in a quiet office, looking calm on the outside." width="1200" height="1600" loading="lazy"></figure>
+<figure><img src="/images/blog/what-rule-out-really-means-marcus.jpg" alt="Marcus sits straight and composed on a leather couch in a quiet office, looking calm on the outside." width="1600" height="1200" loading="lazy"></figure>
 
 Marcus knows that performance, too. He’s a Black bisexual litigator in Center City, late thirties, with ADHD, inattentive type. In a room with a new clinician, he doesn’t fidget or miss a beat. He sits up straight, answers every question in two clean sentences, and looks like a man who has his whole week under control.
 
@@ -152,7 +152,7 @@ If finding the feeling is the hard part, I wrote about that in [When You Can’t
 
 ## Skill Two: Externalize Everything
 
-<figure><img src="/images/blog/what-rule-out-really-means-questions.jpg" alt="Ken writes a short list on a clipboard by a sunny window." width="1200" height="1600" loading="lazy"></figure>
+<figure><img src="/images/blog/what-rule-out-really-means-questions.jpg" alt="Ken puts a handwritten page up on the brick wall by his front door, bag on his shoulder." width="1200" height="1600" loading="lazy"></figure>
 
 **Externalize Everything** means moving plans and questions out of your head and onto paper, a phone, or a wall. It builds on psychologist Russell Barkley’s idea that help has to be there at the moment you need it (Barkley, 2010). A ten-minute appointment is one of those moments.
 
