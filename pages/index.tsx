@@ -29,11 +29,6 @@ export default function LandingPage() {
               priority
             />
           </div>
-          <div className="mb-8 border-l-4 border-[#D3B127] bg-[#0A1D08] p-6 text-left shadow-lg">
-            <p className="text-lg italic text-[#CCDEE0]">
-              "Everyone thinks I'm doing fine... but the truth is I'm not alright."
-            </p>
-          </div>
           <p className="mb-3 text-xs font-bold uppercase tracking-wide text-[#D3B127]">
             Therapy for Double Outsiders
           </p>
@@ -46,6 +41,19 @@ export default function LandingPage() {
               More about Double Outsiders
             </Link>
           </p>
+
+          <div className="mb-5 flex justify-center">
+            <Link href="/philosophy#about" aria-label="About Joshua Jonassaint, LCSW">
+              <Image
+                src="/images/joshua-jonassaint-headshot.jpg"
+                alt="Joshua Jonassaint, LCSW, smiling in a tan suit on a balcony above a crowded Pride march with rainbow flags"
+                width={703}
+                height={812}
+                sizes="176px"
+                className="h-auto w-44 border-2 border-[#CBB26A]"
+              />
+            </Link>
+          </div>
 
           <div className="mb-8 inline-block border border-[#3E6830] bg-[#0A1D08] px-4 py-2.5 text-xs tracking-wide text-[#CBB26A]">
             Joshua Jonassaint, LCSW • Pennsylvania License CW023073

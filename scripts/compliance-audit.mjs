@@ -78,7 +78,7 @@ const landingPath = join(root, 'pages/index.tsx');
 const landing = readFileSync(landingPath, 'utf8');
 const requiredLandingContent = [
   'Book Your First Session',
-  'Everyone thinks I\'m doing fine... but the truth is I\'m not alright.',
+  '/images/joshua-jonassaint-headshot.jpg',
   'Ambiguity Tax',
   '/images/217059319_padded_logo.png',
   'Queer Pathways Gold Centaur Archer Logo',
