@@ -10,6 +10,7 @@ import { ClinicalShell } from './ClinicalShell';
 export interface CityFaq {
   question: string;
   answer: string;
+  link?: { href: string; label: string };
 }
 
 interface CityTherapyPageProps {
@@ -152,6 +153,11 @@ export function CityTherapyPage({
               <div key={faq.question} className="border border-[#3E6830] bg-[#0A1D08] p-5">
                 <h3 className="mb-2 font-bold text-[#CBB26A]">{faq.question}</h3>
                 <p className="text-sm leading-relaxed text-[#C0BFBC]">{faq.answer}</p>
+                {faq.link ? (
+                  <Link href={faq.link.href} className={`mt-3 inline-block text-sm ${linkClass}`}>
+                    {faq.link.label}
+                  </Link>
+                ) : null}
               </div>
             ))}
           </div>

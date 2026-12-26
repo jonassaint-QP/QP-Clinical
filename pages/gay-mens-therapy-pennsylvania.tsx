@@ -1,6 +1,7 @@
 import Head from 'next/head';
 import Link from 'next/link';
 import { ClinicalShell } from '../components/ClinicalShell';
+import { DoubleOutsiderNote } from '../components/DoubleOutsiderNote';
 
 const pageTitle = 'Therapy for Gay, Bi & Queer Men in Pennsylvania | Telehealth';
 const pageDescription =
@@ -83,6 +84,7 @@ export default function GayMensTherapyPage() {
           <p className="max-w-3xl text-lg leading-relaxed text-[#C0BFBC]">
             It&apos;s exhausting to perform for an invisible audience. You are not a metric to be optimized; you are worthy of messy, uncurated joy. Queer Pathways offers affirming, trauma-informed therapy for gay, bi, and queer men anywhere in Pennsylvania, all by secure telehealth. You don&apos;t have to edit yourself to get support.
           </p>
+          <DoubleOutsiderNote className="mt-4 max-w-3xl" />
         </header>
 
         <h2 className="mb-6 text-2xl font-bold text-[#CBB26A]">What Brings Men Here</h2>

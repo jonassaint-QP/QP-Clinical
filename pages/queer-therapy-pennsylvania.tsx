@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { CityTherapyPage, linkClass } from '../components/CityTherapyPage';
+import { doubleOutsiderFaq } from '../lib/faqs';
 
 // The one location page. It replaced the Philadelphia and Pittsburgh pages on 2026-12-14
 // (both now redirect here). Clients can be anywhere in Pennsylvania, so no city leads.
@@ -75,6 +76,7 @@ export default function PennsylvaniaQueerTherapyPage() {
         </>
       }
       faqs={[
+        doubleOutsiderFaq,
         {
           question: 'Do you have an office?',
           answer:

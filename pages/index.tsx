@@ -37,7 +37,7 @@ export default function LandingPage() {
           </h1>
           <p className="mb-8 text-xl leading-relaxed text-[#CCDEE0]">
             Being a Double Outsider means being queer and neurodivergent in a world built for neither. You&apos;re too loud for the boardroom, but too buttoned up for the protest.{' '}
-            <Link href="/philosophy" className="text-[#D3B127] underline hover:text-[#CBB26A]">
+            <Link href="/double-outsider" className="text-[#D3B127] underline hover:text-[#CBB26A]">
               More about Double Outsiders
             </Link>
           </p>
