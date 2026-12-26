@@ -29,11 +29,6 @@ export default function LandingPage() {
               priority
             />
           </div>
-          <div className="mb-8 border-l-4 border-[#D3B127] bg-[#0A1D08] p-6 text-left shadow-lg">
-            <p className="text-lg italic text-[#CCDEE0]">
-              "Everyone thinks I'm doing fine... but the truth is I'm not alright."
-            </p>
-          </div>
           <p className="mb-3 text-xs font-bold uppercase tracking-wide text-[#D3B127]">
             Therapy for Double Outsiders
           </p>
