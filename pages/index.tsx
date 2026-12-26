@@ -35,11 +35,17 @@ export default function LandingPage() {
             </p>
           </div>
           <p className="mb-3 text-xs font-bold uppercase tracking-wide text-[#D3B127]">
-            Somatic Sovereignty for the Double Outsider
+            Therapy for Double Outsiders
           </p>
           <h1 className="mb-6 text-4xl font-extrabold tracking-tight text-[#CBB26A] sm:text-5xl">
             Queer &amp; Gay-Affirming Therapy Across Pennsylvania
           </h1>
+          <p className="mb-6 text-xl leading-relaxed text-[#CCDEE0]">
+            Being a Double Outsider means being queer and neurodivergent in a world built for neither. You&apos;re too loud for the boardroom, but too buttoned up for the protest.{' '}
+            <Link href="/philosophy" className="text-[#D3B127] underline hover:text-[#CBB26A]">
+              More about Double Outsiders
+            </Link>
+          </p>
           <p className="mb-8 text-lg leading-relaxed text-[#C0BFBC]">
             We don't do sterile corporate wellness speak. We don't do clinical pathologizing. We build clinical architecture for survival, agency, and pleasure—specializing in gay, bi, and queer men, non-binary folks, and neurodivergent professionals navigating total identity-homelessness and chronic metabolic burnout across Pennsylvania. Individual and couples therapy by secure telehealth, anywhere in Pennsylvania.
           </p>
