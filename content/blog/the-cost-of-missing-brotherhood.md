@@ -76,7 +76,7 @@ I call that **Top Energy**. Big shoulders, a tough look, and suddenly everyone d
 
 It connects to the **F-150 Protocol**. It feels like a protocol that makes you better, when it is really armor. You become the truck—the heavy-duty one everybody calls when something needs hauling. People get close enough to count on you, and not close enough to see you hurting. Both Alex and Marcus have leaned on it for years.
 
-In my book, there are two contracts we make with people. "Use me" says that if I am useful, I am allowed to stay. "Play with me" says I am here too, and I want something from this for myself (Jonassaint, forthcoming, Ch. 5). One leaves you spent. The other leaves you full.
+In my book, [*Pathways to Presence*](https://queerpathways.org/book), there are two contracts we make with people. "Use me" says that if I am useful, I am allowed to stay. "Play with me" says I am here too, and I want something from this for myself (Jonassaint, forthcoming, Ch. 5). One leaves you spent. The other leaves you full.
 
 ## Skill One: Radical Acceptance
 

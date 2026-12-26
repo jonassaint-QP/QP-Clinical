@@ -63,7 +63,7 @@ If the feeling is new, strong, or keeps coming back, see a doctor. A racing hear
 
 ## Settle the Horse Before You Make a Plan
 
-In my book, *Pathways to Presence*, Alex writes an Operating Manual. It's ten rules for the brain they really have. Rule 8 is "Move to change state." You can't think your way out of a stress spike.
+In my book, [*Pathways to Presence*](https://queerpathways.org/book), Alex writes an Operating Manual. It's ten rules for the brain they really have. Rule 8 is "Move to change state." You can't think your way out of a stress spike.
 
 So move. Walk to another room. Shake out your arms. Swim. Dance in the kitchen like nobody's going to post it.
 

@@ -74,7 +74,7 @@ Alex, Marcus, and Gabe have all used the same armor. I call it the F-150 Protoco
 
 A truck gives. A truck doesn't ask to be held. So the armor holds all three dials in place: act strong, take charge, and do the work.
 
-In Pathways to Presence, I talk about two contracts we make with people. "Use me" says that if I'm useful, I get to stay. "Play with me" says I'm here too, and I want something from this for myself (Jonassaint, forthcoming, Ch. 5). The truck runs on "Use me." Turning your own dials is how you get to "Play with me."
+In [*Pathways to Presence*](https://queerpathways.org/book), I talk about two contracts we make with people. "Use me" says that if I'm useful, I get to stay. "Play with me" says I'm here too, and I want something from this for myself (Jonassaint, forthcoming, Ch. 5). The truck runs on "Use me." Turning your own dials is how you get to "Play with me."
 
 ## When Two Parts of You Are Hidden
 
