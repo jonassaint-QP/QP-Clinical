@@ -32,7 +32,7 @@ Front-Load the Bullshit, Reward the Hero. We name the dread first so the body ca
 
 ## Section 2: The Operating Manual for the Neurodivergent Soul
 
-If you are a Double-Outsider (queer and neurodivergent), you cannot rely on neurotypical productivity hacks. You need a prosthetic environment. Here are the ten rules of the Operating Manual:
+If you are a Double Outsider (queer and neurodivergent), you cannot rely on neurotypical productivity hacks. You need a prosthetic environment. Here are the ten rules of the Operating Manual:
 
 1.  **Externalize Everything.** Your brain is for ideas, not for storage. If it isn't written down or on a whiteboard, it doesn't exist. Do not trust your memory; trust your system.
 2.  **The Micro-Yes.** When task paralysis hits, break the task down until the first step is so small it is ridiculous to say no. "Pick up one fork" is the win that builds the bridge to "Clean the Kitchen."

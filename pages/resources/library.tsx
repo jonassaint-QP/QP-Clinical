@@ -106,7 +106,7 @@ export default function ResourceLibraryPage({ latestPost, book, excerptCount }: 
               </li>
               <li>
                 <a href="/resources/thriving-ten-rules" className="font-bold text-[#D3B127] underline">Ten Rules for Thriving</a>
-                <p className="mt-1 text-sm text-[#C0BFBC]">Practical systems for Double-Outsider lives beyond moral effort.</p>
+                <p className="mt-1 text-sm text-[#C0BFBC]">Practical systems for Double Outsider lives beyond moral effort.</p>
               </li>
               <li>
                 <a href="/resources/glossary" className="font-bold text-[#D3B127] underline">Glossary: the words we use</a>

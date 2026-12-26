@@ -36,7 +36,7 @@ When we talk about mapping the unmapped, we are talking about moving from a stat
 
 We do not view fisting as a fetish. We view it as a clinical modality for trauma processing and identity-fluent connection. "Breathing the hand" is a somatic reset. It requires the bottom to actively draw the hand in through rhythmic expansion, turning a passive experience into an active reclamation of the body. This is the antithesis of the "Internal Courtroom." There is no judge here. There is only the map.
 
-As we move through the Sovereign Bodies series, we will continue to build this clinical library. We are creating a resource for the Double-Outsider: those who exist at the intersection of queer identity and neurodivergence. We understand the "Vulnerability Hangover" that follows this level of depth. We know that the day after a deep scouting mission into the Second Ring can feel like a "Spoons" deficit that leaves you unable to answer an email. That is not a failure. It is the cost of the territory.
+As we move through the Sovereign Bodies series, we will continue to build this clinical library. We are creating a resource for the Double Outsider: those who exist at the intersection of queer identity and neurodivergence. We understand the "Vulnerability Hangover" that follows this level of depth. We know that the day after a deep scouting mission into the Second Ring can feel like a "Spoons" deficit that leaves you unable to answer an email. That is not a failure. It is the cost of the territory.
 
 ## Navigating the Future of Your Map
 

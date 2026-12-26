@@ -4,7 +4,7 @@ export default function CoachingPage() {
   return (
     <InteriorPage
       title="The Internal Courtroom Audit Masterclass"
-      description="An out-of-pocket, non-clinical educational masterclass for debugging the executive scaffolding, self-advocacy and internal litigation that keep Double-Outsider professionals stuck."
+      description="An out-of-pocket, non-clinical educational masterclass for debugging the executive scaffolding, self-advocacy and internal litigation that keep Double Outsider professionals stuck."
       eyebrow="Educational framework — not clinical care"
       introduction="A structured working session for the part of your life that is not a diagnosis. We take the Internal Courtroom apart, find the garbage code running underneath it, and rebuild your executive scaffolding on purpose."
       showBookingCta={false}

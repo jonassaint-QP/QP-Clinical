@@ -58,11 +58,11 @@ export default function PhilosophyPage() {
 
         <section className="space-y-10 text-left">
           <div className="border border-[#3E6830] bg-[#153009] p-8 shadow-xl">
-            <h2 className="mb-4 text-2xl font-bold text-[#CBB26A]">The Double-Outsider Framework</h2>
-            <p className="leading-relaxed text-[#C0BFBC]">Being a double outsider means being queer and neurodivergent in a world built for neither. You&apos;re too loud for the boardroom, but too buttoned up for the protest. Both parts of you can be hidden from the world. If people find out, it can change your relationships, and sometimes it can be dangerous.</p>
-            <p className="mt-4 leading-relaxed text-[#C0BFBC]">The double outsider sits under a bigger umbrella called minority stress. Minority stress is the extra stress that comes from being treated as different, again and again.</p>
+            <h2 className="mb-4 text-2xl font-bold text-[#CBB26A]">The Double Outsider Framework</h2>
+            <p className="leading-relaxed text-[#C0BFBC]">Being a Double Outsider means being queer and neurodivergent in a world built for neither. You&apos;re too loud for the boardroom, but too buttoned up for the protest. Both parts of you can be hidden from the world. If people find out, it can change your relationships, and sometimes it can be costly.</p>
+            <p className="mt-4 leading-relaxed text-[#C0BFBC]">The Double Outsider sits under a bigger umbrella called minority stress. Minority stress is the extra stress that comes from being treated as different, again and again.</p>
             <p className="mt-4 leading-relaxed text-[#C0BFBC]">You are queer in spaces built for straight neurotypicals. You are neurodivergent in spaces that penalize your actual wiring. You are brilliant in a culture that calls your processing speed a disability. That is not a contradiction. That is pattern recognition in a world that does not want to be examined.</p>
-            <p className="mt-4 leading-relaxed text-[#C0BFBC]">The Double-Outsider does not lack insight. You oversee. You have learned to scan every room for exits, decode social scripts in real time, and carry the mental load of existing at intersections that most people never have to consider. That hypervigilance is your survival architecture. It kept you safe. And it is also exhausting you.</p>
+            <p className="mt-4 leading-relaxed text-[#C0BFBC]">The Double Outsider does not lack insight. You oversee. You have learned to scan every room for exits, decode social scripts in real time, and carry the mental load of existing at intersections that most people never have to consider. That hypervigilance is your survival architecture. It kept you safe. And it is also exhausting you.</p>
           </div>
 
           <div className="border border-[#3E6830] bg-[#153009] p-8 shadow-xl">
@@ -79,7 +79,7 @@ export default function PhilosophyPage() {
 
           <div className="border border-[#3E6830] bg-[#153009] p-8 shadow-xl">
             <h2 className="mb-4 text-2xl font-bold text-[#CBB26A]">The Ambiguity Tax</h2>
-            <p className="leading-relaxed text-[#C0BFBC]">There is a specific cost to existing as a double-outsider, and it is not just emotional. It is cognitive, financial, and relational. It is the extra forty-five minutes you spend decoding a group text. The career ceiling that appears when you stop masking. The clinical intake where you have to explain your own identity before you can receive basic care. We name the Ambiguity Tax so you can stop paying it in silence.</p>
+            <p className="leading-relaxed text-[#C0BFBC]">There is a specific cost to existing as a Double Outsider, and it is not just emotional. It is cognitive, financial, and relational. It is the extra forty-five minutes you spend decoding a group text. The career ceiling that appears when you stop masking. The clinical intake where you have to explain your own identity before you can receive basic care. We name the Ambiguity Tax so you can stop paying it in silence.</p>
           </div>
 
           <div className="border border-[#3E6830] bg-[#153009] p-8 shadow-xl">
@@ -165,7 +165,7 @@ export default function PhilosophyPage() {
               <h3 className="mb-4 text-xl font-bold text-[#CBB26A]">Why double outsiders</h3>
               <div className="space-y-4">
                 <p>I&apos;m queer, Black, non-binary, and neurodivergent. I know what it&apos;s like to be on the outside. And I know what it&apos;s like to be on the outside in more than one way at once.</p>
-                <p>Being queer and neurodivergent means living in a world built for neither. You&apos;re too loud for the boardroom, but too buttoned up for the protest. That&apos;s what I mean by a double outsider. It sits under the bigger umbrella of minority stress. I&apos;m not writing about it from far away. I live it.</p>
+                <p>Being queer and neurodivergent means living in a world built for neither. You&apos;re too loud for the boardroom, but too buttoned up for the protest. That&apos;s what I mean by a Double Outsider. It sits under the bigger umbrella of minority stress. I&apos;m not writing about it from far away. I live it.</p>
                 <p>I&apos;m a therapist because there&apos;s a huge gap in care for people like us. Too often, a queer client pays for an hour of therapy and spends it teaching. Explaining their relationships. Their sex life. Their family. Their brain. Their words for who they are. That&apos;s the Ambiguity Tax, and you shouldn&apos;t have to pay it in my office.</p>
                 <p>With me, you don&apos;t start by explaining yourself. You start where you actually are.</p>
                 <p>Gay men hold a special place in my life and my work. But my door is open to all queer lives.</p>

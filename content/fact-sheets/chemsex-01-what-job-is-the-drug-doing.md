@@ -15,7 +15,7 @@ listenLabel: Listen to Episode 1
 
 **The Ambiguity Tax.** This is what you pay for not knowing where you stand. It gets charged every time the rules go unwritten, and sober hookups are full of unwritten rules.
 
-**The Double Outsider.** This means being queer and neurodivergent in a world built for neither. You are too loud for the boardroom, but too buttoned up for the protest. It sits under the bigger umbrella of minority stress. We keep it to those two because who you love and how your brain works can both be hidden, and being found out can change relationships or even be dangerous.
+**The Double Outsider.** This means being queer and neurodivergent in a world built for neither. You are too loud for the boardroom, but too buttoned up for the protest. It sits under the bigger umbrella of minority stress. We keep it to those two because who you love and how your brain works can both be hidden, and being found out can change relationships or be costly.
 
 **The Weather.** You can't argue with the weather, but you can check the forecast and bring a jacket. This is how we teach radical acceptance. Accepting today's forecast is not giving up.
 

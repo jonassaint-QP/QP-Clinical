@@ -19,7 +19,7 @@ export default function SupervisionPage() {
         <section className="space-y-8">
           <div className="border border-[#3E6830] bg-[#0A1D08] p-8 shadow-xl">
             <h2 className="mb-4 text-2xl font-bold text-[#CBB26A]">The Focus</h2>
-            <p className="mb-4 text-sm text-[#C0BFBC]">We look past manualized rigidity and focus on the real-world friction of clinical practice with Double-Outsider clients.</p>
+            <p className="mb-4 text-sm text-[#C0BFBC]">We look past manualized rigidity and focus on the real-world friction of clinical practice with Double Outsider clients.</p>
             <ul className="list-disc space-y-3 pl-5 text-sm text-[#C0BFBC] marker:text-[#D3B127]">
               <li>Adapting DBT and somatic frameworks for neurodivergent presentations, executive dysfunction, and masking burnout.</li>
               <li>Navigating complex intersectional dynamics, kink-fluent care, and relational diversity without pathologizing the client's life.</li>
