@@ -1,7 +1,7 @@
 ---
 title: The Performance Paradox
 description: "Great at work, but stuck in your head during sex? A queer therapist in Pennsylvania explains the Performance Paradox and two skills to try."
-date: 2027-03-09
+date: 2027-03-11
 image: /images/blog/the-performance-paradox.jpg
 imageAlt: Alex leans on a kitchen counter at night with an open shirt and a half-smile.
 ---
