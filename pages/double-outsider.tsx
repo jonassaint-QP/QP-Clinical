@@ -84,6 +84,10 @@ export default function DoubleOutsiderPage() {
               then again for being neurodivergent.
             </p>
             <p>
+              Other people have used the words &ldquo;double outsider&rdquo; before, in different ways. At Queer Pathways, it
+              means someone who is queer and neurodivergent.
+            </p>
+            <p>
               You can read more in our{' '}
               <Link href="/resources/glossary#double-outsider" className={linkClass}>
                 glossary
