@@ -42,7 +42,7 @@ Alex has had a lot of practice being watched. They are queer and neurodivergent,
 
 You might not notice the thoughts first. You might notice your body. Your jaw gets tight. You hold your breath. Touch that felt great a minute ago now feels like nothing much. You make the right sounds, but you feel far away.
 
-Researchers John Bancroft, Cynthia Graham, Erick Janssen, and Stephanie Sanders say two systems work together during sex. One turns you on. The other holds you back ([Bancroft and colleagues, 2009](https://pubmed.ncbi.nlm.nih.gov/19308839/)). Worry about how you're doing can wake up the one that holds you back ([Janssen and Bancroft, 2006](https://kinseyinstitute.org/pdf/Janssen_Bancroft_2006.pdf)). So if your body goes quiet while you're grading it, it isn't failing you. It's doing what bodies do when they feel judged.
+Researchers John Bancroft, Cynthia Graham, Erick Janssen, and Stephanie Sanders say two systems work together during sex. One turns you on. The other holds you back ([Bancroft and colleagues, 2009](https://pubmed.ncbi.nlm.nih.gov/19308839/)). Worry about how you're doing can wake up the one that holds you back ([Janssen and Bancroft, 2007](https://kinseyinstitute.org/pdf/Janssen_Bancroft_2006.pdf)). So if your body goes quiet while you're grading it, it isn't failing you. It's doing what bodies do when they feel judged.
 
 Check with a doctor first if something has changed. Pain, numbness, or a sudden change in how your body responds can have a medical cause. Rule that out, and then look at the rest.
 
@@ -91,3 +91,15 @@ This song is about a couple who lost their spark to a busy life and want it back
 [Queer Pathways](https://queerpathways.org) serves clients in Philadelphia and across Pennsylvania. We accept [Aetna](https://www.aetna.com/), [Highmark Blue Cross Blue Shield](https://www.highmark.com/), and [Curative](https://curative.com/). If you have out-of-network benefits, we use [Thrizer](https://www.thrizer.com/) to help lower what you pay up front and handle the paperwork for you. Visit [queerpathways.org](https://queerpathways.org) to book an intake assessment and check out the client portal to get started.
 
 Joshua (they/them), LCSW, Pennsylvania #CW023073
+
+## Sources
+
+- Bancroft, J., Graham, C. A., Janssen, E., & Sanders, S. A. (2009). The dual control model: Current status and future directions. *The Journal of Sex Research, 46*(2–3), 121–142. [https://doi.org/10.1080/00224490902747222](https://doi.org/10.1080/00224490902747222)
+- Heiman, J. R., & Rowland, D. L. (1983). Affective and physiological sexual response patterns: The effects of instructions on sexually functional and dysfunctional men. *Journal of Psychosomatic Research, 27*(2), 105–116. [https://doi.org/10.1016/0022-3999(83)90086-7](https://doi.org/10.1016/0022-3999%2883%2990086-7)
+- Hull, L., Petrides, K. V., Allison, C., Smith, P., Baron-Cohen, S., Lai, M.-C., & Mandy, W. (2017). “Putting on my best normal”: Social camouflaging in adults with autism spectrum conditions. *Journal of Autism and Developmental Disorders, 47*(8), 2519–2534. [https://doi.org/10.1007/s10803-017-3166-5](https://doi.org/10.1007/s10803-017-3166-5)
+- Janssen, E., & Bancroft, J. (2007). The dual control model: The role of sexual inhibition and excitation in sexual arousal and behavior. In E. Janssen (Ed.), *The psychophysiology of sex* (pp. 197–222). Indiana University Press. [https://kinseyinstitute.org/pdf/Janssen_Bancroft_2006.pdf](https://kinseyinstitute.org/pdf/Janssen_Bancroft_2006.pdf)
+- Johnson, S. (2008). *Hold me tight: Seven conversations for a lifetime of love*. Little, Brown and Company.
+- Linehan, M. M. (2015). *DBT skills training manual* (2nd ed.). Guilford Press.
+- Masters, W. H., & Johnson, V. E. (1970). *Human sexual inadequacy*. Little, Brown.
+- Meston, C. M. (2006). The effects of state and trait self-focused attention on sexual arousal in sexually functional and dysfunctional women. *Behaviour Research and Therapy, 44*(4), 515–532. [https://doi.org/10.1016/j.brat.2005.03.009](https://doi.org/10.1016/j.brat.2005.03.009)
+- van Lankveld, J. J. D. M., van den Hout, M. A., & Schouten, E. G. W. (2004). The effects of self-focused attention, performance demand, and dispositional sexual self-consciousness on sexual arousal of sexually functional and dysfunctional men. *Behaviour Research and Therapy, 42*(8), 915–935. [https://research.wur.nl/en/publications/the-effects-of-self-focused-attention-performance-demand-and-disp](https://research.wur.nl/en/publications/the-effects-of-self-focused-attention-performance-demand-and-disp)
