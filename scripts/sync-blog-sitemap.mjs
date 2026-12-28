@@ -56,6 +56,10 @@ function replaceSection(sitemap, name, sectionEntries) {
 }
 
 const sitemap = readFileSync(sitemapPath, 'utf8');
+// The Kink Assessment page goes live with its article, so it is listed from the same day.
+if (showFuture || todayEastern >= '2027-01-07') {
+  entries.push('  <url><loc>https://queerpathways.org/resources/kink-assessment</loc><lastmod>2027-01-07</lastmod></url>');
+}
 let updated = replaceSection(sitemap, 'blog-posts', entries);
 // Keep an existing book lastmod when nothing about the book list changed, so builds don't churn the date.
 const existingBook = sitemap.match(/<!-- book:start -->\n([\s\S]*?)  <!-- book:end -->/)?.[1] ?? '';
