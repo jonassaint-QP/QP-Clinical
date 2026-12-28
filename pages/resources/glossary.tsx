@@ -95,7 +95,7 @@ const houseGroups: Group[] = [
         id: 'internal-courtroom',
         name: 'The Internal Courtroom',
         body: [
-          'The room where the trials happen. When shame shows up, the Auditor pulls your old hurts out of the Evidence Locker and hands them to the Prosecutor. Court is called to order, and the charges get read. Here’s the catch: there’s no defense attorney. Nobody speaks up for you. The judge doesn’t care that you were tired or had ten things on your plate. The Prosecutor reads the charges, and the judge says “guilty.” No process. No fair trial. That’s why we don’t try to win this case. We adjourn the court.',
+          'The room where the trials happen. When shame shows up, the Auditor pulls your old hurts out of the Evidence Locker and hands them to the Prosecutor. Court is called to order, and the charges get read. Here’s the catch: there’s no defense attorney. Nobody speaks up for you. It doesn’t matter that you were tired or had ten things on your plate. There’s no separate judge, because the judge is you, and there’s never a verdict. The Prosecutor just keeps reading. That’s why we don’t try to win this case. We adjourn the court.',
         ],
       },
       {
@@ -110,8 +110,16 @@ const houseGroups: Group[] = [
         id: 'the-prosecutor',
         name: 'The Prosecutor',
         body: [
-          'The voice that turns the Auditor’s notes into charges. It calls the court to order and reads an indictment that never ends. (An indictment is a list of charges.) One missed email means you’re careless. One hard week means you’re failing. Every mistake becomes Exhibit A.',
-          'The Prosecutor tries to judge you first, so no one else can catch you off guard. The thinking goes like this: if you punish the mistake yourself, it can’t sting as much when someone else sees it.',
+          'The voice that turns the Auditor’s notes into charges. It calls the court to order and reads an indictment that never ends. (An indictment is a list of charges.) It keeps reading you to filth until you feel like filth. One missed email means you’re careless. One hard week means you’re failing. Every mistake becomes Exhibit A.',
+          'The Prosecutor tries to get to you first, so no one else can catch you off guard. The thinking goes like this: if you punish the mistake yourself, it can’t sting as much when someone else sees it.',
+        ],
+      },
+      {
+        id: 'the-judge',
+        name: 'The Judge',
+        body: [
+          'You. There’s no separate judge in the Internal Courtroom, and there’s never a verdict. The Auditor keeps the record, and the Prosecutor keeps reading you to filth until you feel like filth. That feeling is not a verdict. It’s just a feeling.',
+          'Court ends one of two ways. It can fizzle out, because you already feel like filth and the Prosecutor got what it wanted. That isn’t freedom. It’s the shame winning, and the case is still open. Or you adjourn it yourself, before you get there. The only thing the judge ever says is, “The court is adjourned.”',
         ],
       },
       {

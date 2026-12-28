@@ -34,9 +34,9 @@ This is what a family therapist named [Murray Bowen](https://www.thebowencenter.
 
 Back in Philly, Alex had one last session with Dr. Jaxon. Alex closed their eyes and went back to the playground. The scared seven-year-old was there. The one who grew up to be the Auditor, the mean voice that judged Alex all the time.
 
-This time, a grown-up part of Alex showed up. A strong, loving part. Alex calls it their **Internal Daddy**. It knelt down and told the kid, "You don't have to judge me anymore. You can rest."
+This time, a grown-up part of Alex showed up. A strong, loving part. Alex calls it their **Internal Daddy**. It knelt down and told the kid, "You don't have to keep the record anymore. You can rest."
 
-Then it gave the kid a new job. Not judge. **Guard.** The kid's job now is to watch the door and spot people who aren't safe. To face out, not in.
+Then it gave the kid a new job. Not record keeper. **Guard.** The kid's job now is to watch the door and spot people who aren't safe. To face out, not in.
 
 This idea comes from a kind of therapy called [IFS, or Internal Family Systems](https://ifs-institute.com/). IFS says we all have parts inside us. Even the harsh ones are trying to help. They just need a better job.
 

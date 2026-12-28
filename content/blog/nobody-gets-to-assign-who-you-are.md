@@ -140,7 +140,7 @@ So if you feel worn down, it doesn't mean you're weak. It means you're carrying 
 
 **The Auditor** is not someone. It is a mechanism in your head that stays with you. It watches over your shoulder. It makes sure you don't talk too loud, talk too fast, or wave your hands too much, and it writes it all down.
 
-**The Internal Courtroom** is when shame hits, and the Auditor pulls all of those notes out of the evidence locker and reads you to filth.
+**The Internal Courtroom** is when shame hits, and the Auditor pulls all of those notes out of the evidence locker and hands them to the Prosecutor, and the Prosecutor reads you to filth.
 
 Researcher Brené Brown draws a clear line between guilt and shame. Guilt says, "I did something bad." Shame says, "I am bad" (Brown, 2012). The courtroom runs on shame. It doesn't charge you with a mistake. It charges you with being who you are.
 

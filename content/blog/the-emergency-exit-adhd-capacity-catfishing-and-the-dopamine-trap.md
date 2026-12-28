@@ -16,7 +16,7 @@ Rule 9 matters because the system does not fail at the moment of contact. It fai
 
 This is also where the Emergency Exit behaviors come online. Chemsex and camsex are not random detours. They are fail-safe responses when the bullshit was not front-loaded and the nervous system reaches overload. They offer immediate relief, immediate dopamine, immediate distance from the collapse. They arrive when the system has run out of runway and needs a trapdoor.
 
-This is the moment the Internal Auditor takes the stand, and the verdict is already in: You are a fraud.
+This is the moment the Internal Auditor hands over the evidence, and the Prosecutor reads the charge: You are a fraud.
 
 At Queer Pathways, we don't look at this as a character flaw. We look at it as a faulty circuit breaker in a high-pressure system. We use Rule 9 to reward the Hero by giving him usable data before shame hardens into a verdict. We track the cost. We map the load. We identify the mismatch between persona and actual capacity early enough to interrupt the cycle before the Auditor takes the stand. When the weight of your curated persona becomes too heavy for your neurodivergent brain to carry, you look for the nearest emergency exit. Usually, that exit is lined with a glass pipe or a webcam.
 
