@@ -1,7 +1,7 @@
 ---
 title: Graysexual Isn't Broken
 description: "Graysexual people rarely feel sexual attraction, and that isn't a disorder. A queer therapist in Pennsylvania explains what the research says."
-date: 2027-01-07
+date: 2027-01-21
 image: /images/blog/graysexual-isnt-broken.jpg
 imageAlt: Ken leans on a climbing wall, shirtless with chalk on his hands, smiling slightly.
 ---
