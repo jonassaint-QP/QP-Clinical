@@ -102,7 +102,7 @@ export default function ResourceLibraryPage({ latestPost, book, excerptCount }: 
               </li>
               <li>
                 <a href="/resources/adhd-survival-card" className="font-bold text-[#D3B127] underline">The ADHD Survival Card</a>
-                <p className="mt-1 text-sm text-[#C0BFBC]">A scannable reference for the neurodivergent, kink-affirming, and chronically overstimulated.</p>
+                <p className="mt-1 text-sm text-[#C0BFBC]">A scannable reference for the neurodivergent, kink-fluent, and chronically overstimulated.</p>
               </li>
               <li>
                 <a href="/resources/thriving-ten-rules" className="font-bold text-[#D3B127] underline">Ten Rules for Thriving</a>

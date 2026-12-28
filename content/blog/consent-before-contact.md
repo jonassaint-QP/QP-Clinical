@@ -1,6 +1,6 @@
 ---
 title: Consent Before Contact
-description: "Your phone lights up and your body says go. A queer, kink-affirming therapist in Pennsylvania shares three lines to write before you meet."
+description: "Your phone lights up and your body says go. A queer, kink-fluent therapist in Pennsylvania shares three lines to write before you meet."
 date: 2026-09-01
 substackUrl: https://queerpathways.substack.com/p/consent-before-contact
 image: /images/blog/consent-before-contact.jpg
