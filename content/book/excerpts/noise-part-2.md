@@ -15,7 +15,7 @@ Cold moved up through their legs. Their arms grew heavy, as if their sleeves had
 
 The Auditor did not shout now. It didn't need to. It spoke in the flat, patient voice of someone reading evidence into a record.
 
-Alex had a private name for what happened next. The Internal Courtroom. It convened without being called, and it always ran the same way: the Auditor at the prosecutor's table, the Evidence Locker thrown open, exhibit after exhibit read into the record, and Alex in the dock with no lawyer, already sure of the verdict. Nobody was ever acquitted in there. The best you could hope for was a recess.
+Alex had a private name for what happened next. The Internal Courtroom. It convened without being called, and it always ran the same way. The Auditor threw open the evidence locker and handed over everything in it, the Prosecutor read exhibit after exhibit into the record, and Alex sat in the dock with no lawyer, already feeling guilty. There was no stranger in a robe up on the bench. Alex was the judge, too. No verdict ever came. The Prosecutor just kept reading. Nobody was ever acquitted in there. The best you could hope for was a recess.
 
 "See? There it is. You can put on the suit. You can get the degrees. You can learn to talk like the people in the meeting. But you've always been a kid playing dress-up, and he just saw the crayon on your collar. It was only a matter of time."
 

@@ -6,7 +6,7 @@ image: /images/blog/the-internal-legal-system-a-glossary-for-the-marginalized-he
 imageAlt: A dim bookshelf of worn volumes and journals.
 ---
 
-We are not just living our lives. For many of us in the 2SLGBTQ+ community, especially those navigating the world with neurodivergent brains, we are litigating our lives. Every interaction, every flicker of desire, and every missed deadline feels like it is being tried in a high-stakes courtroom where the verdict is always our unworthiness. At Queer Pathways, we call this the Internal Legal System of the Marginalized Heart. It is a proprietary framework we use to help high-achieving Brians and Alexes move from internal litigation to somatic sovereignty. If you find yourself constantly defending your right to exist, your right to rest, or your right to pleasure, you are likely caught in this cycle. This glossary is your map to the courtroom. It is the legalese of your own survival, translated so you can finally adjourn the session and find peace in Pennsylvania therapy.
+We are not just living our lives. For many of us in the 2SLGBTQ+ community, especially those navigating the world with neurodivergent brains, we are litigating our lives. Every interaction, every flicker of desire, and every missed deadline feels like it is being tried in a high-stakes courtroom where our worth is always on trial. At Queer Pathways, we call this the Internal Legal System of the Marginalized Heart. It is a proprietary framework we use to help high-achieving Brians and Alexes move from internal litigation to somatic sovereignty. If you find yourself constantly defending your right to exist, your right to rest, or your right to pleasure, you are likely caught in this cycle. This glossary is your map to the courtroom. It is the legalese of your own survival, translated so you can finally adjourn the session and find peace in Pennsylvania therapy.
 
 This is also where we get very intentional about the visual and somatic vibe of this framework. We do not use jail or prison imagery here. We use adjournment. We use empty courtrooms. We use dust motes in late light. We use the quiet moment after the room clears, when your nervous system realizes it can stop performing. That is the aesthetic because that is the clinical goal.
 
@@ -46,7 +46,7 @@ The road to adjourning the Auditor is long, and as the country singer Zach Bryan
 
 The Internal Legal System of the Marginalized Heart: Our signature clinical framework. It's the lens we use to look at how trauma and societal BS act like a legal system inside our clients' heads.
 
-The Internal Auditor (a.k.a. The Internal Judge): The narrative manager: a dispassionate regulatory mechanism that tracks capacity, performance, and "allowed" pleasure like a cold accountant with a clinical spreadsheet.
+The Internal Auditor: The narrative manager: a dispassionate regulatory mechanism that tracks capacity, performance, and "allowed" pleasure like a cold accountant with a clinical spreadsheet.
 
 The Internal Prosecutor: The voice that builds the case against the self, using every mistake as "exhibit A."
 

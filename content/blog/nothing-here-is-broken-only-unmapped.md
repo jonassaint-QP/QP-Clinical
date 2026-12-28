@@ -71,7 +71,7 @@ Here's how that court works. The evidence locker is where the Auditor keeps the 
 
 Once the Prosecutor has those memories, it turns them into charges. One missed email becomes Exhibit A. One hard week becomes proof that you're careless, or that you're failing.
 
-This court isn't fair. There's no defense attorney, so nobody speaks up for you. And the judge made up their mind before the trial even started. The verdict is always guilty. It's like an indictment that never ends.
+This court isn't fair. There's no defense attorney, so nobody speaks up for you. There's no separate judge, either, because the judge is you. And there's never a verdict. The Prosecutor just keeps reading, like an indictment that never ends, until you feel guilty. But that feeling is not a verdict. It's just a feeling.
 
 For Alex, it might start with one slow reply to a client during a low-energy week. The Auditor calls the court to order and hands over the old memories, every time they talked too fast or waved their hands too much in a meeting. The Prosecutor reads the charge: "You're falling apart, and everyone can see it."
 

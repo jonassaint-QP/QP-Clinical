@@ -24,7 +24,7 @@ The F-150 persona is a tactical upgrade in posture, but it is meant to be a temp
 
 ## The Auditor and the Internal Courtroom
 
-Your Internal Auditor is a master of the "Vulnerability Hangover." Every time you try to step into your power or name a desire that feels "too much," the Auditor is there to remind you of the unwashed dishes or the unpaid "ADHD tax" of your life. It uses these mundane failures as a gavel to shut down your Hero. The Auditor's logic is simple: "How can you ask for a high-protocol leather scene when you can't even remember to buy milk?"
+Your Internal Auditor is a master of the "Vulnerability Hangover." Every time you try to step into your power or name a desire that feels "too much," the Auditor is there to remind you of the unwashed dishes or the unpaid "ADHD tax" of your life. It uses these mundane failures as evidence to shut down your Hero. The Auditor's logic is simple: "How can you ask for a high-protocol leather scene when you can't even remember to buy milk?"
 
 This is the Internal Courtroom in action. It is a self-policing system that weaponizes systemic trauma and executive dysfunction against your joy. To adjourn this courtroom, you must apply Rule 9. By front-loading the Bullshit, by tackling the most dreaded, metabolically expensive tasks first thing in your Daily Pulse, you deprive the Auditor of its evidence. When the "boring" tasks are handled, the Auditor has no choice but to take a recess. This creates the "Safe Harbor" necessary for the Hero to emerge.
 
