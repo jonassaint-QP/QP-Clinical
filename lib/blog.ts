@@ -37,6 +37,11 @@ function showFuturePosts(): boolean {
   return process.env.CONTEXT === 'deploy-preview' || process.env.BLOG_SHOW_FUTURE === 'true';
 }
 
+// True once a dated page may show: its date has arrived, or this is a preview.
+export function isLive(date: string): boolean {
+  return showFuturePosts() || date <= todayInEastern();
+}
+
 export function parseFrontMatter(source: string) {
   const match = source.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?([\s\S]*)$/);
   if (!match) throw new Error('Markdown file is missing its front matter block.');

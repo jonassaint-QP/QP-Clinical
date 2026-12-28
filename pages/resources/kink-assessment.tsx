@@ -1,0 +1,442 @@
+import { Fragment, useEffect, useRef, useState } from 'react';
+import type { ReactNode } from 'react';
+import { flushSync } from 'react-dom';
+import type { GetStaticProps } from 'next';
+import { ClinicalShell } from '../../components/ClinicalShell';
+import { isLive } from '../../lib/blog';
+import {
+  blankLabels, chokingText, closingQuestions, contractSections, groups, kinkFormsDate, levels, limits, roles,
+} from '../../lib/kink-forms';
+import type { Kink, Limit } from '../../lib/kink-forms';
+
+// Everything typed here stays in this browser tab. Nothing is stored and nothing is sent to
+// Queer Pathways, so don't add saving, tracking or a form post without changing the privacy note.
+
+const description =
+  'A kink assessment you can fill out online, print or email, plus a sample power exchange contract. For adults only.';
+
+interface Answer {
+  limit?: Limit;
+  give?: boolean;
+  receive?: boolean;
+  level?: number;
+  role?: string;
+  comment?: string;
+}
+type Answers = Record<string, Answer>;
+type Fields = Record<string, string>;
+type Tab = 'assessment' | 'contract';
+
+const allKinks = groups.flatMap((g) => g.kinks);
+const hasAnswer = (a?: Answer) => Boolean(a && (a.limit || a.give || a.receive || a.level || a.role || a.comment?.trim()));
+
+function describe(a: Answer) {
+  const direction = [a.give && 'give', a.receive && 'receive'].filter(Boolean).join(' and ');
+  return [
+    a.limit ?? 'Limits not marked, so it is a no until we talk',
+    direction,
+    a.role?.toLowerCase(),
+    a.level ? `experience ${a.level} of 5 (${levels[a.level - 1].toLowerCase()})` : '',
+    a.comment?.trim(),
+  ].filter(Boolean).join(', ');
+}
+
+function assessmentText(answers: Answers, fields: Fields) {
+  const lines = ['KINK ASSESSMENT'];
+  if (fields.name?.trim()) lines.push(`Name: ${fields.name.trim()}`);
+  lines.push('', 'MY RULES', fields.rules?.trim() || 'None written yet');
+  for (const g of groups) {
+    const done = g.kinks.filter((k) => hasAnswer(answers[k.id]));
+    if (done.length) lines.push('', g.title.toUpperCase(), ...done.map((k) => `${k.name}: ${describe(answers[k.id])}`));
+  }
+  const blank = allKinks.filter((k) => !hasAnswer(answers[k.id]));
+  if (blank.length) lines.push('', 'LEFT BLANK (blank means no until we talk)', blank.map((k) => k.name).join('; '));
+  for (const q of closingQuestions) if (fields[q.id]?.trim()) lines.push('', q.label.toUpperCase(), fields[q.id].trim());
+  lines.push('', 'My answers can change. I can turn a yes into a no at any time, even in the middle.');
+  return lines.join('\n');
+}
+
+function contractText(blanks: Fields) {
+  const body = contractSections.map((s) => `${s.title} ${s.text.replace(/\{(\w+)\+?\}/g, (_, key: string) => blanks[key]?.trim() || '________')}`);
+  return ['POWER EXCHANGE CONTRACT', ...body, 'Name: ____________________ Date: __________', 'Name: ____________________ Date: __________'].join('\n\n');
+}
+
+const inputClass = 'border border-[#3E6830] bg-[#020501] px-3 py-2 text-base text-[#CCDEE0] focus:border-[#D3B127] focus:outline-none';
+
+function Choice({ on, onClick, children, label }: { on: boolean; onClick: () => void; children: ReactNode; label?: string }) {
+  return (
+    <button
+      type="button"
+      aria-pressed={on}
+      aria-label={label}
+      onClick={onClick}
+      className={`min-h-[44px] min-w-[44px] border px-3 py-2 text-sm font-semibold ${
+        on ? 'border-[#D3B127] bg-[#D3B127] text-[#020501]' : 'border-[#3E6830] bg-[#0A1D08] text-[#CCDEE0] hover:border-[#CBB26A]'
+      }`}
+    >
+      {children}
+    </button>
+  );
+}
+
+function KinkRow({ kink, answer, update }: { kink: Kink; answer: Answer; update: (change: Answer) => void }) {
+  return (
+    <fieldset className="border-t border-[#3E6830] py-5">
+      <legend className="float-left mb-3 w-full font-bold text-[#CCDEE0]">{kink.name}</legend>
+      <div className="clear-both flex flex-wrap gap-2">
+        {limits.map((limit) => (
+          <Choice key={limit} on={answer.limit === limit} onClick={() => update({ limit: answer.limit === limit ? undefined : limit })}>{limit}</Choice>
+        ))}
+      </div>
+      <div className="mt-3 flex flex-wrap items-center gap-x-6 gap-y-3">
+        <div className="flex gap-2">
+          <Choice on={Boolean(answer.give)} onClick={() => update({ give: !answer.give })}>Give</Choice>
+          <Choice on={Boolean(answer.receive)} onClick={() => update({ receive: !answer.receive })}>Receive</Choice>
+        </div>
+        {kink.role ? (
+          <div className="flex gap-2">
+            {roles.map((role) => (
+              <Choice key={role} on={answer.role === role} onClick={() => update({ role: answer.role === role ? undefined : role })}>{role}</Choice>
+            ))}
+          </div>
+        ) : null}
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="w-full text-xs text-[#C0BFBC] sm:w-auto">Experience</span>
+          {levels.map((name, i) => (
+            <Choice key={name} label={`Experience ${i + 1}: ${name}`} on={answer.level === i + 1} onClick={() => update({ level: answer.level === i + 1 ? undefined : i + 1 })}>{i + 1}</Choice>
+          ))}
+        </div>
+      </div>
+      <input
+        type="text"
+        value={answer.comment ?? ''}
+        onChange={(e) => update({ comment: e.target.value })}
+        aria-label={`Comment about ${kink.name}`}
+        placeholder="Comment"
+        autoComplete="off"
+        className={`mt-3 w-full ${inputClass}`}
+      />
+    </fieldset>
+  );
+}
+
+function ContractBody({ render }: { render: (key: string, long: boolean) => ReactNode }) {
+  return (
+    <>
+      {contractSections.map((s) => (
+        <div key={s.title} className="contract-section">
+          <strong>{s.title}</strong>{' '}
+          {s.text.split(/(\{\w+\+?\})/).map((part, i) => {
+            const blank = part.match(/^\{(\w+)(\+?)\}$/);
+            return <Fragment key={i}>{blank ? render(blank[1], blank[2] === '+') : part}</Fragment>;
+          })}
+        </div>
+      ))}
+    </>
+  );
+}
+
+const line = (n: number) => '_'.repeat(n);
+
+function PrintSheet({ tab, blank, answers, fields, blanks }: { tab: Tab; blank: boolean; answers: Answers; fields: Fields; blanks: Fields }) {
+  if (tab === 'contract') {
+    return (
+      <div className="print-sheet">
+        <h1>Power Exchange Contract</h1>
+        <ContractBody render={(key, long) => ((!blank && blanks[key]?.trim()) ? <u>{blanks[key].trim()}</u> : line(long ? 40 : 18))} />
+        <p className="signatures">Name: {line(28)} Date: {line(12)}</p>
+        <p className="signatures">Name: {line(28)} Date: {line(12)}</p>
+        <p className="fine">A sample from Queer Pathways, queerpathways.org. It is not legal advice, and it is not therapy. Adults only.</p>
+      </div>
+    );
+  }
+  const left = allKinks.filter((k) => !hasAnswer(answers[k.id]));
+  return (
+    <div className="print-sheet">
+      <h1>Kink Assessment</h1>
+      <p>Name: {(!blank && fields.name?.trim()) || line(30)}</p>
+      <h2>My Rules</h2>
+      <p className="keep-lines">{(!blank && fields.rules?.trim()) || `${line(80)}\n${line(80)}\n${line(80)}`}</p>
+      {blank ? (
+        <p className="fine">Circle one limit on each line. G means give and R means receive. Experience: 1 none, 2 some, 3 moderate, 4 a lot, 5 expert. T, V and B mean top, vers and bottom. Blank means no until you talk.</p>
+      ) : null}
+      {groups.map((g) => {
+        const shown = blank ? g.kinks : g.kinks.filter((k) => hasAnswer(answers[k.id]));
+        if (!shown.length) return null;
+        return (
+          <section key={g.title}>
+            <h2>{g.title}</h2>
+            {shown.map((k) => (
+              <p key={k.id} className="kink-line">
+                <strong>{k.name}:</strong>{' '}
+                {blank ? <>Hard limit | Soft limit | No limit &nbsp; G / R &nbsp; 1 2 3 4 5{k.role ? <> &nbsp; T / V / B</> : null}<br />Comment: {line(66)}</> : describe(answers[k.id])}
+              </p>
+            ))}
+          </section>
+        );
+      })}
+      {!blank && left.length ? (
+        <section>
+          <h2>Left Blank</h2>
+          <p>Blank means no until we talk. {left.map((k) => k.name).join('; ')}.</p>
+        </section>
+      ) : null}
+      <h2>Choking</h2>
+      <p>There is no safe way to choke somebody.</p>
+      {closingQuestions.map((q) => (blank || fields[q.id]?.trim() ? (
+        <section key={q.id}>
+          <h2>{q.label}</h2>
+          <p className="keep-lines">{blank ? `${line(80)}\n${line(80)}` : fields[q.id].trim()}</p>
+        </section>
+      ) : null))}
+      <p>Your answers can change. You can turn a yes into a no at any time, even in the middle.</p>
+      <p className="fine">From Queer Pathways, queerpathways.org. A way to start talking, not a promise to do anything. Adults only.</p>
+    </div>
+  );
+}
+
+export default function KinkAssessmentPage() {
+  const [adult, setAdult] = useState(false);
+  const [tab, setTab] = useState<Tab>('assessment');
+  const [answers, setAnswers] = useState<Answers>({});
+  const [fields, setFields] = useState<Fields>({});
+  const [blanks, setBlanks] = useState<Fields>({});
+  const [printBlank, setPrintBlank] = useState(false);
+  const [canShare, setCanShare] = useState(false);
+  const [message, setMessage] = useState('');
+  const openingEmail = useRef(false);
+
+  const dirty = Object.values(answers).some(hasAnswer) || [...Object.values(fields), ...Object.values(blanks)].some((v) => v.trim());
+
+  useEffect(() => setCanShare(typeof navigator.share === 'function'), []);
+  useEffect(() => {
+    if (!dirty) return undefined;
+    const warn = (event: BeforeUnloadEvent) => {
+      if (!openingEmail.current) event.preventDefault();
+    };
+    window.addEventListener('beforeunload', warn);
+    return () => window.removeEventListener('beforeunload', warn);
+  }, [dirty]);
+
+  const title = tab === 'assessment' ? 'Kink Assessment' : 'Power Exchange Contract';
+  const text = () => (tab === 'assessment' ? assessmentText(answers, fields) : contractText(blanks));
+  const setField = (id: string, value: string) => setFields((old) => ({ ...old, [id]: value }));
+  const setBlank = (id: string, value: string) => setBlanks((old) => ({ ...old, [id]: value }));
+
+  const print = (blank: boolean) => {
+    flushSync(() => setPrintBlank(blank));
+    window.print();
+    setPrintBlank(false);
+  };
+
+  const copy = async () => {
+    try {
+      await navigator.clipboard.writeText(text());
+      return true;
+    } catch {
+      return false;
+    }
+  };
+
+  // Opening a mail link can look like leaving the page, so skip the warning for a moment.
+  const openMail = (link: string) => {
+    openingEmail.current = true;
+    window.location.href = link;
+    window.setTimeout(() => { openingEmail.current = false; }, 1000);
+  };
+
+  const email = async () => {
+    const direct = `mailto:?subject=${encodeURIComponent(title)}&body=${encodeURIComponent(text())}`;
+    // Many mail apps cut off a long link, so a long form is copied for pasting instead.
+    if (direct.length <= 1900) {
+      setMessage('Your email app should open with your answers in it. Add the address and send it.');
+      openMail(direct);
+      return;
+    }
+    if (await copy()) {
+      setMessage('Your answers are copied. Your email app should open. Paste them into the email, add the address and send it.');
+      openMail(`mailto:?subject=${encodeURIComponent(title)}`);
+    } else {
+      setMessage("Your browser wouldn't copy the answers. Use Print or Save as PDF, then attach the PDF to your email.");
+    }
+  };
+
+  const share = async () => {
+    try {
+      await navigator.share({ title, text: text() });
+    } catch {
+      // Closing the share sheet lands here too. There is nothing to fix.
+    }
+  };
+
+  const bringAnswers = () => {
+    const list = (limit: Limit) => allKinks
+      .filter((k) => answers[k.id]?.limit === limit)
+      .map((k) => (answers[k.id].comment?.trim() ? `${k.name} (${answers[k.id].comment?.trim()})` : k.name)).join('; ');
+    setBlanks((old) => ({
+      ...old,
+      myRules: fields.rules?.trim() || old.myRules || '',
+      myHard: list('Hard limit') || old.myHard || '',
+      mySoft: list('Soft limit') || old.mySoft || '',
+      lasting: fields.lasting?.trim() || old.lasting || '',
+    }));
+    setMessage('Your rules, hard limits and soft limits are in the contract now.');
+  };
+
+  const clearAll = () => {
+    if (!window.confirm('Clear everything you filled in?')) return;
+    setAnswers({});
+    setFields({});
+    setBlanks({});
+    setMessage('Everything is cleared.');
+  };
+
+  const actions = (
+    <section aria-labelledby="send-heading" className="mt-10 border border-[#3E6830] bg-[#020501] p-6">
+      <h2 id="send-heading" className="mb-3 text-xl font-bold text-[#CBB26A]">Print It or Send It</h2>
+      <p className="mb-5 text-[#C0BFBC]">Send it before you sit down to talk, so there is time to plan. Email isn&rsquo;t fully private, so only send it to somebody you trust.</p>
+      <div className="flex flex-wrap gap-3">
+        <button type="button" className="btn-somatic-primary" onClick={() => print(false)}>Print or Save as PDF</button>
+        <button type="button" className="btn-somatic-secondary" onClick={email}>Email It</button>
+        {canShare ? <button type="button" className="btn-somatic-secondary" onClick={share}>Share It</button> : null}
+        <button type="button" className="btn-somatic-secondary" onClick={() => print(true)}>Print a Blank One</button>
+      </div>
+      <p role="status" className="mt-4 text-[#CCDEE0]">{message}</p>
+      <button type="button" className="mt-2 min-h-[44px] text-sm text-[#C0BFBC] underline" onClick={clearAll}>Clear everything</button>
+    </section>
+  );
+
+  return (
+    <ClinicalShell title="Kink Assessment and Sample Power Exchange Contract" description={description}>
+      <style jsx global>{`
+        .print-sheet { display: none; }
+        @media print {
+          @page { margin: 0.6in; }
+          :root { color-scheme: light !important; }
+          body, body * { background: transparent !important; color: #020501 !important; }
+          header, footer, main ~ *, .screen-only { display: none !important; }
+          .print-sheet { display: block; font-size: 10.5pt; line-height: 1.4; }
+          .print-sheet h1 { font-size: 18pt; font-weight: 700; margin-bottom: 6pt; }
+          .print-sheet h2 { font-size: 12pt; font-weight: 700; margin: 9pt 0 3pt; break-after: avoid; }
+          .print-sheet p, .contract-section { margin-bottom: 4pt; overflow-wrap: anywhere; }
+          .print-sheet .kink-line { break-inside: avoid; }
+          .print-sheet .keep-lines, .print-sheet u { white-space: pre-line; }
+          .print-sheet .signatures { margin-top: 12pt; }
+          .print-sheet .fine { font-size: 9pt; }
+        }
+      `}</style>
+
+      <div className="screen-only mx-auto max-w-3xl px-4 py-16 sm:py-20">
+        <p className="mb-3 text-xs font-bold uppercase text-[#D3B127]">Free forms, adults only</p>
+        <h1 className="mb-5 text-3xl font-extrabold leading-tight text-[#CBB26A] sm:text-4xl">Kink Assessment and Sample Contract</h1>
+        <p className="text-lg leading-relaxed text-[#C0BFBC]">
+          Tap your answers, then print them or email them. Fill this out by yourself first. Then sit down as equals and trade. It is a way to start talking. It is not a promise to do anything.
+        </p>
+        <p className="outlaw-callout text-[#CCDEE0]">
+          Nothing you fill in here is saved, and none of it is sent to Queer Pathways. When you close this page, it&rsquo;s gone, so print it or send it first.
+        </p>
+
+        {!adult ? (
+          <section className="somatic-card">
+            <h2 className="mb-3 text-xl font-bold text-[#CBB26A]">This Page Is for Adults</h2>
+            <p className="mb-5 text-[#C0BFBC]">These forms talk plainly about sex and kink. You need to be 18 or older to use them.</p>
+            <button type="button" className="btn-somatic-primary" onClick={() => setAdult(true)}>I&rsquo;m 18 or Older</button>
+          </section>
+        ) : (
+          <>
+            <div className="mb-8 flex flex-wrap gap-2" role="group" aria-label="Pick a form">
+              <Choice on={tab === 'assessment'} onClick={() => { setTab('assessment'); setMessage(''); }}>Kink Assessment</Choice>
+              <Choice on={tab === 'contract'} onClick={() => { setTab('contract'); setMessage(''); }}>Sample Contract</Choice>
+            </div>
+
+            {tab === 'assessment' ? (
+              <div className="space-y-8 leading-relaxed text-[#C0BFBC]">
+                <label className="block font-bold text-[#CCDEE0]">
+                  Name, or what you like to be called
+                  <input type="text" autoComplete="off" value={fields.name ?? ''} onChange={(e) => setField('name', e.target.value)} className={`mt-2 block w-full font-normal ${inputClass}`} />
+                </label>
+
+                <section>
+                  <h2 className="mb-3 text-2xl font-bold text-[#CBB26A]">Start With Your Rules</h2>
+                  <p>A rule is just that: this is my rule, and we don&rsquo;t do this. It is not up for discussion. An example is, You don&rsquo;t treat me like trash.</p>
+                  <textarea aria-label="My rules" rows={4} value={fields.rules ?? ''} onChange={(e) => setField('rules', e.target.value)} className={`mt-3 w-full ${inputClass}`} />
+                </section>
+
+                <section className="space-y-4">
+                  <h2 className="text-2xl font-bold text-[#CBB26A]">What the Words Mean</h2>
+                  <p><strong className="text-[#CCDEE0]">Hard limit</strong> means no. Nobody asks about it.</p>
+                  <p><strong className="text-[#CCDEE0]">Soft limit</strong> means not right now. Leave it alone on day one. Later on, you can say, Hey, can we try this? You always ask first.</p>
+                  <p><strong className="text-[#CCDEE0]">No limit</strong> means I&rsquo;m good with all of it. If you pick it for needle play, he can do whatever he wants with needle play, and only needle play. If you pick it on every line, that&rsquo;s blanket no limits: you&rsquo;re good with all the kinks, and he can do whatever he wants. You never have to offer that to anybody. Your rules still count, and the stop word still works every time.</p>
+                </section>
+
+                <section className="space-y-4">
+                  <h2 className="text-2xl font-bold text-[#CBB26A]">How to Mark It</h2>
+                  <p>Pick one limit for each kink. If you like something, but only up to a point, write in the comment where it stops. Pick give, receive, or both. For sniffing, give means you do the sniffing, and receive means you get sniffed. If you don&rsquo;t know what something is, leave it blank and ask. Blank means no until you talk. Tap an answer again to take it back.</p>
+                  <p>Then pick your experience level. 1 means I have no experience. 2 means I have some experience. 3 means I have moderate experience. 4 means I have a lot of experience. 5 means I&rsquo;m an expert.</p>
+                  <p>Your experience level is not the same as your limits. You can want something and still be new to it. A 1 is nothing to be ashamed of. It tells your partner to go slow and talk more. If your partner picks no limit and a 1, he doesn&rsquo;t know where his limit is yet. One way to handle it is to go slow and find it together. Tell him what you&rsquo;re going to do before you do it, early enough that he can still say no. Start small, and keep checking in. If you both pick a 1, learn about it together before you try it.</p>
+                </section>
+
+                {groups.map((g) => (
+                  <section key={g.title}>
+                    <h2 className="mb-3 text-2xl font-bold text-[#CBB26A]">{g.title}</h2>
+                    {g.intro ? <p className="mb-4">{g.intro}</p> : null}
+                    {g.kinks.map((k) => (
+                      <KinkRow key={k.id} kink={k} answer={answers[k.id] ?? {}} update={(change) => setAnswers((old) => ({ ...old, [k.id]: { ...old[k.id], ...change } }))} />
+                    ))}
+                  </section>
+                ))}
+
+                <section>
+                  <h2 className="mb-3 text-2xl font-bold text-[#CBB26A]">Choking</h2>
+                  <p>{chokingText}</p>
+                </section>
+
+                <section className="space-y-5">
+                  <h2 className="text-2xl font-bold text-[#CBB26A]">What My Partner Needs to Know</h2>
+                  {closingQuestions.map((q) => (
+                    <label key={q.id} className="block font-bold text-[#CCDEE0]">
+                      {q.label}
+                      <textarea rows={3} value={fields[q.id] ?? ''} onChange={(e) => setField(q.id, e.target.value)} className={`mt-2 block w-full font-normal ${inputClass}`} />
+                    </label>
+                  ))}
+                </section>
+
+                <section>
+                  <h2 className="mb-3 text-2xl font-bold text-[#CBB26A]">Before You Play</h2>
+                  <p>Your answers can change. You can turn a yes into a no at any time, even in the middle. Go over this again when something changes, and once in a while even if nothing does.</p>
+                </section>
+              </div>
+            ) : (
+              <div className="space-y-6 leading-loose text-[#C0BFBC]">
+                <p>This is an example to learn from. It is not legal advice, and it is not therapy. Every pair should write their own.</p>
+                <button type="button" className="btn-somatic-secondary" onClick={bringAnswers}>Bring In My Assessment Answers</button>
+                <p role="status" className="text-[#CCDEE0]">{message}</p>
+                <ContractBody
+                  render={(key, long) => (long ? (
+                    <textarea aria-label={blankLabels[key]} rows={2} value={blanks[key] ?? ''} onChange={(e) => setBlank(key, e.target.value)} className={`my-2 block w-full leading-normal ${inputClass}`} />
+                  ) : (
+                    <input type="text" autoComplete="off" aria-label={blankLabels[key]} value={blanks[key] ?? ''} onChange={(e) => setBlank(key, e.target.value)} className={`mx-1 w-48 max-w-full leading-normal ${inputClass}`} />
+                  ))}
+                />
+                <p>There is room for both names and dates at the bottom when you print it.</p>
+              </div>
+            )}
+
+            {actions}
+
+            <section className="mt-10 border-t border-[#3E6830] pt-8 leading-relaxed text-[#C0BFBC]">
+              <h2 className="mb-3 text-xl font-bold text-[#CBB26A]">Help Us Make It Better</h2>
+              <p>Do you know needle play well? Tell us what somebody should talk about before they try it. We&rsquo;d also like to know what else is missing from the list. Please don&rsquo;t send us your filled-out form.</p>
+              <a className="btn-somatic-secondary mt-5 inline-block" href={`mailto:Joshua@QueerPathways.org?subject=${encodeURIComponent('Comment on the Kink Assessment')}`}>Send a Comment</a>
+            </section>
+          </>
+        )}
+      </div>
+
+      {adult ? <PrintSheet tab={tab} blank={printBlank} answers={answers} fields={fields} blanks={blanks} /> : null}
+    </ClinicalShell>
+  );
+}
+
+// Hidden (404) until its date. The morning build that publishes the article turns it on.
+export const getStaticProps: GetStaticProps = async () => (isLive(kinkFormsDate) ? { props: {} } : { notFound: true });

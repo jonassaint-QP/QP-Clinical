@@ -1,5 +1,10 @@
 import { InteriorPage } from '../../components/InteriorPage';
 import Link from 'next/link';
+import type { GetStaticProps } from 'next';
+import { isLive } from '../../lib/blog';
+import { kinkFormsDate } from '../../lib/kink-forms';
+
+const kinkForms = { title: 'Kink Assessment and Sample Contract', description: 'Two forms for adults. Tap your answers, then print them or email them before you sit down to talk.', href: '/resources/kink-assessment', label: 'Fill-in forms' };
 
 const resources = [
 { title: 'My Safety Plan', description: 'A free, fillable worksheet for mapping your warning signs, coping steps, people, and crisis lines. In danger right now? Call 911, or call or text 988.', href: '/resources/safety-plan', label: 'Fillable worksheet' },
@@ -16,14 +21,15 @@ const resources = [
 { title: 'Notice of Privacy Practices', description: 'How clinical information and website data are handled across the practice care systems.', href: '/privacy', label: 'Privacy notice' },
 ];
 
-export default function ResourcesIndexPage() {
+export default function ResourcesIndexPage({ showKinkForms }: { showKinkForms: boolean }) {
+  const shown = showKinkForms ? [kinkForms, ...resources] : resources;
   return (
     <InteriorPage
       title="Useful things to keep close."
       description="A practical library of Queer Pathways resources, clinical notices, and somatic scaffolding tools."
       eyebrow="Queer Pathways resource library"
       introduction="A small library for the work of making life more legible: practical scaffolding, clear practice notices, and language that respects your existing architecture."
-      sections={resources.map((resource) => ({
+      sections={shown.map((resource) => ({
         title: resource.title,
         body: (
           <div>
@@ -35,3 +41,5 @@ export default function ResourcesIndexPage() {
     />
   );
 }
+
+export const getStaticProps: GetStaticProps = async () => ({ props: { showKinkForms: isLive(kinkFormsDate) } });
