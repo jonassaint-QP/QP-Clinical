@@ -153,7 +153,7 @@ export function ClinicalShell({
             <Link href="/aetna-therapist-pennsylvania" className="hover:underline">Aetna</Link>
             <Link href="/highmark-therapist-pennsylvania" className="hover:underline">Highmark</Link>
             <Link href="/curative-therapist-pennsylvania" className="hover:underline">Curative</Link>
-            <Link href="/kink-affirming-therapy-pennsylvania" className="hover:underline">Kink-affirming</Link>
+            <Link href="/kink-affirming-therapy-pennsylvania" className="hover:underline">Kink-fluent</Link>
             <Link href="/faq" className="hover:underline">FAQ</Link>
           </nav>
           {/* Verification badges: Psychology.com Verified Therapist (dark version: its dark chip and gold accents match the footer) and the Psychology Today verified seal. Both link to Joshua's profiles. */}

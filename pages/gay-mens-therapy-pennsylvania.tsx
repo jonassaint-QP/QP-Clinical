@@ -24,7 +24,7 @@ const reasons: { title: string; body: string; link?: { href: string; label: stri
   {
     title: 'Kink, Leather & Open Relationships',
     body: 'Kink, BDSM, leather, polyamory, and ENM are not disclosures here; they are part of who you are. No explaining, no Ambiguity Tax.',
-    link: { href: '/kink-affirming-therapy-pennsylvania', label: 'More on kink-affirming therapy' },
+    link: { href: '/kink-affirming-therapy-pennsylvania', label: 'More on kink-fluent therapy' },
   },
   {
     title: 'ADHD, RSD & Burnout',

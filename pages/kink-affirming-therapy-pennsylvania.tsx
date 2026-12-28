@@ -5,7 +5,7 @@ import { DoubleOutsiderNote } from '../components/DoubleOutsiderNote';
 
 const pageTitle = 'Kink-Affirming Therapy for Queer People in Pennsylvania | Telehealth';
 const pageDescription =
-  'Kink-aware, BDSM-affirming online therapy for gay, bi, trans, and queer people anywhere in Pennsylvania. Shame, desire, negotiation, relationships, and kink after trauma with Joshua Jonassaint, LCSW, a queer therapist. In-network with Aetna, Highmark BCBS, and Curative.';
+  'Kink-fluent, BDSM-affirming online therapy for gay, bi, trans, and queer people anywhere in Pennsylvania. Shame, desire, negotiation, relationships, and kink after trauma with Joshua Jonassaint, LCSW, a queer therapist. In-network with Aetna, Highmark BCBS, and Curative.';
 
 const meanings: { term: string; body: string }[] = [
   {
@@ -138,13 +138,20 @@ export default function KinkAffirmingTherapyPage() {
         <header className="mb-12 border-l-4 border-[#D3B127] bg-[#0A1D08] p-6 sm:p-8">
           <p className="mb-3 text-xs font-bold uppercase text-[#D3B127]">Pennsylvania • LCSW CW023073 • Telehealth</p>
           <h1 className="mb-5 text-3xl font-extrabold tracking-normal text-[#CBB26A] sm:text-4xl">
-            Kink-Affirming Therapy for Queer People in Pennsylvania
+            Kink-Fluent Therapy for Queer People in Pennsylvania
           </h1>
           <p className="max-w-3xl text-lg leading-relaxed text-[#C0BFBC]">
-            Your harness is not a red flag. Neither is your collar, your rope, or the thing you have never said out loud. Queer Pathways offers kink-aware, BDSM-affirming therapy for gay, bi, trans, and queer people anywhere in Pennsylvania, all by secure telehealth. No raised eyebrows, no explaining what a Dom is, and no Ambiguity Tax.
+            Your harness is not a red flag. Neither is your collar, your rope, or the thing you have never said out loud. Queer Pathways offers kink-fluent therapy for gay, bi, trans, and queer people anywhere in Pennsylvania, all by secure telehealth. No raised eyebrows, no explaining what a Dom is, and no Ambiguity Tax.
           </p>
           <DoubleOutsiderNote className="mt-4 max-w-3xl" />
         </header>
+
+        <section className="mb-12">
+          <h2 className="mb-4 text-2xl font-bold text-[#CBB26A]">What Kink-Fluent Means</h2>
+          <p className="text-sm leading-relaxed text-[#C0BFBC]">
+            You may have been looking for a kink-affirming therapist. To me, affirming says, &ldquo;I understand a little bit about what you&rsquo;re doing.&rdquo; Kink-fluent says, &ldquo;I speak that language. I know what you&rsquo;re talking about.&rdquo; That&rsquo;s the kind of care you get here.
+          </p>
+        </section>
 
         <section>
           <h2 className="mb-6 text-2xl font-bold text-[#CBB26A]">Kink and BDSM, in Plain Words</h2>

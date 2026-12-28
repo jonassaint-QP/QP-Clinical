@@ -2,7 +2,7 @@ import Head from 'next/head';
 import { useRouter } from 'next/router';
 import { ClinicalShell } from '../../components/ClinicalShell';
 
-const description = 'A scannable reference for neurodivergent, kink-affirming, and chronically overstimulated people, built on the Somatic Scaffolding framework.';
+const description = 'A scannable reference for neurodivergent, kink-fluent, and chronically overstimulated people, built on the Somatic Scaffolding framework.';
 
 export default function AdhdSurvivalCardPage() {
   const router = useRouter();
@@ -25,7 +25,7 @@ export default function AdhdSurvivalCardPage() {
               The ADHD Survival Card — Somatic Scaffolding for the Double Outsider
             </h1>
             <p className="text-lg font-medium leading-relaxed text-[#CBB26A]">
-              A scannable reference for the neurodivergent, kink-affirming, and chronically overstimulated. Not a lecture. A toolkit you can actually keep on your desk.
+              A scannable reference for the neurodivergent, kink-fluent, and chronically overstimulated. Not a lecture. A toolkit you can actually keep on your desk.
             </p>
           </header>
 
