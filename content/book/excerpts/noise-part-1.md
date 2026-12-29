@@ -1,6 +1,6 @@
 ---
 title: Noise, Part 1
-description: One missed deadline, one misgendering email, and the old alarm it sets off. The opening of Pathways to Presence by Joshua S. Jonassaint.
+description: One missed deadline, one misgendering email, and the old alarm it sets off. The opening of Pathways to Presence by Joshua Jonassaint.
 chapter: Chapter 1: Noise • Part 1 of 4
 order: 1
 ---
