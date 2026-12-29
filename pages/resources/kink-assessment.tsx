@@ -9,8 +9,10 @@ import {
 } from '../../lib/kink-forms';
 import type { Kink, Limit } from '../../lib/kink-forms';
 
-// Everything typed here stays in this browser tab. Nothing is stored and nothing is sent to
-// Queer Pathways, so don't add saving, tracking or a form post without changing the privacy note.
+// Nothing typed here is ever sent to Queer Pathways. It stays in the tab unless the visitor turns on
+// saving, which keeps it in this browser only (localStorage). Don't add tracking or a form post
+// without changing the privacy note on the page.
+const saveKey = 'qp-kink-forms';
 
 const description =
   'A kink assessment you can fill out online, print or email, plus a sample power exchange contract. For adults only.';
@@ -330,19 +332,65 @@ export default function KinkAssessmentPage() {
   const [message, setMessage] = useState('');
   const [showEmail, setShowEmail] = useState(false);
   const [showComment, setShowComment] = useState(false);
+  const [saving, setSaving] = useState(false);
+  const [saveNote, setSaveNote] = useState('');
   const openingEmail = useRef(false);
 
   const dirty = Object.values(answers).some(hasAnswer) || [...Object.values(fields), ...Object.values(blanks)].some((v) => v.trim());
 
   useEffect(() => setCanShare(typeof navigator.share === 'function'), []);
   useEffect(() => {
-    if (!dirty) return undefined;
+    if (!dirty || saving) return undefined;
     const warn = (event: BeforeUnloadEvent) => {
       if (!openingEmail.current) event.preventDefault();
     };
     window.addEventListener('beforeunload', warn);
     return () => window.removeEventListener('beforeunload', warn);
-  }, [dirty]);
+  }, [dirty, saving]);
+  useEffect(() => {
+    if (!saving) return;
+    try {
+      localStorage.setItem(saveKey, JSON.stringify({ answers, fields, blanks }));
+    } catch {
+      setSaving(false);
+      setSaveNote("This browser won't save your answers. Print them or email them before you leave.");
+    }
+  }, [saving, answers, fields, blanks]);
+
+  // Saved answers come back only after the age check, so they don't show on their own.
+  const enter = () => {
+    setAdult(true);
+    try {
+      const saved = JSON.parse(localStorage.getItem(saveKey) ?? 'null');
+      if (!saved) return;
+      setAnswers(saved.answers ?? {});
+      setFields(saved.fields ?? {});
+      setBlanks(saved.blanks ?? {});
+      setSaving(true);
+      setSaveNote('Welcome back. Your saved answers are here.');
+    } catch {
+      // Storage can be blocked or damaged. The form still works without it.
+    }
+  };
+
+  const startSaving = () => {
+    setSaving(true);
+    setSaveNote('Saving is on. You can close this page and come back to it here.');
+  };
+
+  const forget = () => {
+    try {
+      localStorage.removeItem(saveKey);
+    } catch {
+      // Nothing was saved.
+    }
+    setSaving(false);
+  };
+
+  const stopSaving = () => {
+    forget();
+    setSaveNote('Saving is off, and the saved copy is gone from this device. Your answers are still on this page until you close it.');
+  };
 
   const title = tab === 'assessment' ? 'Kink Assessment' : 'Power Exchange Contract';
   const text = () => (tab === 'assessment' ? assessmentText(answers, fields) : contractText(blanks));
@@ -415,11 +463,27 @@ export default function KinkAssessmentPage() {
 
   const clearAll = () => {
     if (!window.confirm('Clear everything you filled in?')) return;
+    forget();
+    setSaveNote('');
     setAnswers({});
     setFields({});
     setBlanks({});
-    setMessage('Everything is cleared.');
+    setMessage('Everything is cleared, and nothing is saved on this device.');
   };
+
+  const saveBox = (
+    <section aria-label="Save and finish later" className="border border-[#3E6830] bg-[#0A1D08] p-5 leading-relaxed text-[#C0BFBC]">
+      <h2 className="mb-2 text-lg font-bold text-[#CBB26A]">Save It and Finish Later</h2>
+      {saving ? (
+        <p>Your answers save by themselves on this device as you go. Come back to this page in this same browser to finish.</p>
+      ) : (
+        <p>This is a long form, so you don&rsquo;t have to finish it in one sitting. Turn on saving, and your answers stay on this device. We never see them.</p>
+      )}
+      <p className="mt-2 text-sm">Anybody who uses this device and browser could open them, so don&rsquo;t save on a shared one. Some phones clear saved answers after about a week. A private window won&rsquo;t keep them.</p>
+      <button type="button" className="btn-somatic-secondary mt-4" onClick={saving ? stopSaving : startSaving}>{saving ? 'Stop Saving and Delete the Saved Copy' : 'Save on This Device'}</button>
+      <p role="status" className="mt-3 text-[#CCDEE0]">{saveNote}</p>
+    </section>
+  );
 
   const actions = (
     <section aria-labelledby="send-heading" className="mt-10 border border-[#3E6830] bg-[#020501] p-6">
@@ -481,14 +545,14 @@ export default function KinkAssessmentPage() {
           Tap your answers, then print them or email them. Fill this out by yourself first. Then sit down as equals and trade. It is a way to start talking. It is not a promise to do anything.
         </p>
         <p className="outlaw-callout text-[#CCDEE0]">
-          Nothing you fill in here is saved, and none of it is sent to Queer Pathways. When you close this page, it&rsquo;s gone, so print it or send it first.
+          None of what you fill in is sent to Queer Pathways. It&rsquo;s gone when you close this page, unless you choose to save it on your own device.
         </p>
 
         {!adult ? (
           <section className="somatic-card">
             <h2 className="mb-3 text-xl font-bold text-[#CBB26A]">This Page Is for Adults</h2>
             <p className="mb-5 text-[#C0BFBC]">These forms talk plainly about sex and kink. You need to be 18 or older to use them.</p>
-            <button type="button" className="btn-somatic-primary" onClick={() => setAdult(true)}>I&rsquo;m 18 or Older</button>
+            <button type="button" className="btn-somatic-primary" onClick={enter}>I&rsquo;m 18 or Older</button>
           </section>
         ) : (
           <>
@@ -496,6 +560,7 @@ export default function KinkAssessmentPage() {
               <Choice on={tab === 'assessment'} onClick={() => { setTab('assessment'); setMessage(''); }}>Kink Assessment</Choice>
               <Choice on={tab === 'contract'} onClick={() => { setTab('contract'); setMessage(''); }}>Sample Contract</Choice>
             </div>
+            <div className="mb-8">{saveBox}</div>
 
             {tab === 'assessment' ? (
               <div className="space-y-8 leading-relaxed text-[#C0BFBC]">
