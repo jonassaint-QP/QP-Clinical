@@ -181,6 +181,7 @@ export const closingQuestions: { id: string; label: string; hint?: string }[] = 
   { id: 'other', label: "Anything else I want, or don't want" },
   { id: 'health', label: 'My health, injuries, triggers and medicines that matter here' },
   { id: 'substances', label: 'What I use, such as tobacco, alcohol or other drugs, and what happens if I go without it', hint: "No shame here. Your partner needs to know so withdrawal doesn't surprise you both. Only write down what you're okay with somebody else having. You can say the rest out loud." },
+  { id: 'faith', label: 'What my faith asks of me, such as prayer times, fasting or holy days', hint: "Some prayers happen at set times, such as dawn and dusk, and they can't be moved. Write down the times, so you can plan around them together." },
   { id: 'trouble', label: "How you can tell I'm in trouble if I can't say it" },
   { id: 'aftercare', label: 'What helps me land afterward, or what aftercare looks like for me' },
 ];
