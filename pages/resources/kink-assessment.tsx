@@ -5,7 +5,7 @@ import type { GetStaticProps } from 'next';
 import { ClinicalShell } from '../../components/ClinicalShell';
 import { isLive } from '../../lib/blog';
 import {
-  blankLabels, chokingText, closingQuestions, contractSections, groups, intensities, kinkFormsDate, limits, ownershipAnswers, ownershipNote, roles, sampleComments, topQuestions, years,
+  blankLabels, chokingText, closingQuestions, contractSections, groups, intensities, kinkFormsDate, limits, ownershipAnswers, ownershipNote, sampleComments, topQuestions, years,
 } from '../../lib/kink-forms';
 import type { Kink, Limit } from '../../lib/kink-forms';
 
@@ -20,7 +20,6 @@ interface Answer {
   give?: boolean;
   receive?: boolean;
   years?: number;
-  role?: string;
   intensity?: string;
   time?: string;
   hands?: string;
@@ -34,7 +33,7 @@ type Fields = Record<string, string>;
 type Tab = 'assessment' | 'contract';
 
 const allKinks = groups.flatMap((g) => g.kinks);
-const hasAnswer = (a?: Answer) => Boolean(a && (a.limit || a.give || a.receive || a.years !== undefined || a.role || a.intensity || a.time || a.hands || a.punishment || a.preferences?.length || a.ownership || a.comment?.trim()));
+const hasAnswer = (a?: Answer) => Boolean(a && (a.limit || a.give || a.receive || a.years !== undefined || a.intensity || a.time || a.hands || a.punishment || a.preferences?.length || a.ownership || a.comment?.trim()));
 
 const yearsText = (n: number) => (n === 0 ? 'no experience' : n === 1 ? '1 year of experience' : `${n === 5 ? '5 or more' : n} years of experience`);
 
@@ -44,7 +43,6 @@ function describe(a: Answer, kink: Kink) {
   return [
     a.limit ?? 'Limits not marked, so it is a no until we talk',
     direction,
-    a.role?.toLowerCase(),
     a.punishment && 'punishment only',
     a.ownership ? `giving up ownership: ${a.ownership.toLowerCase()}` : '',
     a.hands ? (a.hands === 'Fingers only' ? 'fingers only' : `up to ${a.hands}`) : '',
@@ -140,18 +138,13 @@ function KinkRow({ kink, answer, update }: { kink: Kink; answer: Answer; update:
         ))}
       </div>
       <div className="mt-3 flex flex-wrap items-center gap-x-6 gap-y-3">
+        {kink.direction ? (
         <div className="flex gap-2">
           <Choice on={Boolean(answer.give)} onClick={() => update({ give: !answer.give })}>Give</Choice>
           <Choice on={Boolean(answer.receive)} onClick={() => update({ receive: !answer.receive })}>Receive</Choice>
         </div>
-        {kink.punishment ? <Choice on={Boolean(answer.punishment)} onClick={() => update({ punishment: !answer.punishment })}>Punishment only</Choice> : null}
-        {kink.role ? (
-          <div className="flex gap-2">
-            {roles.map((role) => (
-              <Choice key={role} on={answer.role === role} onClick={() => update({ role: answer.role === role ? undefined : role })}>{role}</Choice>
-            ))}
-          </div>
         ) : null}
+        {kink.punishment ? <Choice on={Boolean(answer.punishment)} onClick={() => update({ punishment: !answer.punishment })}>Punishment only</Choice> : null}
         <div className="flex flex-wrap items-center gap-2">
           <span className="w-full text-xs text-[#C0BFBC] sm:w-auto">Years of experience</span>
           {years.map((name, i) => (
@@ -289,7 +282,7 @@ function PrintSheet({ tab, blank, answers, fields, blanks }: { tab: Tab; blank: 
       <h2>My Rules</h2>
       <p className="keep-lines">{(!blank && fields.rules?.trim()) || `${line(80)}\n${line(80)}\n${line(80)}`}</p>
       {blank ? (
-        <p className="fine">Circle one limit on each line. G means give and R means receive. The numbers are years of experience, and 0 means none. T, V and B mean top, vers and bottom. Blank means no until you talk.</p>
+        <p className="fine">Circle one limit on each line. G means give and R means receive. The numbers are years of experience, and 0 means none. Blank means no until you talk.</p>
       ) : null}
       {groups.map((g) => {
         const shown = blank ? g.kinks : g.kinks.filter((k) => hasAnswer(answers[k.id]));
@@ -300,7 +293,7 @@ function PrintSheet({ tab, blank, answers, fields, blanks }: { tab: Tab; blank: 
             {shown.map((k) => (
               <p key={k.id} className="kink-line">
                 <strong>{k.name}:</strong>{' '}
-                {blank && k.preferences ? <>{k.preferences.join(' / ')}<br />Comment: {line(66)}</> : blank ? <>Hard limit | Soft limit | No limit &nbsp; G / R &nbsp; {years.join(' ')}{k.role ? <> &nbsp; T / V / B</> : null}{k.punishment ? <> &nbsp; Punishment only</> : null}{k.ownership ? <><br />{k.ownership} {ownershipAnswers.join(' / ')}</> : null}{k.hands ? <><br />Most hands: {k.hands.join(' / ')}</> : null}{k.times ? <><br />Most time: {k.times.join(' / ')}</> : null}{k.intensity ? <><br />Most intensity: {intensities.join(' / ')}</> : null}<br />Comment: {line(66)}</> : describe(answers[k.id], k)}
+                {blank && k.preferences ? <>{k.preferences.join(' / ')}<br />Comment: {line(66)}</> : blank ? <>{limits.join(' | ')} &nbsp; {k.direction ? <>G / R &nbsp;</> : null} {years.join(' ')}{k.punishment ? <> &nbsp; Punishment only</> : null}{k.ownership ? <><br />{k.ownership} {ownershipAnswers.join(' / ')}</> : null}{k.hands ? <><br />Most hands: {k.hands.join(' / ')}</> : null}{k.times ? <><br />Most time: {k.times.join(' / ')}</> : null}{k.intensity ? <><br />Most intensity: {intensities.join(' / ')}</> : null}<br />Comment: {line(66)}</> : describe(answers[k.id], k)}
               </p>
             ))}
           </section>
@@ -313,7 +306,7 @@ function PrintSheet({ tab, blank, answers, fields, blanks }: { tab: Tab; blank: 
         </section>
       ) : null}
       <h2>Choking</h2>
-      <p>There is no safe way to choke somebody.</p>
+      <p>Choking means pressing on the neck. There is no safe way to choke somebody.</p>
       {closingQuestions.map((q) => (blank || fields[q.id]?.trim() ? (
         <section key={q.id}>
           <h2>{q.label}</h2>
@@ -410,12 +403,14 @@ export default function KinkAssessmentPage() {
       .map((k) => (answers[k.id].comment?.trim() ? `${k.name} (${answers[k.id].comment?.trim()})` : k.name)).join('; ');
     setBlanks((old) => ({
       ...old,
+      stop: fields.stop?.trim() || old.stop || '',
+      signal: fields.signal?.trim() || old.signal || '',
       myRules: fields.rules?.trim() || old.myRules || '',
-      myHard: list('Hard limit') || old.myHard || '',
+      myHard: [list('Hard limit'), list('Fantasy only') && `Fantasy only, so a no: ${list('Fantasy only')}`].filter(Boolean).join('; ') || old.myHard || '',
       mySoft: list('Soft limit') || old.mySoft || '',
       lasting: fields.lasting?.trim() || old.lasting || '',
     }));
-    setMessage('Your rules, hard limits and soft limits are in the contract now.');
+    setMessage('Your stop word, signal, rules, hard limits and soft limits are in the contract now.');
   };
 
   const clearAll = () => {
@@ -472,6 +467,7 @@ export default function KinkAssessmentPage() {
           .print-sheet p, .contract-section { margin-bottom: 4pt; overflow-wrap: anywhere; }
           .print-sheet .kink-line { break-inside: avoid; }
           .print-sheet .keep-lines, .print-sheet u { white-space: pre-line; }
+          .print-sheet .contract-section { line-height: 1.28; margin-bottom: 3pt; }
           .print-sheet .signatures { margin-top: 12pt; }
           .print-sheet .print-top { border: 1.5pt solid #153009; padding: 6pt 8pt 2pt; margin: 6pt 0; font-size: 12pt; }
           .print-sheet .fine { font-size: 9pt; }
@@ -527,6 +523,7 @@ export default function KinkAssessmentPage() {
                   <p><strong className="text-[#CCDEE0]">Hard limit</strong> means no. Nobody asks about it.</p>
                   <p><strong className="text-[#CCDEE0]">Soft limit</strong> means not right now. Leave it alone on day one. Later on, you can say, Hey, can we try this? You always ask first.</p>
                   <p><strong className="text-[#CCDEE0]">No limit</strong> means I&rsquo;m good with all of it. If you pick it for needle play, he can do whatever he wants with needle play, and only needle play. If you pick it on every line, that&rsquo;s blanket no limits: you&rsquo;re good with all the kinks, and he can do whatever he wants. You never have to offer that to anybody. Your rules still count, and the stop word still works every time.</p>
+                  <p><strong className="text-[#CCDEE0]">Fantasy only</strong> means I like to think about it or talk about it, but I don&rsquo;t want to do it. Treat it like a no.</p>
                 </section>
 
                 <section className="space-y-4">
