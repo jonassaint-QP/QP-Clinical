@@ -69,6 +69,15 @@ function contractText(blanks: Fields) {
   return ['POWER EXCHANGE CONTRACT', ...body, 'Name: ____________________ Date: __________', 'Name: ____________________ Date: __________'].join('\n\n');
 }
 
+// The address holds no answers, because browsers keep web addresses in their history. People paste instead.
+const webMail = [
+  { name: 'Gmail', href: 'https://mail.google.com/mail/?view=cm&fs=1&su=My%20answers' },
+  { name: 'Outlook', href: 'https://outlook.live.com/mail/0/deeplink/compose?subject=My%20answers' },
+  { name: 'Yahoo Mail', href: 'https://compose.mail.yahoo.com/?subject=My%20answers' },
+];
+const copiedText = 'Your answers are copied. Paste them into the email, add the address and send it. To paste, press Control and V, or Command and V on a Mac. On a phone, press and hold, then tap Paste.';
+const copyFailedText = "Your browser wouldn't copy the answers. Use Print or Save as PDF, then attach the PDF to your email.";
+
 const inputClass = 'border border-[#3E6830] bg-[#020501] px-3 py-2 text-base text-[#CCDEE0] focus:border-[#D3B127] focus:outline-none';
 
 function Choice({ on, onClick, children, label }: { on: boolean; onClick: () => void; children: ReactNode; label?: string }) {
@@ -250,6 +259,7 @@ export default function KinkAssessmentPage() {
   const [printBlank, setPrintBlank] = useState(false);
   const [canShare, setCanShare] = useState(false);
   const [message, setMessage] = useState('');
+  const [showEmail, setShowEmail] = useState(false);
   const openingEmail = useRef(false);
 
   const dirty = Object.values(answers).some(hasAnswer) || [...Object.values(fields), ...Object.values(blanks)].some((v) => v.trim());
@@ -295,17 +305,19 @@ export default function KinkAssessmentPage() {
     const direct = `mailto:?subject=${encodeURIComponent(title)}&body=${encodeURIComponent(text())}`;
     // Many mail apps cut off a long link, so a long form is copied for pasting instead.
     if (direct.length <= 1900) {
-      setMessage('Your email app should open with your answers in it. Add the address and send it.');
+      setMessage('Your email app should open with your answers in it. Add the address and send it. If nothing opens, pick Gmail, Outlook, Yahoo Mail or Copy My Answers.');
       openMail(direct);
       return;
     }
     if (await copy()) {
-      setMessage('Your answers are copied. Your email app should open. Paste them into the email, add the address and send it.');
+      setMessage('Your answers are copied. Your email app should open. Paste them into the email, add the address and send it. If nothing opens, pick Gmail, Outlook or Yahoo Mail and paste them there.');
       openMail(`mailto:?subject=${encodeURIComponent(title)}`);
     } else {
-      setMessage("Your browser wouldn't copy the answers. Use Print or Save as PDF, then attach the PDF to your email.");
+      setMessage(copyFailedText);
     }
   };
+
+  const copyAnswers = async () => setMessage((await copy()) ? copiedText : copyFailedText);
 
   const share = async () => {
     try {
@@ -343,9 +355,19 @@ export default function KinkAssessmentPage() {
       <p className="mb-5 text-[#C0BFBC]">Send it before you sit down to talk, so there is time to plan. Email isn&rsquo;t fully private, so only send it to somebody you trust.</p>
       <div className="flex flex-wrap gap-3">
         <button type="button" className="btn-somatic-primary" onClick={() => print(false)}>Print or Save as PDF</button>
-        <button type="button" className="btn-somatic-secondary" onClick={email}>Email It</button>
+        <button type="button" className="btn-somatic-secondary" aria-expanded={showEmail} aria-controls="email-choices" onClick={() => { setShowEmail(!showEmail); setMessage(''); }}>Email It</button>
         {canShare ? <button type="button" className="btn-somatic-secondary" onClick={share}>Share It</button> : null}
         <button type="button" className="btn-somatic-secondary" onClick={() => print(true)}>Print a Blank One</button>
+      </div>
+      <div id="email-choices" hidden={!showEmail} className="mt-5 border-t border-[#3E6830] pt-5">
+        <p className="mb-4 text-[#C0BFBC]">Where do you read your email? We copy your answers and open a new email. Then you paste them in.</p>
+        <div className="flex flex-wrap gap-3">
+          {webMail.map((mail) => (
+            <a key={mail.name} className="btn-somatic-secondary" href={mail.href} target="_blank" rel="noopener noreferrer" onClick={copyAnswers}>{mail.name}</a>
+          ))}
+          <button type="button" className="btn-somatic-secondary" onClick={email}>My Email App</button>
+          <button type="button" className="btn-somatic-secondary" onClick={copyAnswers}>Copy My Answers</button>
+        </div>
       </div>
       <p role="status" className="mt-4 text-[#CCDEE0]">{message}</p>
       <button type="button" className="mt-2 min-h-[44px] text-sm text-[#C0BFBC] underline" onClick={clearAll}>Clear everything</button>
