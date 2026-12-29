@@ -69,7 +69,7 @@ export const groups: KinkGroup[] = [
   group('Impact', ['Hand spanking', 'Paddle', 'Flogger', 'Belt', 'Cane', 'Marks that fade']),
   group('Sensation', ['Nipple play', 'Hot wax', 'Ice', 'Food play', 'Electro play', 'Needle play', 'Hook suspension', 'Tickling', 'Cock and ball play']),
   group('Sex', ['Preference', 'Kissing', 'Oral*', 'Rimming*', 'Toys*', 'Fisting*', 'Rough sex*']),
-  group('Body Fluids and Scent', ['Spit*', 'Sniffing armpits*', 'Sniffing balls*', 'Water sports on the body*', 'Water sports in the mouth*', 'Water sports, drinking it*', 'Cum on the body*', 'Blood*']),
+  group('Body Fluids and Scent', ['Spit*', 'Sniffing armpits*', 'Sniffing balls*', 'Water sports on the body*', 'Water sports in the mouth*', 'Water sports, drinking it*', 'Cum on the body*', 'Cum in the mouth*', 'Swallowing cum*', 'Blood*']),
   group('Gear and Scenes', ['Leather*', 'Rubber*', 'Pup play', 'Handler', 'Primal play*', 'Role play', 'Service, such as cooking or cleaning']),
   group('Other People and Privacy', ['Other people watching', 'Other people joining*', 'Play in a club or public play space', 'Photos', 'Video', 'Marks that are permanent']),
   group(
@@ -131,6 +131,8 @@ export const sampleComments: Record<string, string[]> = {
   'Water sports in the mouth': ['Only in the shower', 'No swallowing', 'Only with somebody I know', 'After we talk about testing'],
   'Water sports, drinking it': ['A taste only', 'Only with somebody I know', 'After we talk about testing'],
   'Cum on the body': fluids,
+  'Cum in the mouth': ['Only with somebody I know', 'After we talk about testing', 'No swallowing', 'Tell me before you cum'],
+  'Swallowing cum': ['Only with somebody I know', 'After we talk about testing', 'A taste only', 'Tell me before you cum'],
   Blood: ['Only with somebody I know', 'After we talk about testing', 'Only a little', 'Never near my mouth'],
   Leather: ['I have my own', 'I want to try yours', 'Only to look at', 'All scene long'],
   Rubber: ['I have my own', 'I want to try yours', 'I get too hot, so keep it short', 'I am allergic to latex'],
