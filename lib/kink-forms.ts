@@ -11,7 +11,12 @@ export const years = ['0', '1', '2', '3', '4', '5+'];
 export const roles = ['Top', 'Vers', 'Bottom'];
 export const intensities = ['Soft', 'Medium', 'Intense', 'Super intense'];
 
-// These kinks also ask for the most intensity somebody can handle.
+export const times = ['10 minutes', '20 minutes', '1 hour', 'Longer'];
+
+// These kinks are about how long, so they ask for the most time.
+const timeKinks = ['Kneeling', 'Cuffs or restraints', 'Rope', 'Blindfold or hood', 'Gag', 'Placed in a kennel', 'Being left tied up, with him nearby', 'Pup play'];
+
+// These kinks are about how hard, so they ask for the most intensity somebody can handle.
 const intensityKinks = [
   'Being called names', 'Humiliation', 'Public humiliation', 'Hand spanking', 'Paddle', 'Flogger', 'Belt', 'Cane', 'Nipple play', 'Hot wax',
   'Ice', 'Electro play', 'Needle play', 'Tickling', 'Cock and ball play', 'Fisting', 'Rough sex', 'Primal play',
@@ -22,6 +27,7 @@ export interface Kink {
   name: string;
   role: boolean;
   intensity: boolean;
+  time: boolean;
 }
 
 export interface KinkGroup {
@@ -36,7 +42,7 @@ const group = (title: string, names: string[], intro?: string): KinkGroup => ({
   intro,
   kinks: names.map((raw) => {
     const name = raw.replace('*', '');
-    return { id: `${title}-${name}`.toLowerCase().replace(/[^a-z]+/g, '-'), name, role: raw.endsWith('*'), intensity: intensityKinks.includes(name) };
+    return { id: `${title}-${name}`.toLowerCase().replace(/[^a-z]+/g, '-'), name, role: raw.endsWith('*'), intensity: intensityKinks.includes(name), time: timeKinks.includes(name) };
   }),
 });
 
@@ -58,13 +64,12 @@ export const groups: KinkGroup[] = [
 ];
 
 // Sample comments for each kink's drop-down. Picking one adds it to the comment box, where it can be edited.
-const time = ['Up to 10 minutes', 'Up to 20 minutes', 'Up to an hour'];
 const hits = ['Butt only', 'No marks', 'Warm me up first'];
 const scent = ['Fresh from the shower', 'After a day of work', 'After the gym', 'Only with somebody I know'];
 const fluids = ['Only with somebody I know', 'After we talk about testing', 'Not on my face'];
 export const sampleComments: Record<string, string[]> = {
   'Being told what to do': ['Only during the scene', 'All weekend', 'Only in the bedroom', 'Not about work, money or family'],
-  Kneeling: [...time, 'I need a pad for my knees', 'Only in private'],
+  Kneeling: ['I need a pad for my knees', 'Only in private'],
   'Titles, such as Sir or boy': ['Only during the scene', 'Only in private', 'Ask me which title first'],
   'Wearing a collar': ['Only during the scene', 'Only in private', 'Nothing tight', 'Not at work'],
   'Being told what to wear': ['Only at home', 'Under my clothes in public', 'Not at work'],
@@ -75,12 +80,12 @@ export const sampleComments: Record<string, string[]> = {
   'Being called names': ['Only during the scene', 'Ask me which words are okay', 'Nothing about my body', 'No slurs'],
   Humiliation: ['Only in private', 'Nothing about my body', 'I need care right after'],
   'Public humiliation': ['Only at a kink event', 'Only where nobody knows me', 'Nothing strangers would notice'],
-  'Cuffs or restraints': [...time, 'Hands only', 'Hands in front', 'Keep the key close'],
-  Rope: [...time, 'Hands only', 'Stay on the floor', 'Keep safety scissors close'],
-  'Blindfold or hood': [...time, 'Blindfold only, no hood', 'Keep talking to me'],
-  Gag: [...time, 'I need a hand signal to stop', 'Nothing big', 'Stay where you can see my face'],
-  'Placed in a kennel': [...time, 'Stay in the room', 'Leave the door unlocked', 'I need water and a blanket'],
-  'Being left tied up, with him nearby': [...time, 'Stay in the room', 'Stay where you can hear me', 'Check on me often'],
+  'Cuffs or restraints': ['Hands only', 'Hands in front', 'Keep the key close'],
+  Rope: ['Hands only', 'Stay on the floor', 'Keep safety scissors close'],
+  'Blindfold or hood': ['Blindfold only, no hood', 'Keep talking to me'],
+  Gag: ['I need a hand signal to stop', 'Nothing big', 'Stay where you can see my face'],
+  'Placed in a kennel': ['Stay in the room', 'Leave the door unlocked', 'I need water and a blanket'],
+  'Being left tied up, with him nearby': ['Stay in the room', 'Stay where you can hear me', 'Check on me often'],
   'Hand spanking': hits,
   Paddle: hits,
   Flogger: ['Upper back and butt only', 'No marks', 'Warm me up first'],
@@ -113,7 +118,7 @@ export const sampleComments: Record<string, string[]> = {
   Blood: ['Only with somebody I know', 'After we talk about testing', 'Only a little', 'Never near my mouth'],
   Leather: ['I have my own', 'I want to try yours', 'Only to look at', 'All scene long'],
   Rubber: ['I have my own', 'I want to try yours', 'I get too hot, so keep it short', 'I am allergic to latex'],
-  'Pup play': [...time, 'Only at home', 'Only at events', 'I have my own hood'],
+  'Pup play': ['Only at home', 'Only at events', 'I have my own hood'],
   Handler: ['One pup only', 'Only at home', 'Only at events', 'I am still learning'],
   'Primal play': ['Wrestling is okay', 'No biting', 'No scratching', 'Chasing is okay'],
   'Role play': ['We plan the story first', 'Stop if I say my real name', 'Some stories are off the table, so ask me'],
