@@ -66,13 +66,13 @@ function assessmentText(answers: Answers, fields: Fields) {
   const blank = allKinks.filter((k) => !hasAnswer(answers[k.id]));
   if (blank.length) lines.push('', 'LEFT BLANK (blank means no until we talk)', blank.map((k) => k.name).join('; '));
   for (const q of closingQuestions) if (fields[q.id]?.trim()) lines.push('', q.label.toUpperCase(), fields[q.id].trim());
-  lines.push('', 'My answers can change. I can turn a yes into a no at any time, even in the middle.');
+  lines.push('', 'My answers can change. I can turn a yes into a no at any time, even in the middle.', '', copyrightText);
   return lines.join('\n');
 }
 
 function contractText(blanks: Fields) {
   const body = contractSections.map((s) => `${s.title} ${s.text.replace(/\{(\w+)\+?\}/g, (_, key: string) => blanks[key]?.trim() || '________')}`);
-  return ['POWER EXCHANGE CONTRACT', ...body, 'Name: ____________________ Date: __________', 'Name: ____________________ Date: __________'].join('\n\n');
+  return ['POWER EXCHANGE CONTRACT', ...body, 'Name: ____________________ Date: __________', 'Name: ____________________ Date: __________', copyrightText].join('\n\n');
 }
 
 // The address holds no answers, because browsers keep web addresses in their history. People paste instead.
@@ -80,6 +80,14 @@ const webMail = [
   { name: 'Gmail', href: 'https://mail.google.com/mail/?view=cm&fs=1&su=My%20answers' },
   { name: 'Outlook', href: 'https://outlook.live.com/mail/0/deeplink/compose?subject=My%20answers' },
   { name: 'Yahoo Mail', href: 'https://compose.mail.yahoo.com/?subject=My%20answers' },
+];
+const contactEmail = 'Joshua@QueerPathways.org';
+const commentSubject = encodeURIComponent('Comment on the Kink Assessment');
+const commentMail = [
+  { name: 'Gmail', href: `https://mail.google.com/mail/?view=cm&fs=1&to=${contactEmail}&su=${commentSubject}` },
+  { name: 'Outlook', href: `https://outlook.live.com/mail/0/deeplink/compose?to=${contactEmail}&subject=${commentSubject}` },
+  { name: 'Yahoo Mail', href: `https://compose.mail.yahoo.com/?to=${contactEmail}&subject=${commentSubject}` },
+  { name: 'My Email App', href: `mailto:${contactEmail}?subject=${commentSubject}` },
 ];
 const copiedText = 'Your answers are copied. Paste them into the email, add the address and send it. To paste, press Control and V, or Command and V on a Mac. On a phone, press and hold, then tap Paste.';
 const copyFailedText = "Your browser wouldn't copy the answers. Use Print or Save as PDF, then attach the PDF to your email.";
@@ -227,21 +235,51 @@ function ContractBody({ render }: { render: (key: string, long: boolean) => Reac
 
 const line = (n: number) => '_'.repeat(n);
 
+const copyrightText = `© ${kinkFormsDate.slice(0, 4)} Queer Pathways LLC. All rights reserved. queerpathways.org`;
+
+// A table's head and foot repeat on every printed page.
+function PrintPage({ title, children }: { title: string; children: ReactNode }) {
+  return (
+    <table className="print-sheet">
+      <thead>
+        <tr>
+          <td>
+            <div className="print-brand">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src="/images/217059319_padded_logo.png" alt="" />
+              <div><strong>QUEER PATHWAYS</strong><br />queerpathways.org</div>
+              <span>{title}</span>
+            </div>
+          </td>
+        </tr>
+      </thead>
+      <tbody><tr><td>{children}</td></tr></tbody>
+      <tfoot>
+        <tr>
+          <td>
+            <div className="print-foot">{copyrightText}<br />Free for your own use. Please don&rsquo;t sell it or share it as your own work.</div>
+          </td>
+        </tr>
+      </tfoot>
+    </table>
+  );
+}
+
 function PrintSheet({ tab, blank, answers, fields, blanks }: { tab: Tab; blank: boolean; answers: Answers; fields: Fields; blanks: Fields }) {
   if (tab === 'contract') {
     return (
-      <div className="print-sheet">
+      <PrintPage title="Power Exchange Contract">
         <h1>Power Exchange Contract</h1>
         <ContractBody render={(key, long) => ((!blank && blanks[key]?.trim()) ? <u>{blanks[key].trim()}</u> : line(long ? 40 : 18))} />
         <p className="signatures">Name: {line(28)} Date: {line(12)}</p>
         <p className="signatures">Name: {line(28)} Date: {line(12)}</p>
         <p className="fine">A sample from Queer Pathways, queerpathways.org. It is not legal advice, and it is not therapy. Adults only.</p>
-      </div>
+      </PrintPage>
     );
   }
   const left = allKinks.filter((k) => !hasAnswer(answers[k.id]));
   return (
-    <div className="print-sheet">
+    <PrintPage title="Kink Assessment">
       <h1>Kink Assessment</h1>
       <p>Name: {(!blank && fields.name?.trim()) || line(30)}</p>
       <h2>My Rules</h2>
@@ -280,7 +318,7 @@ function PrintSheet({ tab, blank, answers, fields, blanks }: { tab: Tab; blank: 
       ) : null))}
       <p>Your answers can change. You can turn a yes into a no at any time, even in the middle.</p>
       <p className="fine">From Queer Pathways, queerpathways.org. A way to start talking, not a promise to do anything. Adults only.</p>
-    </div>
+    </PrintPage>
   );
 }
 
@@ -294,6 +332,7 @@ export default function KinkAssessmentPage() {
   const [canShare, setCanShare] = useState(false);
   const [message, setMessage] = useState('');
   const [showEmail, setShowEmail] = useState(false);
+  const [showComment, setShowComment] = useState(false);
   const openingEmail = useRef(false);
 
   const dirty = Object.values(answers).some(hasAnswer) || [...Object.values(fields), ...Object.values(blanks)].some((v) => v.trim());
@@ -413,11 +452,17 @@ export default function KinkAssessmentPage() {
       <style jsx global>{`
         .print-sheet { display: none; }
         @media print {
-          @page { margin: 0.6in; }
+          @page { margin: 0.5in 0.6in; @bottom-right { content: 'Page ' counter(page) ' of ' counter(pages); font-size: 8pt; } }
           :root { color-scheme: light !important; }
           body, body * { background: transparent !important; color: #020501 !important; }
           header, footer, main ~ *, .screen-only { display: none !important; }
-          .print-sheet { display: block; font-size: 10.5pt; line-height: 1.4; }
+          .print-sheet { display: table; width: 100%; font-size: 10.5pt; line-height: 1.4; }
+          .print-sheet td { padding: 0; }
+          .print-brand { display: flex; align-items: center; gap: 8pt; border-bottom: 1.5pt solid #153009; padding-bottom: 5pt; margin-bottom: 9pt; font-size: 9pt; line-height: 1.25; }
+          .print-brand img { height: 44pt; width: 44pt; }
+          .print-brand strong { font-size: 12pt; letter-spacing: 1pt; color: #153009 !important; }
+          .print-brand span { margin-left: auto; font-weight: 700; }
+          .print-foot { border-top: 0.75pt solid #153009; padding-top: 4pt; margin-top: 8pt; font-size: 8pt; line-height: 1.3; }
           .print-sheet h1 { font-size: 18pt; font-weight: 700; margin-bottom: 6pt; }
           .print-sheet h2 { font-size: 12pt; font-weight: 700; margin: 9pt 0 3pt; break-after: avoid; }
           .print-sheet p, .contract-section { margin-bottom: 4pt; overflow-wrap: anywhere; }
@@ -532,7 +577,15 @@ export default function KinkAssessmentPage() {
             <section className="mt-10 border-t border-[#3E6830] pt-8 leading-relaxed text-[#C0BFBC]">
               <h2 className="mb-3 text-xl font-bold text-[#CBB26A]">Help Us Make It Better</h2>
               <p>Do you know needle play well? Tell us what somebody should talk about before they try it. We&rsquo;d also like to know what else is missing from the list. Please don&rsquo;t send us your filled-out form.</p>
-              <a className="btn-somatic-secondary mt-5 inline-block" href={`mailto:Joshua@QueerPathways.org?subject=${encodeURIComponent('Comment on the Kink Assessment')}`}>Send a Comment</a>
+              <button type="button" className="btn-somatic-secondary mt-5" aria-expanded={showComment} aria-controls="comment-choices" onClick={() => setShowComment(!showComment)}>Send a Comment</button>
+              <div id="comment-choices" hidden={!showComment} className="mt-5 border-t border-[#3E6830] pt-5">
+                <p className="mb-4">Where do you read your email? We open a new email to us. You can also write to <strong className="text-[#CCDEE0]">{contactEmail}</strong>.</p>
+                <div className="flex flex-wrap gap-3">
+                  {commentMail.map((mail) => (
+                    <a key={mail.name} className="btn-somatic-secondary" href={mail.href} {...(mail.href.startsWith('mailto:') ? { onClick: (event) => { event.preventDefault(); openMail(mail.href); } } : { target: '_blank', rel: 'noopener noreferrer' })}>{mail.name}</a>
+                  ))}
+                </div>
+              </div>
             </section>
           </>
         )}
