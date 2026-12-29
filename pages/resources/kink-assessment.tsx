@@ -5,7 +5,7 @@ import type { GetStaticProps } from 'next';
 import { ClinicalShell } from '../../components/ClinicalShell';
 import { isLive } from '../../lib/blog';
 import {
-  blankLabels, chokingText, closingQuestions, contractSections, groups, kinkFormsDate, limits, roles, sampleComments, years,
+  blankLabels, chokingText, closingQuestions, contractSections, groups, intensities, kinkFormsDate, limits, roles, sampleComments, years,
 } from '../../lib/kink-forms';
 import type { Kink, Limit } from '../../lib/kink-forms';
 
@@ -21,6 +21,7 @@ interface Answer {
   receive?: boolean;
   years?: number;
   role?: string;
+  intensity?: string;
   comment?: string;
 }
 type Answers = Record<string, Answer>;
@@ -28,7 +29,7 @@ type Fields = Record<string, string>;
 type Tab = 'assessment' | 'contract';
 
 const allKinks = groups.flatMap((g) => g.kinks);
-const hasAnswer = (a?: Answer) => Boolean(a && (a.limit || a.give || a.receive || a.years !== undefined || a.role || a.comment?.trim()));
+const hasAnswer = (a?: Answer) => Boolean(a && (a.limit || a.give || a.receive || a.years !== undefined || a.role || a.intensity || a.comment?.trim()));
 
 const yearsText = (n: number) => (n === 0 ? 'no experience' : n === 1 ? '1 year of experience' : `${n === 5 ? '5 or more' : n} years of experience`);
 
@@ -38,6 +39,7 @@ function describe(a: Answer) {
     a.limit ?? 'Limits not marked, so it is a no until we talk',
     direction,
     a.role?.toLowerCase(),
+    a.intensity ? `intensity up to ${a.intensity.toLowerCase()}` : '',
     a.years === undefined ? '' : yearsText(a.years),
     a.comment?.trim(),
   ].filter(Boolean).join(', ');
@@ -114,6 +116,14 @@ function KinkRow({ kink, answer, update }: { kink: Kink; answer: Answer; update:
           ))}
         </div>
       </div>
+      {kink.intensity ? (
+        <div className="mt-3 flex flex-wrap items-center gap-2">
+          <span className="w-full text-xs text-[#C0BFBC] sm:w-auto">Most intensity</span>
+          {intensities.map((name) => (
+            <Choice key={name} label={`Intensity up to ${name.toLowerCase()}`} on={answer.intensity === name} onClick={() => update({ intensity: answer.intensity === name ? undefined : name })}>{name}</Choice>
+          ))}
+        </div>
+      ) : null}
       <select
         value=""
         onChange={(e) => addSample(e.target.value)}
@@ -185,7 +195,7 @@ function PrintSheet({ tab, blank, answers, fields, blanks }: { tab: Tab; blank: 
             {shown.map((k) => (
               <p key={k.id} className="kink-line">
                 <strong>{k.name}:</strong>{' '}
-                {blank ? <>Hard limit | Soft limit | No limit &nbsp; G / R &nbsp; {years.join(' ')}{k.role ? <> &nbsp; T / V / B</> : null}<br />Comment: {line(66)}</> : describe(answers[k.id])}
+                {blank ? <>Hard limit | Soft limit | No limit &nbsp; G / R &nbsp; {years.join(' ')}{k.role ? <> &nbsp; T / V / B</> : null}{k.intensity ? <><br />Most intensity: {intensities.join(' / ')}</> : null}<br />Comment: {line(66)}</> : describe(answers[k.id])}
               </p>
             ))}
           </section>
@@ -389,6 +399,7 @@ export default function KinkAssessmentPage() {
                   <h2 className="text-2xl font-bold text-[#CBB26A]">How to Mark It</h2>
                   <p>Pick one limit for each kink. If you like something, but only up to a point, pick a sample comment or write your own to say where it stops. You can pick more than one, and you can change the words. Pick give, receive, or both. For sniffing, give means you do the sniffing, and receive means you get sniffed. If you don&rsquo;t know what something is, leave it blank and ask. Blank means no until you talk. Tap an answer again to take it back.</p>
                   <p>Then pick how many years you&rsquo;ve been doing it. 0 means I have no experience. If it&rsquo;s been less than a year, pick 1. 5+ means five years or more.</p>
+                  <p>Some kinks also ask about intensity. Pick the most you can handle: soft, medium, intense or super intense. Your partner can always go softer than that, but never past it. If you leave it blank, start soft and talk.</p>
                   <p>Your experience is not the same as your limits. You can want something and still be new to it. A 0 is nothing to be ashamed of. It tells your partner to go slow and talk more. If your partner picks no limit and a 0, he doesn&rsquo;t know where his limit is yet. One way to handle it is to go slow and find it together. Tell him what you&rsquo;re going to do before you do it, early enough that he can still say no. Start small, and keep checking in. If you both pick a 0, learn about it together before you try it.</p>
                 </section>
 

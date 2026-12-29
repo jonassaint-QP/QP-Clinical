@@ -9,11 +9,19 @@ export const limits: Limit[] = ['Hard limit', 'Soft limit', 'No limit'];
 // Years of practice. The place in the list is the number saved, so 0 means no experience.
 export const years = ['0', '1', '2', '3', '4', '5+'];
 export const roles = ['Top', 'Vers', 'Bottom'];
+export const intensities = ['Soft', 'Medium', 'Intense', 'Super intense'];
+
+// These kinks also ask for the most intensity somebody can handle.
+const intensityKinks = [
+  'Being called names', 'Humiliation', 'Public humiliation', 'Hand spanking', 'Paddle', 'Flogger', 'Belt', 'Cane', 'Nipple play', 'Hot wax',
+  'Ice', 'Electro play', 'Needle play', 'Tickling', 'Cock and ball play', 'Fisting', 'Rough sex', 'Primal play',
+];
 
 export interface Kink {
   id: string;
   name: string;
   role: boolean;
+  intensity: boolean;
 }
 
 export interface KinkGroup {
@@ -28,7 +36,7 @@ const group = (title: string, names: string[], intro?: string): KinkGroup => ({
   intro,
   kinks: names.map((raw) => {
     const name = raw.replace('*', '');
-    return { id: `${title}-${name}`.toLowerCase().replace(/[^a-z]+/g, '-'), name, role: raw.endsWith('*') };
+    return { id: `${title}-${name}`.toLowerCase().replace(/[^a-z]+/g, '-'), name, role: raw.endsWith('*'), intensity: intensityKinks.includes(name) };
   }),
 });
 
@@ -51,7 +59,7 @@ export const groups: KinkGroup[] = [
 
 // Sample comments for each kink's drop-down. Picking one adds it to the comment box, where it can be edited.
 const time = ['Up to 10 minutes', 'Up to 20 minutes', 'Up to an hour'];
-const hits = ['Light only', 'Medium', 'Hard', 'Butt only', 'No marks', 'Warm me up first'];
+const hits = ['Butt only', 'No marks', 'Warm me up first'];
 const scent = ['Fresh from the shower', 'After a day of work', 'After the gym', 'Only with somebody I know'];
 const fluids = ['Only with somebody I know', 'After we talk about testing', 'Not on my face'];
 export const sampleComments: Record<string, string[]> = {
@@ -65,7 +73,7 @@ export const sampleComments: Record<string, string[]> = {
   Praise: ['As much as you want', 'Only in private', 'Tell me what I did well'],
   'Dirty talk': ['As much as you want', 'Only in private', 'Some words are off the table, so ask me'],
   'Being called names': ['Only during the scene', 'Ask me which words are okay', 'Nothing about my body', 'No slurs'],
-  Humiliation: ['Light and playful only', 'Only in private', 'Nothing about my body', 'I need care right after'],
+  Humiliation: ['Only in private', 'Nothing about my body', 'I need care right after'],
   'Public humiliation': ['Only at a kink event', 'Only where nobody knows me', 'Nothing strangers would notice'],
   'Cuffs or restraints': [...time, 'Hands only', 'Hands in front', 'Keep the key close'],
   Rope: [...time, 'Hands only', 'Stay on the floor', 'Keep safety scissors close'],
@@ -75,18 +83,18 @@ export const sampleComments: Record<string, string[]> = {
   'Being left tied up, with him nearby': [...time, 'Stay in the room', 'Stay where you can hear me', 'Check on me often'],
   'Hand spanking': hits,
   Paddle: hits,
-  Flogger: ['Light only', 'Medium', 'Hard', 'Upper back and butt only', 'No marks', 'Warm me up first'],
+  Flogger: ['Upper back and butt only', 'No marks', 'Warm me up first'],
   Belt: hits,
   Cane: hits,
   'Marks that fade': ['Only where clothes cover them', 'Gone in a day', 'Gone in a week', 'Ask me first each time'],
-  'Nipple play': ['Light only', 'Medium', 'Hard', 'Clamps are okay', 'No clamps'],
+  'Nipple play': ['Clamps are okay', 'No clamps', 'Fingers only', 'Start soft and build up'],
   'Hot wax': ['Test it on yourself first', 'Not on my face', 'Not on my genitals', 'Only wax made for skin'],
   Ice: ['A few seconds at a time', 'Not on my genitals', 'Warm me up after'],
   'Food play': ['I have food allergies, so ask me first', 'On my body only', 'Licking it off is okay', 'Nothing sticky', 'Nothing inside me', 'We shower after'],
-  'Electro play': ['Low only', 'Only below the waist', 'I have a heart condition or a device', 'Only with somebody trained'],
+  'Electro play': ['Only below the waist', 'I have a heart condition or a device', 'Only with somebody trained'],
   'Needle play': ['Only with somebody trained', 'New, sterile needles only', 'A few needles only', 'I want to watch and learn first'],
   Tickling: ['A minute or two', 'Up to 10 minutes', 'Not my feet', 'Not while I am tied up'],
-  'Cock and ball play': ['Light only', 'Medium', 'Hard', 'No hitting', 'No tying'],
+  'Cock and ball play': ['No hitting', 'No tying', 'Start soft and build up'],
   Kissing: ['As much as you want', 'Only with somebody I know', 'No tongue'],
   Oral: ['With a condom', 'After we talk about testing', 'Not too deep', 'No finishing in the mouth'],
   Topping: ['With a condom', 'After we talk about testing', 'Only with somebody I know'],
@@ -94,7 +102,7 @@ export const sampleComments: Record<string, string[]> = {
   Rimming: ['Fresh from the shower', 'After we talk about testing', 'Only with somebody I know'],
   Toys: ['Small only', 'Medium', 'Large', 'I bring my own', 'Clean them or cover them first'],
   Fisting: ['Fingers only for now', 'Go slow', 'Lots of lube', 'Gloves on', 'Only with somebody who has done it'],
-  'Rough sex': ['A little rough', 'Very rough', 'No marks', 'Check in with me during it'],
+  'Rough sex': ['No marks', 'Start soft and build up', 'Check in with me during it'],
   Spit: ['On my body only', 'Not on my face', 'Not in my mouth', 'Only with somebody I know'],
   'Sniffing armpits': scent,
   'Sniffing balls': scent,
