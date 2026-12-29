@@ -9,6 +9,8 @@ export const limits: Limit[] = ['Hard limit', 'Soft limit', 'No limit'];
 // Years of practice. The place in the list is the number saved, so 0 means no experience.
 export const years = ['0', '1', '2', '3', '4', '5+'];
 export const roles = ['Top', 'Vers', 'Bottom'];
+// The Preference line asks only this, with no limits, give or receive, or years.
+const preferences = ['Top', 'Bottom', 'Vers', 'Side', 'Power top', 'Power bottom'];
 export const intensities = ['Soft', 'Medium', 'Intense', 'Super intense'];
 
 // Some people only want these as punishment, so they get a Punishment only button.
@@ -39,6 +41,7 @@ export interface Kink {
   role: boolean;
   intensity: boolean;
   punishment: boolean;
+  preferences?: string[];
   times?: string[];
   hands?: string[];
 }
@@ -55,7 +58,7 @@ const group = (title: string, names: string[], intro?: string): KinkGroup => ({
   intro,
   kinks: names.map((raw) => {
     const name = raw.replace('*', '');
-    return { id: `${title}-${name}`.toLowerCase().replace(/[^a-z]+/g, '-'), name, role: raw.endsWith('*'), intensity: intensityKinks.includes(name), punishment: punishmentKinks.includes(name), times: timeKinks[name], hands: handKinks[name] };
+    return { id: `${title}-${name}`.toLowerCase().replace(/[^a-z]+/g, '-'), name, role: raw.endsWith('*'), intensity: intensityKinks.includes(name), punishment: punishmentKinks.includes(name), times: timeKinks[name], hands: handKinks[name], preferences: name === 'Preference' ? preferences : undefined };
   }),
 });
 
@@ -65,7 +68,7 @@ export const groups: KinkGroup[] = [
   group('Bondage', ['Cuffs or restraints', 'Rope', 'Blindfold or hood', 'Gag', 'Placed in a kennel', 'Being left tied up, with him nearby']),
   group('Impact', ['Hand spanking', 'Paddle', 'Flogger', 'Belt', 'Cane', 'Marks that fade']),
   group('Sensation', ['Nipple play', 'Hot wax', 'Ice', 'Food play', 'Electro play', 'Needle play', 'Hook suspension', 'Tickling', 'Cock and ball play']),
-  group('Sex', ['Kissing', 'Oral*', 'Topping*', 'Bottoming*', 'Rimming*', 'Toys*', 'Fisting*', 'Rough sex*']),
+  group('Sex', ['Preference', 'Kissing', 'Oral*', 'Rimming*', 'Toys*', 'Fisting*', 'Rough sex*']),
   group('Body Fluids and Scent', ['Spit*', 'Sniffing armpits*', 'Sniffing balls*', 'Water sports on the body*', 'Water sports in the mouth*', 'Water sports, drinking it*', 'Cum on the body*', 'Blood*']),
   group('Gear and Scenes', ['Leather*', 'Rubber*', 'Pup play', 'Handler', 'Primal play*', 'Role play', 'Service, such as cooking or cleaning']),
   group('Other People and Privacy', ['Other people watching', 'Other people joining*', 'Play in a club or public play space', 'Photos', 'Video', 'Marks that are permanent']),
@@ -114,10 +117,9 @@ export const sampleComments: Record<string, string[]> = {
   'Hook suspension': ['Watching only', 'Only with somebody trained', 'New, sterile hooks only', 'Feet stay on the floor'],
   Tickling: ['A minute or two', 'Up to 10 minutes', 'Not my feet', 'Not while I am tied up'],
   'Cock and ball play': ['No hitting', 'No tying', 'Start soft and build up'],
+  Preference: ['With a condom', 'After we talk about testing', 'Only with somebody I know', 'Start slow', 'Lots of lube', 'I need time to get ready'],
   Kissing: ['As much as you want', 'Only with somebody I know', 'No tongue'],
   Oral: ['With a condom', 'After we talk about testing', 'Not too deep', 'No finishing in the mouth'],
-  Topping: ['With a condom', 'After we talk about testing', 'Only with somebody I know'],
-  Bottoming: ['With a condom', 'After we talk about testing', 'Start slow', 'Lots of lube', 'I need time to get ready'],
   Rimming: ['Fresh from the shower', 'After we talk about testing', 'Only with somebody I know'],
   Toys: ['Small only', 'Medium', 'Large', 'I bring my own', 'Clean them or cover them first'],
   Fisting: ['Go slow', 'Lots of lube', 'Gloves on', 'Only with somebody who has done it'],

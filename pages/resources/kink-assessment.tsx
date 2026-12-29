@@ -25,6 +25,7 @@ interface Answer {
   time?: string;
   hands?: string;
   punishment?: boolean;
+  preferences?: string[];
   comment?: string;
 }
 type Answers = Record<string, Answer>;
@@ -32,11 +33,12 @@ type Fields = Record<string, string>;
 type Tab = 'assessment' | 'contract';
 
 const allKinks = groups.flatMap((g) => g.kinks);
-const hasAnswer = (a?: Answer) => Boolean(a && (a.limit || a.give || a.receive || a.years !== undefined || a.role || a.intensity || a.time || a.hands || a.punishment || a.comment?.trim()));
+const hasAnswer = (a?: Answer) => Boolean(a && (a.limit || a.give || a.receive || a.years !== undefined || a.role || a.intensity || a.time || a.hands || a.punishment || a.preferences?.length || a.comment?.trim()));
 
 const yearsText = (n: number) => (n === 0 ? 'no experience' : n === 1 ? '1 year of experience' : `${n === 5 ? '5 or more' : n} years of experience`);
 
-function describe(a: Answer) {
+function describe(a: Answer, kink: Kink) {
+  if (kink.preferences) return [...(a.preferences ?? []), a.comment?.trim()].filter(Boolean).join(', ');
   const direction = [a.give && 'give', a.receive && 'receive'].filter(Boolean).join(' and ');
   return [
     a.limit ?? 'Limits not marked, so it is a no until we talk',
@@ -57,7 +59,7 @@ function assessmentText(answers: Answers, fields: Fields) {
   lines.push('', 'MY RULES', fields.rules?.trim() || 'None written yet');
   for (const g of groups) {
     const done = g.kinks.filter((k) => hasAnswer(answers[k.id]));
-    if (done.length) lines.push('', g.title.toUpperCase(), ...done.map((k) => `${k.name}: ${describe(answers[k.id])}`));
+    if (done.length) lines.push('', g.title.toUpperCase(), ...done.map((k) => `${k.name}: ${describe(answers[k.id], k)}`));
   }
   const blank = allKinks.filter((k) => !hasAnswer(answers[k.id]));
   if (blank.length) lines.push('', 'LEFT BLANK (blank means no until we talk)', blank.map((k) => k.name).join('; '));
@@ -107,6 +109,19 @@ function KinkRow({ kink, answer, update }: { kink: Kink; answer: Answer; update:
   return (
     <fieldset className="border-t border-[#3E6830] py-5">
       <legend className="float-left mb-3 w-full font-bold text-[#CCDEE0]">{kink.name}</legend>
+      {kink.preferences ? (
+        <div className="clear-both">
+          <p className="mb-3 text-[#C0BFBC]">Pick all that fit. Side means you don&rsquo;t top or bottom. Anything you don&rsquo;t pick is a no until you talk.</p>
+          <div className="flex flex-wrap gap-2">
+            {kink.preferences.map((name) => {
+              const picked = answer.preferences ?? [];
+              const on = picked.includes(name);
+              return <Choice key={name} on={on} onClick={() => update({ preferences: on ? picked.filter((p) => p !== name) : [...picked, name] })}>{name}</Choice>;
+            })}
+          </div>
+        </div>
+      ) : (
+        <>
       <div className="clear-both flex flex-wrap gap-2">
         {limits.map((limit) => (
           <Choice key={limit} on={answer.limit === limit} onClick={() => update({ limit: answer.limit === limit ? undefined : limit })}>{limit}</Choice>
@@ -132,6 +147,8 @@ function KinkRow({ kink, answer, update }: { kink: Kink; answer: Answer; update:
           ))}
         </div>
       </div>
+        </>
+      )}
       {kink.hands ? (
         <div className="mt-3 flex flex-wrap items-center gap-2">
           <span className="w-full text-xs text-[#C0BFBC] sm:w-auto">Most hands</span>
@@ -227,7 +244,7 @@ function PrintSheet({ tab, blank, answers, fields, blanks }: { tab: Tab; blank: 
             {shown.map((k) => (
               <p key={k.id} className="kink-line">
                 <strong>{k.name}:</strong>{' '}
-                {blank ? <>Hard limit | Soft limit | No limit &nbsp; G / R &nbsp; {years.join(' ')}{k.role ? <> &nbsp; T / V / B</> : null}{k.punishment ? <> &nbsp; Punishment only</> : null}{k.hands ? <><br />Most hands: {k.hands.join(' / ')}</> : null}{k.times ? <><br />Most time: {k.times.join(' / ')}</> : null}{k.intensity ? <><br />Most intensity: {intensities.join(' / ')}</> : null}<br />Comment: {line(66)}</> : describe(answers[k.id])}
+                {blank && k.preferences ? <>{k.preferences.join(' / ')}<br />Comment: {line(66)}</> : blank ? <>Hard limit | Soft limit | No limit &nbsp; G / R &nbsp; {years.join(' ')}{k.role ? <> &nbsp; T / V / B</> : null}{k.punishment ? <> &nbsp; Punishment only</> : null}{k.hands ? <><br />Most hands: {k.hands.join(' / ')}</> : null}{k.times ? <><br />Most time: {k.times.join(' / ')}</> : null}{k.intensity ? <><br />Most intensity: {intensities.join(' / ')}</> : null}<br />Comment: {line(66)}</> : describe(answers[k.id], k)}
               </p>
             ))}
           </section>
