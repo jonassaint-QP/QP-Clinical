@@ -142,6 +142,13 @@ export const sampleComments: Record<string, string[]> = {
   'Where he sleeps': ['In the bed', 'On the floor with a mat', 'In a kennel with the door unlocked', 'In his own room'],
 };
 
+// Some people only want these as punishment, and some never do.
+const punishmentKinks = [
+  'Kneeling', 'Orgasm control', 'Chastity', 'Being called names', 'Humiliation', 'Public humiliation', 'Gag', 'Placed in a kennel',
+  'Hand spanking', 'Paddle', 'Flogger', 'Belt', 'Cane',
+];
+for (const name of punishmentKinks) sampleComments[name] = ['Only as punishment', 'Never as punishment', ...sampleComments[name]];
+
 export const closingQuestions = [
   { id: 'lasting', label: 'Anything else that lasts the whole time' },
   { id: 'other', label: "Anything else I want, or don't want" },
