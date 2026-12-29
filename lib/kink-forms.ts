@@ -11,6 +11,12 @@ export const years = ['0', '1', '2', '3', '4', '5+'];
 export const roles = ['Top', 'Vers', 'Bottom'];
 export const intensities = ['Soft', 'Medium', 'Intense', 'Super intense'];
 
+// Some people only want these as punishment, so they get a Punishment only button.
+const punishmentKinks = [
+  'Kneeling', 'Orgasm control', 'Chastity', 'Being called names', 'Humiliation', 'Public humiliation', 'Gag', 'Placed in a kennel',
+  'Hand spanking', 'Paddle', 'Flogger', 'Belt', 'Cane',
+];
+
 // These kinks are about how long, so they ask for the most time. Some of them can run for hours.
 const short = ['10 minutes', '20 minutes', '1 hour', 'Longer'];
 const long = ['10 minutes', '1 hour', '3 hours', '6 hours', 'Longer'];
@@ -32,6 +38,7 @@ export interface Kink {
   name: string;
   role: boolean;
   intensity: boolean;
+  punishment: boolean;
   times?: string[];
   hands?: string[];
 }
@@ -48,7 +55,7 @@ const group = (title: string, names: string[], intro?: string): KinkGroup => ({
   intro,
   kinks: names.map((raw) => {
     const name = raw.replace('*', '');
-    return { id: `${title}-${name}`.toLowerCase().replace(/[^a-z]+/g, '-'), name, role: raw.endsWith('*'), intensity: intensityKinks.includes(name), times: timeKinks[name], hands: handKinks[name] };
+    return { id: `${title}-${name}`.toLowerCase().replace(/[^a-z]+/g, '-'), name, role: raw.endsWith('*'), intensity: intensityKinks.includes(name), punishment: punishmentKinks.includes(name), times: timeKinks[name], hands: handKinks[name] };
   }),
 });
 
@@ -142,12 +149,7 @@ export const sampleComments: Record<string, string[]> = {
   'Where he sleeps': ['In the bed', 'On the floor with a mat', 'In a kennel with the door unlocked', 'In his own room'],
 };
 
-// Some people only want these as punishment, and some never do.
-const punishmentKinks = [
-  'Kneeling', 'Orgasm control', 'Chastity', 'Being called names', 'Humiliation', 'Public humiliation', 'Gag', 'Placed in a kennel',
-  'Hand spanking', 'Paddle', 'Flogger', 'Belt', 'Cane',
-];
-for (const name of punishmentKinks) sampleComments[name] = ['Only as punishment', 'Never as punishment', ...sampleComments[name]];
+for (const name of punishmentKinks) sampleComments[name] = ['Never as punishment', ...sampleComments[name]];
 
 export const closingQuestions = [
   { id: 'lasting', label: 'Anything else that lasts the whole time' },
