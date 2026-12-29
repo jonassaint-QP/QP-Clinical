@@ -69,6 +69,9 @@ const notes: Record<string, string> = {
   Poppers: 'Never use poppers with erection pills, such as Viagra or Cialis. Together, they can kill you. Never swallow poppers, and keep them away from flames.',
   'Full-body wrapping': 'Never cover the face. You can overheat fast. Keep safety scissors close, and never leave somebody wrapped up alone.',
   'Rope suspension': 'A fall or a pinched nerve can do lasting harm. Only do this with somebody trained, and keep safety scissors close.',
+  'Hook suspension': 'A fall or an infection can do lasting harm. Only do this with somebody trained, with new, sterile hooks.',
+  'Electro play': 'Keep it below the waist, and never across the chest. Never do this if you have a heart problem, a pacemaker or another device in your body.',
+  Blood: 'Blood can pass on HIV and hepatitis. Talk about testing first, and never share anything that breaks the skin.',
   Whips: 'A whip can cut skin and hurt eyes. Only do this with somebody who has practiced.',
   'Face slapping': 'Stay away from the eyes, ears, jaw and neck.',
   'Knife play': 'Talk first about whether the blade ever breaks the skin. Keep it away from the neck.',
@@ -213,6 +216,8 @@ for (const name of punishmentKinks) sampleComments[name] = ['Never as punishment
 
 // These go at the top, so somebody holding the printout in a play space sees them first.
 export const topQuestions: { id: string; label: string; hint?: string }[] = [
+  { id: 'stop', label: 'My stop word', hint: 'Everything stops when somebody says it, every time.' },
+  { id: 'signal', label: "My signal if I can't talk", hint: 'Pick something you can do with a gag in or your hands tied, such as dropping a ball.' },
   { id: 'time', label: 'The time I have', hint: 'Write when you can start and when you have to be done, such as 6 to 2.' },
   { id: 'faith', label: 'Prayer times, fasting or holy days', hint: "Some prayers happen at set times, such as dawn and dusk, and they can't be moved. Write down the times, so you can plan around them together." },
 ];

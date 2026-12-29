@@ -403,12 +403,14 @@ export default function KinkAssessmentPage() {
       .map((k) => (answers[k.id].comment?.trim() ? `${k.name} (${answers[k.id].comment?.trim()})` : k.name)).join('; ');
     setBlanks((old) => ({
       ...old,
+      stop: fields.stop?.trim() || old.stop || '',
+      signal: fields.signal?.trim() || old.signal || '',
       myRules: fields.rules?.trim() || old.myRules || '',
       myHard: [list('Hard limit'), list('Fantasy only') && `Fantasy only, so a no: ${list('Fantasy only')}`].filter(Boolean).join('; ') || old.myHard || '',
       mySoft: list('Soft limit') || old.mySoft || '',
       lasting: fields.lasting?.trim() || old.lasting || '',
     }));
-    setMessage('Your rules, hard limits and soft limits are in the contract now.');
+    setMessage('Your stop word, signal, rules, hard limits and soft limits are in the contract now.');
   };
 
   const clearAll = () => {
