@@ -293,7 +293,7 @@ function PrintSheet({ tab, blank, answers, fields, blanks }: { tab: Tab; blank: 
             {shown.map((k) => (
               <p key={k.id} className="kink-line">
                 <strong>{k.name}:</strong>{' '}
-                {blank && k.preferences ? <>{k.preferences.join(' / ')}<br />Comment: {line(66)}</> : blank ? <>Hard limit | Soft limit | No limit &nbsp; {k.direction ? <>G / R &nbsp;</> : null} {years.join(' ')}{k.punishment ? <> &nbsp; Punishment only</> : null}{k.ownership ? <><br />{k.ownership} {ownershipAnswers.join(' / ')}</> : null}{k.hands ? <><br />Most hands: {k.hands.join(' / ')}</> : null}{k.times ? <><br />Most time: {k.times.join(' / ')}</> : null}{k.intensity ? <><br />Most intensity: {intensities.join(' / ')}</> : null}<br />Comment: {line(66)}</> : describe(answers[k.id], k)}
+                {blank && k.preferences ? <>{k.preferences.join(' / ')}<br />Comment: {line(66)}</> : blank ? <>{limits.join(' | ')} &nbsp; {k.direction ? <>G / R &nbsp;</> : null} {years.join(' ')}{k.punishment ? <> &nbsp; Punishment only</> : null}{k.ownership ? <><br />{k.ownership} {ownershipAnswers.join(' / ')}</> : null}{k.hands ? <><br />Most hands: {k.hands.join(' / ')}</> : null}{k.times ? <><br />Most time: {k.times.join(' / ')}</> : null}{k.intensity ? <><br />Most intensity: {intensities.join(' / ')}</> : null}<br />Comment: {line(66)}</> : describe(answers[k.id], k)}
               </p>
             ))}
           </section>
@@ -306,7 +306,7 @@ function PrintSheet({ tab, blank, answers, fields, blanks }: { tab: Tab; blank: 
         </section>
       ) : null}
       <h2>Choking</h2>
-      <p>There is no safe way to choke somebody.</p>
+      <p>Choking means pressing on the neck. There is no safe way to choke somebody.</p>
       {closingQuestions.map((q) => (blank || fields[q.id]?.trim() ? (
         <section key={q.id}>
           <h2>{q.label}</h2>
@@ -404,7 +404,7 @@ export default function KinkAssessmentPage() {
     setBlanks((old) => ({
       ...old,
       myRules: fields.rules?.trim() || old.myRules || '',
-      myHard: list('Hard limit') || old.myHard || '',
+      myHard: [list('Hard limit'), list('Fantasy only') && `Fantasy only, so a no: ${list('Fantasy only')}`].filter(Boolean).join('; ') || old.myHard || '',
       mySoft: list('Soft limit') || old.mySoft || '',
       lasting: fields.lasting?.trim() || old.lasting || '',
     }));
@@ -465,6 +465,7 @@ export default function KinkAssessmentPage() {
           .print-sheet p, .contract-section { margin-bottom: 4pt; overflow-wrap: anywhere; }
           .print-sheet .kink-line { break-inside: avoid; }
           .print-sheet .keep-lines, .print-sheet u { white-space: pre-line; }
+          .print-sheet .contract-section { line-height: 1.28; margin-bottom: 3pt; }
           .print-sheet .signatures { margin-top: 12pt; }
           .print-sheet .print-top { border: 1.5pt solid #153009; padding: 6pt 8pt 2pt; margin: 6pt 0; font-size: 12pt; }
           .print-sheet .fine { font-size: 9pt; }
@@ -520,6 +521,7 @@ export default function KinkAssessmentPage() {
                   <p><strong className="text-[#CCDEE0]">Hard limit</strong> means no. Nobody asks about it.</p>
                   <p><strong className="text-[#CCDEE0]">Soft limit</strong> means not right now. Leave it alone on day one. Later on, you can say, Hey, can we try this? You always ask first.</p>
                   <p><strong className="text-[#CCDEE0]">No limit</strong> means I&rsquo;m good with all of it. If you pick it for needle play, he can do whatever he wants with needle play, and only needle play. If you pick it on every line, that&rsquo;s blanket no limits: you&rsquo;re good with all the kinks, and he can do whatever he wants. You never have to offer that to anybody. Your rules still count, and the stop word still works every time.</p>
+                  <p><strong className="text-[#CCDEE0]">Fantasy only</strong> means I like to think about it or talk about it, but I don&rsquo;t want to do it. Treat it like a no.</p>
                 </section>
 
                 <section className="space-y-4">
