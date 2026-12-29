@@ -13,6 +13,8 @@ import type { Kink, Limit } from '../../lib/kink-forms';
 // saving, which keeps it in this browser only (localStorage). Don't add tracking or a form post
 // without changing the privacy note on the page.
 const saveKey = 'qp-kink-forms';
+// Saved answers last two weeks from the last change (Joshua, December 29, 2026).
+const saveFor = 14 * 24 * 60 * 60 * 1000;
 
 const description =
   'A kink assessment you can fill out online, print or email, plus a sample power exchange contract. For adults only.';
@@ -350,7 +352,7 @@ export default function KinkAssessmentPage() {
   useEffect(() => {
     if (!saving) return;
     try {
-      localStorage.setItem(saveKey, JSON.stringify({ answers, fields, blanks }));
+      localStorage.setItem(saveKey, JSON.stringify({ at: Date.now(), answers, fields, blanks }));
     } catch {
       setSaving(false);
       setSaveNote("This browser won't save your answers. Print them or email them before you leave.");
@@ -363,6 +365,11 @@ export default function KinkAssessmentPage() {
     try {
       const saved = JSON.parse(localStorage.getItem(saveKey) ?? 'null');
       if (!saved) return;
+      if (!(Date.now() - saved.at < saveFor)) {
+        localStorage.removeItem(saveKey);
+        setSaveNote('Your saved answers were more than two weeks old, so we deleted them from this device.');
+        return;
+      }
       setAnswers(saved.answers ?? {});
       setFields(saved.fields ?? {});
       setBlanks(saved.blanks ?? {});
@@ -479,7 +486,7 @@ export default function KinkAssessmentPage() {
       ) : (
         <p>This is a long form, so you don&rsquo;t have to finish it in one sitting. Turn on saving, and your answers stay on this device. We never see them.</p>
       )}
-      <p className="mt-2 text-sm">Anybody who uses this device and browser could open them, so don&rsquo;t save on a shared one. Some phones clear saved answers after about a week. A private window won&rsquo;t keep them.</p>
+      <p className="mt-2 text-sm">Anybody who uses this device and browser could open them, so don&rsquo;t save on a shared one. You have two weeks from your last change to come back. After that, this page won&rsquo;t open them and deletes them the next time you visit. Some phones clear them sooner, after about a week. A private window won&rsquo;t keep them.</p>
       <button type="button" className="btn-somatic-secondary mt-4" onClick={saving ? stopSaving : startSaving}>{saving ? 'Stop Saving and Delete the Saved Copy' : 'Save on This Device'}</button>
       <p role="status" className="mt-3 text-[#CCDEE0]">{saveNote}</p>
     </section>
