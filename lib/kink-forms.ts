@@ -8,7 +8,6 @@ export type Limit = 'Hard limit' | 'Soft limit' | 'No limit';
 export const limits: Limit[] = ['Hard limit', 'Soft limit', 'No limit'];
 // Years of practice. The place in the list is the number saved, so 0 means no experience.
 export const years = ['0', '1', '2', '3', '4', '5+'];
-export const roles = ['Top', 'Vers', 'Bottom'];
 // The Preference line asks only this, with no limits, give or receive, or years.
 const preferences = ['Top', 'Bottom', 'Vers', 'Side', 'Power top', 'Power bottom'];
 export const intensities = ['Soft', 'Medium', 'Intense', 'Super intense'];
@@ -38,7 +37,7 @@ const intensityKinks = [
 export interface Kink {
   id: string;
   name: string;
-  role: boolean;
+  direction: boolean;
   intensity: boolean;
   punishment: boolean;
   preferences?: string[];
@@ -70,13 +69,17 @@ const notes: Record<string, string> = {
   'Cruising spots, such as parks and truck stops': "These are public places. Sex there can get you arrested, and people passing by didn't agree to see it.",
 };
 
-// A * after the name means the line also asks top, vers or bottom.
+// Give and receive don't fit these.
+const noDirection = [
+  'Play spaces, such as bathhouses and sex clubs', 'Cruising spots, such as parks and truck stops', 'Photos', 'Video',
+  'No showers', 'No deodorant', 'No tobacco or vaping', 'No alcohol or other drugs', 'Where he sleeps',
+];
+
 const group = (title: string, names: string[], intro?: string): KinkGroup => ({
   title,
   intro,
-  kinks: names.map((raw) => {
-    const name = raw.replace('*', '');
-    return { id: `${title}-${name}`.toLowerCase().replace(/[^a-z]+/g, '-'), name, role: raw.endsWith('*'), intensity: intensityKinks.includes(name), punishment: punishmentKinks.includes(name), times: timeKinks[name], hands: handKinks[name], preferences: name === 'Preference' ? preferences : undefined, note: notes[name], ownership: ownershipQuestions[name] };
+  kinks: names.map((name) => {
+    return { id: `${title}-${name}`.toLowerCase().replace(/[^a-z]+/g, '-'), name, direction: !noDirection.includes(name), intensity: intensityKinks.includes(name), punishment: punishmentKinks.includes(name), times: timeKinks[name], hands: handKinks[name], preferences: name === 'Preference' ? preferences : undefined, note: notes[name], ownership: ownershipQuestions[name] };
   }),
 });
 
@@ -86,10 +89,10 @@ export const groups: KinkGroup[] = [
   group('Bondage', ['Cuffs or restraints', 'Rope', 'Blindfold or hood', 'Gag', 'Placed in a kennel', 'Being left tied up, with him nearby']),
   group('Impact', ['Hand spanking', 'Paddle', 'Flogger', 'Belt', 'Cane', 'Marks that fade']),
   group('Sensation', ['Nipple play', 'Hot wax', 'Ice', 'Food play', 'Electro play', 'Needle play', 'Hook suspension', 'Tickling', 'Cock and ball play']),
-  group('Sex', ['Preference', 'Kissing', 'Oral*', 'Rimming*', 'Toys*', 'Fisting*', 'Rough sex*']),
-  group('Body Fluids and Scent', ['Spit*', 'Sniffing armpits*', 'Sniffing balls*', 'Water sports on the body*', 'Water sports in the mouth*', 'Water sports, drinking it*', 'Cum on the body*', 'Cum in the mouth*', 'Swallowing cum*', 'Blood*']),
-  group('Gear and Scenes', ['Leather*', 'Rubber*', 'Pup play', 'Handler', 'Primal play*', 'Role play', 'Service, such as cooking or cleaning']),
-  group('Other People and Privacy', ['Other people watching', 'Other people joining*', 'Play spaces, such as bathhouses and sex clubs', 'Cruising spots, such as parks and truck stops', 'Photos', 'Video', 'Marks that are permanent']),
+  group('Sex', ['Preference', 'Kissing', 'Oral', 'Rimming', 'Toys', 'Fisting', 'Rough sex']),
+  group('Body Fluids and Scent', ['Spit', 'Sniffing armpits', 'Sniffing balls', 'Water sports on the body', 'Water sports in the mouth', 'Water sports, drinking it', 'Cum on the body', 'Cum in the mouth', 'Swallowing cum', 'Blood']),
+  group('Gear and Scenes', ['Leather', 'Rubber', 'Pup play', 'Handler', 'Primal play', 'Role play', 'Service, such as cooking or cleaning']),
+  group('Other People and Privacy', ['Other people watching', 'Other people joining', 'Play spaces, such as bathhouses and sex clubs', 'Cruising spots, such as parks and truck stops', 'Photos', 'Video', 'Marks that are permanent']),
   group(
     'Before You Walk In',
     ['No showers', 'No deodorant', 'No tobacco or vaping', 'No alcohol or other drugs', 'Wearing a collar the whole time', 'Where he sleeps'],
@@ -201,7 +204,7 @@ export const contractSections: { title: string; text: string }[] = [
   { title: 'Why we are doing this.', text: 'What each of us wants from this: {why+}' },
   { title: 'When and where.', text: 'It starts {start} and ends {end}, when all of the power goes back. It counts only in these places: {places+}' },
   { title: 'What is given.', text: 'Anything that lasts more than 12 hours, such as no showers, gets talked about before we start: {lasting+} Before anything new, the dominant says what is going to happen and waits for a yes. The dominant promises: {promises+} Inside that time and place, the dominant decides: {decides+}' },
-  { title: 'What is kept.', text: 'The submissive always keeps their phone, keys, medicine, ID and way home. Somebody we trust knows where we are. That person is {trusted}.' },
+  { title: 'What is kept.', text: 'The submissive always keeps their phone, keys, medicine, ID, prayer times and way home. Somebody we trust knows where we are. That person is {trusted}.' },
   { title: 'What we need to know.', text: 'We tell each other about our health, our injuries, our triggers, our STI status and how we will have safer sex. We both stay sober enough to notice trouble.' },
   { title: 'Rules.', text: 'Fill out the Kink Assessment first, and bring your answers here. A rule is not up for discussion. My rules: {myRules+} Your rules: {yourRules+}' },
   { title: 'Hard limits.', text: 'A hard limit is a no. Mine: {myHard+} Yours: {yourHard+}' },

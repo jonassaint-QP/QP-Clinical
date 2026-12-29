@@ -5,7 +5,7 @@ import type { GetStaticProps } from 'next';
 import { ClinicalShell } from '../../components/ClinicalShell';
 import { isLive } from '../../lib/blog';
 import {
-  blankLabels, chokingText, closingQuestions, contractSections, groups, intensities, kinkFormsDate, limits, ownershipAnswers, ownershipNote, roles, sampleComments, topQuestions, years,
+  blankLabels, chokingText, closingQuestions, contractSections, groups, intensities, kinkFormsDate, limits, ownershipAnswers, ownershipNote, sampleComments, topQuestions, years,
 } from '../../lib/kink-forms';
 import type { Kink, Limit } from '../../lib/kink-forms';
 
@@ -20,7 +20,6 @@ interface Answer {
   give?: boolean;
   receive?: boolean;
   years?: number;
-  role?: string;
   intensity?: string;
   time?: string;
   hands?: string;
@@ -34,7 +33,7 @@ type Fields = Record<string, string>;
 type Tab = 'assessment' | 'contract';
 
 const allKinks = groups.flatMap((g) => g.kinks);
-const hasAnswer = (a?: Answer) => Boolean(a && (a.limit || a.give || a.receive || a.years !== undefined || a.role || a.intensity || a.time || a.hands || a.punishment || a.preferences?.length || a.ownership || a.comment?.trim()));
+const hasAnswer = (a?: Answer) => Boolean(a && (a.limit || a.give || a.receive || a.years !== undefined || a.intensity || a.time || a.hands || a.punishment || a.preferences?.length || a.ownership || a.comment?.trim()));
 
 const yearsText = (n: number) => (n === 0 ? 'no experience' : n === 1 ? '1 year of experience' : `${n === 5 ? '5 or more' : n} years of experience`);
 
@@ -44,7 +43,6 @@ function describe(a: Answer, kink: Kink) {
   return [
     a.limit ?? 'Limits not marked, so it is a no until we talk',
     direction,
-    a.role?.toLowerCase(),
     a.punishment && 'punishment only',
     a.ownership ? `giving up ownership: ${a.ownership.toLowerCase()}` : '',
     a.hands ? (a.hands === 'Fingers only' ? 'fingers only' : `up to ${a.hands}`) : '',
@@ -140,18 +138,13 @@ function KinkRow({ kink, answer, update }: { kink: Kink; answer: Answer; update:
         ))}
       </div>
       <div className="mt-3 flex flex-wrap items-center gap-x-6 gap-y-3">
+        {kink.direction ? (
         <div className="flex gap-2">
           <Choice on={Boolean(answer.give)} onClick={() => update({ give: !answer.give })}>Give</Choice>
           <Choice on={Boolean(answer.receive)} onClick={() => update({ receive: !answer.receive })}>Receive</Choice>
         </div>
-        {kink.punishment ? <Choice on={Boolean(answer.punishment)} onClick={() => update({ punishment: !answer.punishment })}>Punishment only</Choice> : null}
-        {kink.role ? (
-          <div className="flex gap-2">
-            {roles.map((role) => (
-              <Choice key={role} on={answer.role === role} onClick={() => update({ role: answer.role === role ? undefined : role })}>{role}</Choice>
-            ))}
-          </div>
         ) : null}
+        {kink.punishment ? <Choice on={Boolean(answer.punishment)} onClick={() => update({ punishment: !answer.punishment })}>Punishment only</Choice> : null}
         <div className="flex flex-wrap items-center gap-2">
           <span className="w-full text-xs text-[#C0BFBC] sm:w-auto">Years of experience</span>
           {years.map((name, i) => (
@@ -289,7 +282,7 @@ function PrintSheet({ tab, blank, answers, fields, blanks }: { tab: Tab; blank: 
       <h2>My Rules</h2>
       <p className="keep-lines">{(!blank && fields.rules?.trim()) || `${line(80)}\n${line(80)}\n${line(80)}`}</p>
       {blank ? (
-        <p className="fine">Circle one limit on each line. G means give and R means receive. The numbers are years of experience, and 0 means none. T, V and B mean top, vers and bottom. Blank means no until you talk.</p>
+        <p className="fine">Circle one limit on each line. G means give and R means receive. The numbers are years of experience, and 0 means none. Blank means no until you talk.</p>
       ) : null}
       {groups.map((g) => {
         const shown = blank ? g.kinks : g.kinks.filter((k) => hasAnswer(answers[k.id]));
@@ -300,7 +293,7 @@ function PrintSheet({ tab, blank, answers, fields, blanks }: { tab: Tab; blank: 
             {shown.map((k) => (
               <p key={k.id} className="kink-line">
                 <strong>{k.name}:</strong>{' '}
-                {blank && k.preferences ? <>{k.preferences.join(' / ')}<br />Comment: {line(66)}</> : blank ? <>Hard limit | Soft limit | No limit &nbsp; G / R &nbsp; {years.join(' ')}{k.role ? <> &nbsp; T / V / B</> : null}{k.punishment ? <> &nbsp; Punishment only</> : null}{k.ownership ? <><br />{k.ownership} {ownershipAnswers.join(' / ')}</> : null}{k.hands ? <><br />Most hands: {k.hands.join(' / ')}</> : null}{k.times ? <><br />Most time: {k.times.join(' / ')}</> : null}{k.intensity ? <><br />Most intensity: {intensities.join(' / ')}</> : null}<br />Comment: {line(66)}</> : describe(answers[k.id], k)}
+                {blank && k.preferences ? <>{k.preferences.join(' / ')}<br />Comment: {line(66)}</> : blank ? <>Hard limit | Soft limit | No limit &nbsp; {k.direction ? <>G / R &nbsp;</> : null} {years.join(' ')}{k.punishment ? <> &nbsp; Punishment only</> : null}{k.ownership ? <><br />{k.ownership} {ownershipAnswers.join(' / ')}</> : null}{k.hands ? <><br />Most hands: {k.hands.join(' / ')}</> : null}{k.times ? <><br />Most time: {k.times.join(' / ')}</> : null}{k.intensity ? <><br />Most intensity: {intensities.join(' / ')}</> : null}<br />Comment: {line(66)}</> : describe(answers[k.id], k)}
               </p>
             ))}
           </section>
