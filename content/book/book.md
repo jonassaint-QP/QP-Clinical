@@ -1,14 +1,14 @@
 ---
 title: Pathways to Presence
-subtitle: Mapping the Queer Territory of Trauma, Neurodivergence, and Radical Self-Acceptance
-author: Joshua S. Jonassaint
-credentials: RSW, LCSW
-description: Read excerpts from Pathways to Presence, a book on queer trauma, neurodivergence, and radical self-acceptance by therapist Joshua S. Jonassaint.
+subtitle: Mapping the Queer Territory of Trauma, Neurodivergence, and Radical Acceptance
+author: Joshua Jonassaint
+credentials: LCSW
+description: Read excerpts from Pathways to Presence, a book on queer trauma, neurodivergence, and radical acceptance by therapist Joshua Jonassaint.
 status: Coming soon
 buyUrl:
 buyLabel:
-cover:
-coverAlt:
+cover: /images/pathways-to-presence-cover.jpg
+coverAlt: Book cover of Pathways to Presence by Joshua Jonassaint, LCSW. Alex stands on a dirt path with a leather jacket over one shoulder and a map in hand, looking toward sunlight breaking through storm clouds.
 draft: false
 ---
 
