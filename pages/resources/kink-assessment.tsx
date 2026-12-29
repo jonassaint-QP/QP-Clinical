@@ -500,6 +500,7 @@ export default function KinkAssessmentPage() {
                   {closingQuestions.map((q) => (
                     <label key={q.id} className="block font-bold text-[#CCDEE0]">
                       {q.label}
+                      {q.hint ? <span className="mt-1 block text-sm font-normal text-[#C0BFBC]">{q.hint}</span> : null}
                       <textarea rows={3} value={fields[q.id] ?? ''} onChange={(e) => setField(q.id, e.target.value)} className={`mt-2 block w-full font-normal ${inputClass}`} />
                     </label>
                   ))}

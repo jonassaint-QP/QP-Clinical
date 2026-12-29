@@ -64,6 +64,8 @@ export const ownershipNote = "This asks what you want. It isn't legal advice. Bl
 
 // A short line under the kink's name.
 const notes: Record<string, string> = {
+  'No tobacco or vaping': 'If you use it every day, going without can make you feel bad. Tell your partner before you agree.',
+  'No alcohol or other drugs': "This never covers medicine you're prescribed. If you use every day, stopping all at once can make you very sick, so talk to a doctor before you agree. For people prescribed ADHD medication, disclosing substance use may put that prescription at risk. If you're in a position to find a doctor you can be honest with, that's the better choice.",
   'Play spaces, such as bathhouses and sex clubs': 'Everybody there came for this and knows what they might see.',
   'Cruising spots, such as parks and truck stops': "These are public places. Sex there can get you arrested, and people passing by didn't agree to see it.",
 };
@@ -90,7 +92,7 @@ export const groups: KinkGroup[] = [
   group('Other People and Privacy', ['Other people watching', 'Other people joining*', 'Play spaces, such as bathhouses and sex clubs', 'Cruising spots, such as parks and truck stops', 'Photos', 'Video', 'Marks that are permanent']),
   group(
     'Before You Walk In',
-    ['No showers', 'No deodorant', 'Wearing a collar the whole time', 'Where he sleeps'],
+    ['No showers', 'No deodorant', 'No tobacco or vaping', 'No alcohol or other drugs', 'Wearing a collar the whole time', 'Where he sleeps'],
     'Some things last longer than one scene. They follow him all weekend. Anything that lasts more than 12 hours should be talked about before he walks in the door, not after.',
   ),
 ];
@@ -166,16 +168,19 @@ export const sampleComments: Record<string, string[]> = {
   'Marks that are permanent': ['Small only', 'Only where clothes cover it', 'Only after a year together', 'I want a week to think first'],
   'No showers': ['One day', 'Two days', 'All weekend', 'Not before work'],
   'No deodorant': ['One day', 'Two days', 'All weekend', 'Not before work'],
+  'No tobacco or vaping': ["I don't use it", 'Only during the scene', 'All weekend', 'I need smoke breaks'],
+  'No alcohol or other drugs': ["I don't use any", 'Only during the scene', 'All weekend', 'I need to talk about this first'],
   'Wearing a collar the whole time': ['One night', 'All weekend', 'Off when I sleep', 'Off in public'],
   'Where he sleeps': ['In the bed', 'On the floor with a mat', 'In a kennel with the door unlocked', 'In his own room'],
 };
 
 for (const name of punishmentKinks) sampleComments[name] = ['Never as punishment', ...sampleComments[name]];
 
-export const closingQuestions = [
+export const closingQuestions: { id: string; label: string; hint?: string }[] = [
   { id: 'lasting', label: 'Anything else that lasts the whole time' },
   { id: 'other', label: "Anything else I want, or don't want" },
   { id: 'health', label: 'My health, injuries, triggers and medicines that matter here' },
+  { id: 'substances', label: 'What I use, such as tobacco, alcohol or other drugs, and what happens if I go without it', hint: "No shame here. Your partner needs to know so withdrawal doesn't surprise you both. Only write down what you're okay with somebody else having. You can say the rest out loud." },
   { id: 'trouble', label: "How you can tell I'm in trouble if I can't say it" },
   { id: 'aftercare', label: 'What helps me land afterward, or what aftercare looks like for me' },
 ];
