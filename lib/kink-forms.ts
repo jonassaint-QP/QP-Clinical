@@ -1,8 +1,8 @@
 // Wording for /resources/kink-assessment. It follows Joshua's two Google Docs, "Kink Assessment"
 // and "Sample Power Exchange Contract", in the BDSM:TPE Research folder. Change the Docs first.
 
-// The page goes live with the article "Total Power Exchange Needs an Exit".
-export const kinkFormsDate = '2027-01-07';
+// Joshua put the page up on December 29, 2026, ahead of the article "Total Power Exchange Needs an Exit".
+export const kinkFormsDate = '2026-12-29';
 
 export type Limit = 'Hard limit' | 'Soft limit' | 'No limit';
 export const limits: Limit[] = ['Hard limit', 'Soft limit', 'No limit'];

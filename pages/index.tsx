@@ -2,10 +2,13 @@
 import React from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
+import type { GetStaticProps } from 'next';
 import { ClinicalShell } from '../components/ClinicalShell';
 import { homeFaqs } from '../lib/faqs';
+import { isLive } from '../lib/blog';
+import { kinkFormsDate } from '../lib/kink-forms';
 
-export default function LandingPage() {
+export default function LandingPage({ showKinkForms }: { showKinkForms: boolean }) {
   const scrollToBookingWidget = () => {
     const widgetElement = document.getElementById('therapy-notes-widget');
     if (widgetElement) {
@@ -87,6 +90,11 @@ export default function LandingPage() {
               <p className="text-sm leading-relaxed text-[#C0BFBC]">
                 Kink-fluent, poly-affirming, and attachment-focused therapy that eliminates the "Ambiguity Tax" for non-traditional relational architectures.
               </p>
+              {showKinkForms ? (
+                <Link href="/resources/kink-assessment" className="mt-3 inline-block text-sm font-bold text-[#D3B127] hover:underline">
+                  Kink Assessment and Sample Contract →
+                </Link>
+              ) : null}
             </div>
             <div className="border border-[#3E6830] bg-[#153009] p-6 shadow-xl">
               <h2 className="mb-3 text-xl font-bold text-[#CBB26A]">Gender Story Prep</h2>
@@ -199,3 +207,6 @@ export default function LandingPage() {
     </ClinicalShell>
   );
 }
+
+// The link in the Relational Sovereignty box shows up the same day its page goes live.
+export const getStaticProps: GetStaticProps = async () => ({ props: { showKinkForms: isLive(kinkFormsDate) } });
