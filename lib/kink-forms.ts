@@ -6,13 +6,46 @@ export const kinkFormsDate = '2026-12-29';
 
 export type Limit = 'Hard limit' | 'Soft limit' | 'No limit';
 export const limits: Limit[] = ['Hard limit', 'Soft limit', 'No limit'];
-export const levels = ['No experience', 'Some', 'Moderate', 'A lot', 'Expert'];
+// Years of practice. The place in the list is the number saved, so 0 means no experience.
+export const years = ['0', '1', '2', '3', '4', '5+'];
 export const roles = ['Top', 'Vers', 'Bottom'];
+// The Preference line asks only this, with no limits, give or receive, or years.
+const preferences = ['Top', 'Bottom', 'Vers', 'Side', 'Power top', 'Power bottom'];
+export const intensities = ['Soft', 'Medium', 'Intense', 'Super intense'];
+
+// Some people only want these as punishment, so they get a Punishment only button.
+const punishmentKinks = [
+  'Kneeling', 'Orgasm control', 'Chastity', 'Being called names', 'Humiliation', 'Public humiliation', 'Gag', 'Placed in a kennel',
+  'Hand spanking', 'Paddle', 'Flogger', 'Belt', 'Cane',
+];
+
+// These kinks are about how long, so they ask for the most time. Some of them can run for hours.
+const short = ['10 minutes', '20 minutes', '1 hour', 'Longer'];
+const long = ['10 minutes', '1 hour', '3 hours', '6 hours', 'Longer'];
+const timeKinks: Record<string, string[]> = {
+  Kneeling: short, 'Cuffs or restraints': short, Rope: short, 'Blindfold or hood': short, Gag: short,
+  'Placed in a kennel': long, 'Being left tied up, with him nearby': short, 'Pup play': long,
+  'Hook suspension': long, Fisting: ['10 minutes', '30 minutes', '1 hour', '2 hours', 'Longer'],
+};
+const handKinks: Record<string, string[]> = { Fisting: ['Fingers only', '1 hand', '2 hands', '3 hands'] };
+
+// These kinks are about how hard, so they ask for the most intensity somebody can handle.
+const intensityKinks = [
+  'Being called names', 'Humiliation', 'Public humiliation', 'Hand spanking', 'Paddle', 'Flogger', 'Belt', 'Cane', 'Nipple play', 'Hot wax',
+  'Ice', 'Electro play', 'Needle play', 'Hook suspension', 'Tickling', 'Cock and ball play', 'Fisting', 'Rough sex', 'Primal play',
+];
 
 export interface Kink {
   id: string;
   name: string;
   role: boolean;
+  intensity: boolean;
+  punishment: boolean;
+  preferences?: string[];
+  note?: string;
+  ownership?: string;
+  times?: string[];
+  hands?: string[];
 }
 
 export interface KinkGroup {
@@ -21,13 +54,29 @@ export interface KinkGroup {
   kinks: Kink[];
 }
 
+// Photos and Video also ask this. It is about what somebody wants, not what the law says.
+export const ownershipAnswers = ['Yes', 'No', 'We share it'];
+const ownershipQuestions: Record<string, string> = {
+  Photos: 'Are you willing to give up ownership of the photos?',
+  Video: 'Are you willing to give up ownership of the video?',
+};
+export const ownershipNote = "This asks what you want. It isn't legal advice. Blank means no until you talk.";
+
+// A short line under the kink's name.
+const notes: Record<string, string> = {
+  'No tobacco or vaping': 'If you use it every day, going without can make you feel bad. Tell your partner before you agree.',
+  'No alcohol or other drugs': "This never covers medicine you're prescribed. If you use every day, stopping all at once can make you very sick, so talk to a doctor before you agree. For people prescribed ADHD medication, disclosing substance use may put that prescription at risk. If you're in a position to find a doctor you can be honest with, that's the better choice.",
+  'Play spaces, such as bathhouses and sex clubs': 'Everybody there came for this and knows what they might see.',
+  'Cruising spots, such as parks and truck stops': "These are public places. Sex there can get you arrested, and people passing by didn't agree to see it.",
+};
+
 // A * after the name means the line also asks top, vers or bottom.
 const group = (title: string, names: string[], intro?: string): KinkGroup => ({
   title,
   intro,
   kinks: names.map((raw) => {
     const name = raw.replace('*', '');
-    return { id: `${title}-${name}`.toLowerCase().replace(/[^a-z]+/g, '-'), name, role: raw.endsWith('*') };
+    return { id: `${title}-${name}`.toLowerCase().replace(/[^a-z]+/g, '-'), name, role: raw.endsWith('*'), intensity: intensityKinks.includes(name), punishment: punishmentKinks.includes(name), times: timeKinks[name], hands: handKinks[name], preferences: name === 'Preference' ? preferences : undefined, note: notes[name], ownership: ownershipQuestions[name] };
   }),
 });
 
@@ -36,22 +85,108 @@ export const groups: KinkGroup[] = [
   group('Words', ['Praise', 'Dirty talk', 'Being called names', 'Humiliation', 'Public humiliation']),
   group('Bondage', ['Cuffs or restraints', 'Rope', 'Blindfold or hood', 'Gag', 'Placed in a kennel', 'Being left tied up, with him nearby']),
   group('Impact', ['Hand spanking', 'Paddle', 'Flogger', 'Belt', 'Cane', 'Marks that fade']),
-  group('Sensation', ['Nipple play', 'Hot wax', 'Ice', 'Electro play', 'Needle play', 'Tickling', 'Cock and ball play']),
-  group('Sex', ['Kissing', 'Oral*', 'Topping*', 'Bottoming*', 'Rimming*', 'Toys*', 'Fisting*', 'Rough sex*']),
-  group('Body Fluids and Scent', ['Spit*', 'Sniffing armpits*', 'Sniffing balls*', 'Water sports on the body*', 'Water sports in the mouth*', 'Water sports, drinking it*', 'Cum on the body*', 'Blood*']),
+  group('Sensation', ['Nipple play', 'Hot wax', 'Ice', 'Food play', 'Electro play', 'Needle play', 'Hook suspension', 'Tickling', 'Cock and ball play']),
+  group('Sex', ['Preference', 'Kissing', 'Oral*', 'Rimming*', 'Toys*', 'Fisting*', 'Rough sex*']),
+  group('Body Fluids and Scent', ['Spit*', 'Sniffing armpits*', 'Sniffing balls*', 'Water sports on the body*', 'Water sports in the mouth*', 'Water sports, drinking it*', 'Cum on the body*', 'Cum in the mouth*', 'Swallowing cum*', 'Blood*']),
   group('Gear and Scenes', ['Leather*', 'Rubber*', 'Pup play', 'Handler', 'Primal play*', 'Role play', 'Service, such as cooking or cleaning']),
-  group('Other People and Privacy', ['Other people watching', 'Other people joining*', 'Play in a club or public play space', 'Photos', 'Video', 'Marks that are permanent']),
+  group('Other People and Privacy', ['Other people watching', 'Other people joining*', 'Play spaces, such as bathhouses and sex clubs', 'Cruising spots, such as parks and truck stops', 'Photos', 'Video', 'Marks that are permanent']),
   group(
     'Before You Walk In',
-    ['No showers', 'No deodorant', 'Wearing a collar the whole time', 'Where he sleeps'],
+    ['No showers', 'No deodorant', 'No tobacco or vaping', 'No alcohol or other drugs', 'Wearing a collar the whole time', 'Where he sleeps'],
     'Some things last longer than one scene. They follow him all weekend. Anything that lasts more than 12 hours should be talked about before he walks in the door, not after.',
   ),
 ];
 
-export const closingQuestions = [
+// Sample comments for each kink's drop-down. Picking one adds it to the comment box, where it can be edited.
+const hits = ['Butt only', 'No marks', 'Warm me up first'];
+const scent = ['Fresh from the shower', 'After a day of work', 'After the gym', 'Only with somebody I know'];
+const fluids = ['Only with somebody I know', 'After we talk about testing', 'Not on my face'];
+export const sampleComments: Record<string, string[]> = {
+  'Being told what to do': ['Only during the scene', 'All weekend', 'Only in the bedroom', 'Not about work, money or family'],
+  Kneeling: ['I need a pad for my knees', 'Only in private'],
+  'Titles, such as Sir or boy': ['Only during the scene', 'Only in private', 'Ask me which title first'],
+  'Wearing a collar': ['Only during the scene', 'Only in private', 'Nothing tight', 'Not at work'],
+  'Being told what to wear': ['Only at home', 'Under my clothes in public', 'Not at work'],
+  'Orgasm control': ['One scene only', 'Up to a day', 'Up to a week', 'I want to be told when it ends'],
+  Chastity: ['Up to an hour', 'Overnight', 'Up to a weekend', 'I keep a spare key'],
+  Praise: ['As much as you want', 'Only in private', 'Tell me what I did well'],
+  'Dirty talk': ['As much as you want', 'Only in private', 'Some words are off the table, so ask me'],
+  'Being called names': ['Only during the scene', 'Ask me which words are okay', 'Nothing about my body', 'No slurs'],
+  Humiliation: ['Only in private', 'Nothing about my body', 'I need care right after'],
+  'Public humiliation': ['Only at a kink event', 'Only where nobody knows me', 'Nothing strangers would notice'],
+  'Cuffs or restraints': ['Hands only', 'Hands in front', 'Keep the key close'],
+  Rope: ['Hands only', 'Stay on the floor', 'Keep safety scissors close'],
+  'Blindfold or hood': ['Blindfold only, no hood', 'Keep talking to me'],
+  Gag: ['I need a hand signal to stop', 'Nothing big', 'Stay where you can see my face'],
+  'Placed in a kennel': ['Stay in the room', 'Leave the door unlocked', 'I need water and a blanket'],
+  'Being left tied up, with him nearby': ['Stay in the room', 'Stay where you can hear me', 'Check on me often'],
+  'Hand spanking': hits,
+  Paddle: hits,
+  Flogger: ['Upper back and butt only', 'No marks', 'Warm me up first'],
+  Belt: hits,
+  Cane: hits,
+  'Marks that fade': ['Only where clothes cover them', 'Gone in a day', 'Gone in a week', 'Ask me first each time'],
+  'Nipple play': ['Clamps are okay', 'No clamps', 'Fingers only', 'Start soft and build up'],
+  'Hot wax': ['Test it on yourself first', 'Not on my face', 'Not on my genitals', 'Only wax made for skin'],
+  Ice: ['A few seconds at a time', 'Not on my genitals', 'Warm me up after'],
+  'Food play': ['I have food allergies, so ask me first', 'On my body only', 'Licking it off is okay', 'Nothing sticky', 'Nothing inside me', 'We shower after'],
+  'Electro play': ['Only below the waist', 'I have a heart condition or a device', 'Only with somebody trained'],
+  'Needle play': ['Only with somebody trained', 'New, sterile needles only', 'A few needles only', 'I want to watch and learn first'],
+  'Hook suspension': ['Watching only', 'Only with somebody trained', 'New, sterile hooks only', 'Feet stay on the floor'],
+  Tickling: ['A minute or two', 'Up to 10 minutes', 'Not my feet', 'Not while I am tied up'],
+  'Cock and ball play': ['No hitting', 'No tying', 'Start soft and build up'],
+  Preference: ['With a condom', 'After we talk about testing', 'Only with somebody I know', 'Start slow', 'Lots of lube', 'I need time to get ready'],
+  Kissing: ['As much as you want', 'Only with somebody I know', 'No tongue'],
+  Oral: ['With a condom', 'After we talk about testing', 'Not too deep', 'No finishing in the mouth'],
+  Rimming: ['Fresh from the shower', 'After we talk about testing', 'Only with somebody I know'],
+  Toys: ['Small only', 'Medium', 'Large', 'I bring my own', 'Clean them or cover them first'],
+  Fisting: ['Go slow', 'Lots of lube', 'Gloves on', 'Only with somebody who has done it'],
+  'Rough sex': ['No marks', 'Start soft and build up', 'Check in with me during it'],
+  Spit: ['On my body only', 'Not on my face', 'Not in my mouth', 'Only with somebody I know'],
+  'Sniffing armpits': scent,
+  'Sniffing balls': scent,
+  'Water sports on the body': ['Only in the shower', 'Not on my face', 'Only with somebody I know'],
+  'Water sports in the mouth': ['Only in the shower', 'No swallowing', 'Only with somebody I know', 'After we talk about testing'],
+  'Water sports, drinking it': ['A taste only', 'Only with somebody I know', 'After we talk about testing'],
+  'Cum on the body': fluids,
+  'Cum in the mouth': ['Only with somebody I know', 'After we talk about testing', 'No swallowing', 'Tell me before you cum'],
+  'Swallowing cum': ['Only with somebody I know', 'After we talk about testing', 'A taste only', 'Tell me before you cum'],
+  Blood: ['Only with somebody I know', 'After we talk about testing', 'Only a little', 'Never near my mouth'],
+  Leather: ['I have my own', 'I want to try yours', 'Only to look at', 'All scene long'],
+  Rubber: ['I have my own', 'I want to try yours', 'I get too hot, so keep it short', 'I am allergic to latex'],
+  'Pup play': ['Only at home', 'Only at events', 'I have my own hood'],
+  Handler: ['One pup only', 'Only at home', 'Only at events', 'I am still learning'],
+  'Primal play': ['Wrestling is okay', 'No biting', 'No scratching', 'Chasing is okay'],
+  'Role play': ['We plan the story first', 'Stop if I say my real name', 'Some stories are off the table, so ask me'],
+  'Service, such as cooking or cleaning': ['An hour at a time', 'One day a week', 'All weekend', 'Cooking only', 'Cleaning only'],
+  'Other people watching': ['One person only', 'Only people I know', 'Only at a kink event', 'Ask me first each time'],
+  'Other people joining': ['One person only', 'Only people I know', 'I need to meet them first', 'Ask me first each time'],
+  'Cruising spots, such as parks and truck stops': ['Only as a fantasy', 'Meet there, then go somewhere private', 'Ask me first each time'],
+  'Play spaces, such as bathhouses and sex clubs': ['Watching only', 'Only with you', 'Only if I stay dressed', 'Ask me first each time'],
+  Photos: ['Not my face', 'On my phone only', 'Never posted', 'Ask me first each time'],
+  Video: ['Not my face', 'On my phone only', 'Never posted', 'Ask me first each time'],
+  'Marks that are permanent': ['Small only', 'Only where clothes cover it', 'Only after a year together', 'I want a week to think first'],
+  'No showers': ['One day', 'Two days', 'All weekend', 'Not before work'],
+  'No deodorant': ['One day', 'Two days', 'All weekend', 'Not before work'],
+  'No tobacco or vaping': ["I don't use it", 'Only during the scene', 'All weekend', 'I need smoke breaks'],
+  'No alcohol or other drugs': ["I don't use any", 'Only during the scene', 'All weekend', 'I need to talk about this first'],
+  'Wearing a collar the whole time': ['One night', 'All weekend', 'Off when I sleep', 'Off in public'],
+  'Where he sleeps': ['In the bed', 'On the floor with a mat', 'In a kennel with the door unlocked', 'In his own room'],
+};
+
+for (const name of punishmentKinks) sampleComments[name] = ['Never as punishment', ...sampleComments[name]];
+
+// These go at the top, so somebody holding the printout in a play space sees them first.
+export const topQuestions: { id: string; label: string; hint?: string }[] = [
+  { id: 'time', label: 'The time I have', hint: 'Write when you can start and when you have to be done, such as 6 to 2.' },
+  { id: 'faith', label: 'Prayer times, fasting or holy days', hint: "Some prayers happen at set times, such as dawn and dusk, and they can't be moved. Write down the times, so you can plan around them together." },
+];
+
+export const closingQuestions: { id: string; label: string; hint?: string }[] = [
   { id: 'lasting', label: 'Anything else that lasts the whole time' },
   { id: 'other', label: "Anything else I want, or don't want" },
   { id: 'health', label: 'My health, injuries, triggers and medicines that matter here' },
+  { id: 'substances', label: 'What I use, such as tobacco, alcohol or other drugs, and what happens if I go without it', hint: "No shame here. Your partner needs to know so withdrawal doesn't surprise you both. Only write down what you're okay with somebody else having. You can say the rest out loud." },
   { id: 'trouble', label: "How you can tell I'm in trouble if I can't say it" },
   { id: 'aftercare', label: 'What helps me land afterward, or what aftercare looks like for me' },
 ];
