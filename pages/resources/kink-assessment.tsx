@@ -246,7 +246,7 @@ function PrintPage({ title, children }: { title: string; children: ReactNode }) 
           <td>
             <div className="print-brand">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/images/217059319_padded_logo.png" alt="" />
+              <img src="/images/queer-pathways-logo-green.png" alt="" />
               <div><strong>QUEER PATHWAYS</strong><br />queerpathways.org</div>
               <span>{title}</span>
             </div>
@@ -459,7 +459,7 @@ export default function KinkAssessmentPage() {
           .print-sheet { display: table; width: 100%; font-size: 10.5pt; line-height: 1.4; }
           .print-sheet td { padding: 0; }
           .print-brand { display: flex; align-items: center; gap: 8pt; border-bottom: 1.5pt solid #153009; padding-bottom: 5pt; margin-bottom: 9pt; font-size: 9pt; line-height: 1.25; }
-          .print-brand img { height: 44pt; width: 44pt; }
+          .print-brand img { height: 50pt; width: 50pt; }
           .print-brand strong { font-size: 12pt; letter-spacing: 1pt; color: #153009 !important; }
           .print-brand span { margin-left: auto; font-weight: 700; }
           .print-foot { border-top: 0.75pt solid #153009; padding-top: 4pt; margin-top: 8pt; font-size: 8pt; line-height: 1.3; }
