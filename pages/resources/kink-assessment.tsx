@@ -5,7 +5,7 @@ import type { GetStaticProps } from 'next';
 import { ClinicalShell } from '../../components/ClinicalShell';
 import { isLive } from '../../lib/blog';
 import {
-  blankLabels, chokingText, closingQuestions, contractSections, groups, intensities, kinkFormsDate, limits, roles, sampleComments, times, years,
+  blankLabels, chokingText, closingQuestions, contractSections, groups, intensities, kinkFormsDate, limits, roles, sampleComments, years,
 } from '../../lib/kink-forms';
 import type { Kink, Limit } from '../../lib/kink-forms';
 
@@ -40,7 +40,7 @@ function describe(a: Answer) {
     a.limit ?? 'Limits not marked, so it is a no until we talk',
     direction,
     a.role?.toLowerCase(),
-    a.time ? (a.time === 'Longer' ? 'longer than 1 hour' : `up to ${a.time}`) : '',
+    a.time ? (a.time === 'Longer' ? 'longer time, so ask me' : `up to ${a.time}`) : '',
     a.intensity ? `intensity up to ${a.intensity.toLowerCase()}` : '',
     a.years === undefined ? '' : yearsText(a.years),
     a.comment?.trim(),
@@ -118,11 +118,11 @@ function KinkRow({ kink, answer, update }: { kink: Kink; answer: Answer; update:
           ))}
         </div>
       </div>
-      {kink.time ? (
+      {kink.times ? (
         <div className="mt-3 flex flex-wrap items-center gap-2">
           <span className="w-full text-xs text-[#C0BFBC] sm:w-auto">Most time</span>
-          {times.map((name) => (
-            <Choice key={name} label={name === 'Longer' ? 'Longer than 1 hour' : `Up to ${name}`} on={answer.time === name} onClick={() => update({ time: answer.time === name ? undefined : name })}>{name}</Choice>
+          {kink.times.map((name) => (
+            <Choice key={name} label={name === 'Longer' ? 'Longer than that' : `Up to ${name}`} on={answer.time === name} onClick={() => update({ time: answer.time === name ? undefined : name })}>{name}</Choice>
           ))}
         </div>
       ) : null}
@@ -205,7 +205,7 @@ function PrintSheet({ tab, blank, answers, fields, blanks }: { tab: Tab; blank: 
             {shown.map((k) => (
               <p key={k.id} className="kink-line">
                 <strong>{k.name}:</strong>{' '}
-                {blank ? <>Hard limit | Soft limit | No limit &nbsp; G / R &nbsp; {years.join(' ')}{k.role ? <> &nbsp; T / V / B</> : null}{k.time ? <><br />Most time: {times.join(' / ')}</> : null}{k.intensity ? <><br />Most intensity: {intensities.join(' / ')}</> : null}<br />Comment: {line(66)}</> : describe(answers[k.id])}
+                {blank ? <>Hard limit | Soft limit | No limit &nbsp; G / R &nbsp; {years.join(' ')}{k.role ? <> &nbsp; T / V / B</> : null}{k.times ? <><br />Most time: {k.times.join(' / ')}</> : null}{k.intensity ? <><br />Most intensity: {intensities.join(' / ')}</> : null}<br />Comment: {line(66)}</> : describe(answers[k.id])}
               </p>
             ))}
           </section>

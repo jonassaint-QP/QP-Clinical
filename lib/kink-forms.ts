@@ -11,10 +11,13 @@ export const years = ['0', '1', '2', '3', '4', '5+'];
 export const roles = ['Top', 'Vers', 'Bottom'];
 export const intensities = ['Soft', 'Medium', 'Intense', 'Super intense'];
 
-export const times = ['10 minutes', '20 minutes', '1 hour', 'Longer'];
-
-// These kinks are about how long, so they ask for the most time.
-const timeKinks = ['Kneeling', 'Cuffs or restraints', 'Rope', 'Blindfold or hood', 'Gag', 'Placed in a kennel', 'Being left tied up, with him nearby', 'Pup play'];
+// These kinks are about how long, so they ask for the most time. Some of them can run for hours.
+const short = ['10 minutes', '20 minutes', '1 hour', 'Longer'];
+const long = ['10 minutes', '1 hour', '3 hours', '6 hours', 'Longer'];
+const timeKinks: Record<string, string[]> = {
+  Kneeling: short, 'Cuffs or restraints': short, Rope: short, 'Blindfold or hood': short, Gag: short,
+  'Placed in a kennel': long, 'Being left tied up, with him nearby': short, 'Pup play': long,
+};
 
 // These kinks are about how hard, so they ask for the most intensity somebody can handle.
 const intensityKinks = [
@@ -27,7 +30,7 @@ export interface Kink {
   name: string;
   role: boolean;
   intensity: boolean;
-  time: boolean;
+  times?: string[];
 }
 
 export interface KinkGroup {
@@ -42,7 +45,7 @@ const group = (title: string, names: string[], intro?: string): KinkGroup => ({
   intro,
   kinks: names.map((raw) => {
     const name = raw.replace('*', '');
-    return { id: `${title}-${name}`.toLowerCase().replace(/[^a-z]+/g, '-'), name, role: raw.endsWith('*'), intensity: intensityKinks.includes(name), time: timeKinks.includes(name) };
+    return { id: `${title}-${name}`.toLowerCase().replace(/[^a-z]+/g, '-'), name, role: raw.endsWith('*'), intensity: intensityKinks.includes(name), times: timeKinks[name] };
   }),
 });
 
@@ -51,7 +54,7 @@ export const groups: KinkGroup[] = [
   group('Words', ['Praise', 'Dirty talk', 'Being called names', 'Humiliation', 'Public humiliation']),
   group('Bondage', ['Cuffs or restraints', 'Rope', 'Blindfold or hood', 'Gag', 'Placed in a kennel', 'Being left tied up, with him nearby']),
   group('Impact', ['Hand spanking', 'Paddle', 'Flogger', 'Belt', 'Cane', 'Marks that fade']),
-  group('Sensation', ['Nipple play', 'Hot wax', 'Ice', 'Food play', 'Electro play', 'Needle play', 'Tickling', 'Cock and ball play']),
+  group('Sensation', ['Nipple play', 'Hot wax', 'Ice', 'Food play', 'Electro play', 'Needle play', 'Hook suspension', 'Tickling', 'Cock and ball play']),
   group('Sex', ['Kissing', 'Oral*', 'Topping*', 'Bottoming*', 'Rimming*', 'Toys*', 'Fisting*', 'Rough sex*']),
   group('Body Fluids and Scent', ['Spit*', 'Sniffing armpits*', 'Sniffing balls*', 'Water sports on the body*', 'Water sports in the mouth*', 'Water sports, drinking it*', 'Cum on the body*', 'Blood*']),
   group('Gear and Scenes', ['Leather*', 'Rubber*', 'Pup play', 'Handler', 'Primal play*', 'Role play', 'Service, such as cooking or cleaning']),
@@ -98,6 +101,7 @@ export const sampleComments: Record<string, string[]> = {
   'Food play': ['I have food allergies, so ask me first', 'On my body only', 'Licking it off is okay', 'Nothing sticky', 'Nothing inside me', 'We shower after'],
   'Electro play': ['Only below the waist', 'I have a heart condition or a device', 'Only with somebody trained'],
   'Needle play': ['Only with somebody trained', 'New, sterile needles only', 'A few needles only', 'I want to watch and learn first'],
+  'Hook suspension': ['Watching only', 'Only with somebody trained', 'New, sterile hooks only', 'Feet stay on the floor'],
   Tickling: ['A minute or two', 'Up to 10 minutes', 'Not my feet', 'Not while I am tied up'],
   'Cock and ball play': ['No hitting', 'No tying', 'Start soft and build up'],
   Kissing: ['As much as you want', 'Only with somebody I know', 'No tongue'],
