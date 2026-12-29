@@ -5,7 +5,7 @@ import type { GetStaticProps } from 'next';
 import { ClinicalShell } from '../../components/ClinicalShell';
 import { isLive } from '../../lib/blog';
 import {
-  blankLabels, chokingText, closingQuestions, contractSections, groups, intensities, kinkFormsDate, limits, roles, sampleComments, years,
+  blankLabels, chokingText, closingQuestions, contractSections, groups, intensities, kinkFormsDate, limits, ownershipAnswers, ownershipNote, roles, sampleComments, years,
 } from '../../lib/kink-forms';
 import type { Kink, Limit } from '../../lib/kink-forms';
 
@@ -26,6 +26,7 @@ interface Answer {
   hands?: string;
   punishment?: boolean;
   preferences?: string[];
+  ownership?: string;
   comment?: string;
 }
 type Answers = Record<string, Answer>;
@@ -33,7 +34,7 @@ type Fields = Record<string, string>;
 type Tab = 'assessment' | 'contract';
 
 const allKinks = groups.flatMap((g) => g.kinks);
-const hasAnswer = (a?: Answer) => Boolean(a && (a.limit || a.give || a.receive || a.years !== undefined || a.role || a.intensity || a.time || a.hands || a.punishment || a.preferences?.length || a.comment?.trim()));
+const hasAnswer = (a?: Answer) => Boolean(a && (a.limit || a.give || a.receive || a.years !== undefined || a.role || a.intensity || a.time || a.hands || a.punishment || a.preferences?.length || a.ownership || a.comment?.trim()));
 
 const yearsText = (n: number) => (n === 0 ? 'no experience' : n === 1 ? '1 year of experience' : `${n === 5 ? '5 or more' : n} years of experience`);
 
@@ -45,6 +46,7 @@ function describe(a: Answer, kink: Kink) {
     direction,
     a.role?.toLowerCase(),
     a.punishment && 'punishment only',
+    a.ownership ? `giving up ownership: ${a.ownership.toLowerCase()}` : '',
     a.hands ? (a.hands === 'Fingers only' ? 'fingers only' : `up to ${a.hands}`) : '',
     a.time ? (a.time === 'Longer' ? 'longer time, so ask me' : `up to ${a.time}`) : '',
     a.intensity ? `intensity up to ${a.intensity.toLowerCase()}` : '',
@@ -150,6 +152,17 @@ function KinkRow({ kink, answer, update }: { kink: Kink; answer: Answer; update:
       </div>
         </>
       )}
+      {kink.ownership ? (
+        <div className="mt-4">
+          <p className="mb-2 text-[#CCDEE0]">{kink.ownership}</p>
+          <div className="flex flex-wrap gap-2">
+            {ownershipAnswers.map((name) => (
+              <Choice key={name} label={`${kink.ownership} ${name}`} on={answer.ownership === name} onClick={() => update({ ownership: answer.ownership === name ? undefined : name })}>{name}</Choice>
+            ))}
+          </div>
+          <p className="mt-2 text-sm text-[#C0BFBC]">{ownershipNote}</p>
+        </div>
+      ) : null}
       {kink.hands ? (
         <div className="mt-3 flex flex-wrap items-center gap-2">
           <span className="w-full text-xs text-[#C0BFBC] sm:w-auto">Most hands</span>
@@ -245,7 +258,7 @@ function PrintSheet({ tab, blank, answers, fields, blanks }: { tab: Tab; blank: 
             {shown.map((k) => (
               <p key={k.id} className="kink-line">
                 <strong>{k.name}:</strong>{' '}
-                {blank && k.preferences ? <>{k.preferences.join(' / ')}<br />Comment: {line(66)}</> : blank ? <>Hard limit | Soft limit | No limit &nbsp; G / R &nbsp; {years.join(' ')}{k.role ? <> &nbsp; T / V / B</> : null}{k.punishment ? <> &nbsp; Punishment only</> : null}{k.hands ? <><br />Most hands: {k.hands.join(' / ')}</> : null}{k.times ? <><br />Most time: {k.times.join(' / ')}</> : null}{k.intensity ? <><br />Most intensity: {intensities.join(' / ')}</> : null}<br />Comment: {line(66)}</> : describe(answers[k.id], k)}
+                {blank && k.preferences ? <>{k.preferences.join(' / ')}<br />Comment: {line(66)}</> : blank ? <>Hard limit | Soft limit | No limit &nbsp; G / R &nbsp; {years.join(' ')}{k.role ? <> &nbsp; T / V / B</> : null}{k.punishment ? <> &nbsp; Punishment only</> : null}{k.ownership ? <><br />{k.ownership} {ownershipAnswers.join(' / ')}</> : null}{k.hands ? <><br />Most hands: {k.hands.join(' / ')}</> : null}{k.times ? <><br />Most time: {k.times.join(' / ')}</> : null}{k.intensity ? <><br />Most intensity: {intensities.join(' / ')}</> : null}<br />Comment: {line(66)}</> : describe(answers[k.id], k)}
               </p>
             ))}
           </section>

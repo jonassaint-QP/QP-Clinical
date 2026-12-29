@@ -43,6 +43,7 @@ export interface Kink {
   punishment: boolean;
   preferences?: string[];
   note?: string;
+  ownership?: string;
   times?: string[];
   hands?: string[];
 }
@@ -52,6 +53,14 @@ export interface KinkGroup {
   intro?: string;
   kinks: Kink[];
 }
+
+// Photos and Video also ask this. It is about what somebody wants, not what the law says.
+export const ownershipAnswers = ['Yes', 'No', 'We share it'];
+const ownershipQuestions: Record<string, string> = {
+  Photos: 'Are you willing to give up ownership of the photos?',
+  Video: 'Are you willing to give up ownership of the video?',
+};
+export const ownershipNote = "This asks what you want. It isn't legal advice. Blank means no until you talk.";
 
 // A short line under the kink's name.
 const notes: Record<string, string> = {
@@ -65,7 +74,7 @@ const group = (title: string, names: string[], intro?: string): KinkGroup => ({
   intro,
   kinks: names.map((raw) => {
     const name = raw.replace('*', '');
-    return { id: `${title}-${name}`.toLowerCase().replace(/[^a-z]+/g, '-'), name, role: raw.endsWith('*'), intensity: intensityKinks.includes(name), punishment: punishmentKinks.includes(name), times: timeKinks[name], hands: handKinks[name], preferences: name === 'Preference' ? preferences : undefined, note: notes[name] };
+    return { id: `${title}-${name}`.toLowerCase().replace(/[^a-z]+/g, '-'), name, role: raw.endsWith('*'), intensity: intensityKinks.includes(name), punishment: punishmentKinks.includes(name), times: timeKinks[name], hands: handKinks[name], preferences: name === 'Preference' ? preferences : undefined, note: notes[name], ownership: ownershipQuestions[name] };
   }),
 });
 
