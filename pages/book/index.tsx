@@ -3,6 +3,7 @@ import Head from 'next/head';
 import Link from 'next/link';
 import { BookCover, BuyButton } from '../../components/BookCover';
 import { ClinicalShell } from '../../components/ClinicalShell';
+import EarlyReaderCall from '../../components/EarlyReaderCall';
 import { getBook, getExcerptSummaries } from '../../lib/book';
 import { bookByline, type BookInfo, type ExcerptSummary } from '../../lib/book-types';
 
@@ -93,6 +94,8 @@ export default function BookPage({ book, excerpts }: BookPageProps) {
             </p>
           )}
         </section>
+
+        <EarlyReaderCall />
 
         <p className="mt-12 text-center text-xs text-[#C0BFBC]/70">
           This is memoir and reflective writing, not individualized clinical advice. Names and details may be changed. Read the{' '}

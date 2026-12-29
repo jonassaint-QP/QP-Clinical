@@ -3,6 +3,7 @@ import Head from 'next/head';
 import Link from 'next/link';
 import { BookCover, BuyButton } from '../../components/BookCover';
 import { ClinicalShell } from '../../components/ClinicalShell';
+import EarlyReaderCall from '../../components/EarlyReaderCall';
 import { getAllExcerpts, getBook, getExcerptSummaries } from '../../lib/book';
 import { bookByline, type BookInfo, type Excerpt, type ExcerptSummary } from '../../lib/book-types';
 
@@ -63,6 +64,8 @@ export default function ExcerptPage({ book, excerpt, next }: ExcerptPageProps) {
         </header>
 
         <div className="blog-prose" dangerouslySetInnerHTML={{ __html: excerpt.html }} />
+
+        {next ? null : <EarlyReaderCall />}
 
         <aside className="mt-14 grid items-center gap-8 border border-[#3E6830] bg-[#0A1D08] p-6 sm:grid-cols-[8rem_1fr]">
           <div className="mx-auto w-32">
