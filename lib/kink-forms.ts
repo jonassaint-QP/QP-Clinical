@@ -17,12 +17,14 @@ const long = ['10 minutes', '1 hour', '3 hours', '6 hours', 'Longer'];
 const timeKinks: Record<string, string[]> = {
   Kneeling: short, 'Cuffs or restraints': short, Rope: short, 'Blindfold or hood': short, Gag: short,
   'Placed in a kennel': long, 'Being left tied up, with him nearby': short, 'Pup play': long,
+  'Hook suspension': long, Fisting: ['10 minutes', '30 minutes', '1 hour', '2 hours', 'Longer'],
 };
+const handKinks: Record<string, string[]> = { Fisting: ['Fingers only', '1 hand', '2 hands', '3 hands'] };
 
 // These kinks are about how hard, so they ask for the most intensity somebody can handle.
 const intensityKinks = [
   'Being called names', 'Humiliation', 'Public humiliation', 'Hand spanking', 'Paddle', 'Flogger', 'Belt', 'Cane', 'Nipple play', 'Hot wax',
-  'Ice', 'Electro play', 'Needle play', 'Tickling', 'Cock and ball play', 'Fisting', 'Rough sex', 'Primal play',
+  'Ice', 'Electro play', 'Needle play', 'Hook suspension', 'Tickling', 'Cock and ball play', 'Fisting', 'Rough sex', 'Primal play',
 ];
 
 export interface Kink {
@@ -31,6 +33,7 @@ export interface Kink {
   role: boolean;
   intensity: boolean;
   times?: string[];
+  hands?: string[];
 }
 
 export interface KinkGroup {
@@ -45,7 +48,7 @@ const group = (title: string, names: string[], intro?: string): KinkGroup => ({
   intro,
   kinks: names.map((raw) => {
     const name = raw.replace('*', '');
-    return { id: `${title}-${name}`.toLowerCase().replace(/[^a-z]+/g, '-'), name, role: raw.endsWith('*'), intensity: intensityKinks.includes(name), times: timeKinks[name] };
+    return { id: `${title}-${name}`.toLowerCase().replace(/[^a-z]+/g, '-'), name, role: raw.endsWith('*'), intensity: intensityKinks.includes(name), times: timeKinks[name], hands: handKinks[name] };
   }),
 });
 
@@ -110,7 +113,7 @@ export const sampleComments: Record<string, string[]> = {
   Bottoming: ['With a condom', 'After we talk about testing', 'Start slow', 'Lots of lube', 'I need time to get ready'],
   Rimming: ['Fresh from the shower', 'After we talk about testing', 'Only with somebody I know'],
   Toys: ['Small only', 'Medium', 'Large', 'I bring my own', 'Clean them or cover them first'],
-  Fisting: ['Fingers only for now', 'Go slow', 'Lots of lube', 'Gloves on', 'Only with somebody who has done it'],
+  Fisting: ['Go slow', 'Lots of lube', 'Gloves on', 'Only with somebody who has done it'],
   'Rough sex': ['No marks', 'Start soft and build up', 'Check in with me during it'],
   Spit: ['On my body only', 'Not on my face', 'Not in my mouth', 'Only with somebody I know'],
   'Sniffing armpits': scent,
