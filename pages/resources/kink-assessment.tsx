@@ -5,7 +5,7 @@ import type { GetStaticProps } from 'next';
 import { ClinicalShell } from '../../components/ClinicalShell';
 import { isLive } from '../../lib/blog';
 import {
-  blankLabels, chokingText, closingQuestions, contractSections, groups, kinkFormsDate, levels, limits, roles,
+  blankLabels, chokingText, closingQuestions, contractSections, groups, kinkFormsDate, limits, roles, sampleComments, years,
 } from '../../lib/kink-forms';
 import type { Kink, Limit } from '../../lib/kink-forms';
 
@@ -19,7 +19,7 @@ interface Answer {
   limit?: Limit;
   give?: boolean;
   receive?: boolean;
-  level?: number;
+  years?: number;
   role?: string;
   comment?: string;
 }
@@ -28,7 +28,9 @@ type Fields = Record<string, string>;
 type Tab = 'assessment' | 'contract';
 
 const allKinks = groups.flatMap((g) => g.kinks);
-const hasAnswer = (a?: Answer) => Boolean(a && (a.limit || a.give || a.receive || a.level || a.role || a.comment?.trim()));
+const hasAnswer = (a?: Answer) => Boolean(a && (a.limit || a.give || a.receive || a.years !== undefined || a.role || a.comment?.trim()));
+
+const yearsText = (n: number) => (n === 0 ? 'no experience' : n === 1 ? '1 year of experience' : `${n === 5 ? '5 or more' : n} years of experience`);
 
 function describe(a: Answer) {
   const direction = [a.give && 'give', a.receive && 'receive'].filter(Boolean).join(' and ');
@@ -36,7 +38,7 @@ function describe(a: Answer) {
     a.limit ?? 'Limits not marked, so it is a no until we talk',
     direction,
     a.role?.toLowerCase(),
-    a.level ? `experience ${a.level} of 5 (${levels[a.level - 1].toLowerCase()})` : '',
+    a.years === undefined ? '' : yearsText(a.years),
     a.comment?.trim(),
   ].filter(Boolean).join(', ');
 }
@@ -80,6 +82,11 @@ function Choice({ on, onClick, children, label }: { on: boolean; onClick: () => 
 }
 
 function KinkRow({ kink, answer, update }: { kink: Kink; answer: Answer; update: (change: Answer) => void }) {
+  const addSample = (sample: string) => {
+    const comment = answer.comment?.trim() ?? '';
+    if (sample && !comment.split(', ').includes(sample)) update({ comment: comment ? `${comment}, ${sample}` : sample });
+  };
+
   return (
     <fieldset className="border-t border-[#3E6830] py-5">
       <legend className="float-left mb-3 w-full font-bold text-[#CCDEE0]">{kink.name}</legend>
@@ -101,18 +108,27 @@ function KinkRow({ kink, answer, update }: { kink: Kink; answer: Answer; update:
           </div>
         ) : null}
         <div className="flex flex-wrap items-center gap-2">
-          <span className="w-full text-xs text-[#C0BFBC] sm:w-auto">Experience</span>
-          {levels.map((name, i) => (
-            <Choice key={name} label={`Experience ${i + 1}: ${name}`} on={answer.level === i + 1} onClick={() => update({ level: answer.level === i + 1 ? undefined : i + 1 })}>{i + 1}</Choice>
+          <span className="w-full text-xs text-[#C0BFBC] sm:w-auto">Years of experience</span>
+          {years.map((name, i) => (
+            <Choice key={name} label={yearsText(i)} on={answer.years === i} onClick={() => update({ years: answer.years === i ? undefined : i })}>{name}</Choice>
           ))}
         </div>
       </div>
+      <select
+        value=""
+        onChange={(e) => addSample(e.target.value)}
+        aria-label={`Sample comments for ${kink.name}`}
+        className={`mt-3 min-h-[44px] w-full ${inputClass}`}
+      >
+        <option value="">Pick a sample comment</option>
+        {(sampleComments[kink.name] ?? []).map((sample) => <option key={sample} value={sample}>{sample}</option>)}
+      </select>
       <input
         type="text"
         value={answer.comment ?? ''}
         onChange={(e) => update({ comment: e.target.value })}
         aria-label={`Comment about ${kink.name}`}
-        placeholder="Comment"
+        placeholder="Comment, in your own words"
         autoComplete="off"
         className={`mt-3 w-full ${inputClass}`}
       />
@@ -158,7 +174,7 @@ function PrintSheet({ tab, blank, answers, fields, blanks }: { tab: Tab; blank: 
       <h2>My Rules</h2>
       <p className="keep-lines">{(!blank && fields.rules?.trim()) || `${line(80)}\n${line(80)}\n${line(80)}`}</p>
       {blank ? (
-        <p className="fine">Circle one limit on each line. G means give and R means receive. Experience: 1 none, 2 some, 3 moderate, 4 a lot, 5 expert. T, V and B mean top, vers and bottom. Blank means no until you talk.</p>
+        <p className="fine">Circle one limit on each line. G means give and R means receive. The numbers are years of experience, and 0 means none. T, V and B mean top, vers and bottom. Blank means no until you talk.</p>
       ) : null}
       {groups.map((g) => {
         const shown = blank ? g.kinks : g.kinks.filter((k) => hasAnswer(answers[k.id]));
@@ -169,7 +185,7 @@ function PrintSheet({ tab, blank, answers, fields, blanks }: { tab: Tab; blank: 
             {shown.map((k) => (
               <p key={k.id} className="kink-line">
                 <strong>{k.name}:</strong>{' '}
-                {blank ? <>Hard limit | Soft limit | No limit &nbsp; G / R &nbsp; 1 2 3 4 5{k.role ? <> &nbsp; T / V / B</> : null}<br />Comment: {line(66)}</> : describe(answers[k.id])}
+                {blank ? <>Hard limit | Soft limit | No limit &nbsp; G / R &nbsp; {years.join(' ')}{k.role ? <> &nbsp; T / V / B</> : null}<br />Comment: {line(66)}</> : describe(answers[k.id])}
               </p>
             ))}
           </section>
@@ -371,9 +387,9 @@ export default function KinkAssessmentPage() {
 
                 <section className="space-y-4">
                   <h2 className="text-2xl font-bold text-[#CBB26A]">How to Mark It</h2>
-                  <p>Pick one limit for each kink. If you like something, but only up to a point, write in the comment where it stops. Pick give, receive, or both. For sniffing, give means you do the sniffing, and receive means you get sniffed. If you don&rsquo;t know what something is, leave it blank and ask. Blank means no until you talk. Tap an answer again to take it back.</p>
-                  <p>Then pick your experience level. 1 means I have no experience. 2 means I have some experience. 3 means I have moderate experience. 4 means I have a lot of experience. 5 means I&rsquo;m an expert.</p>
-                  <p>Your experience level is not the same as your limits. You can want something and still be new to it. A 1 is nothing to be ashamed of. It tells your partner to go slow and talk more. If your partner picks no limit and a 1, he doesn&rsquo;t know where his limit is yet. One way to handle it is to go slow and find it together. Tell him what you&rsquo;re going to do before you do it, early enough that he can still say no. Start small, and keep checking in. If you both pick a 1, learn about it together before you try it.</p>
+                  <p>Pick one limit for each kink. If you like something, but only up to a point, pick a sample comment or write your own to say where it stops. You can pick more than one, and you can change the words. Pick give, receive, or both. For sniffing, give means you do the sniffing, and receive means you get sniffed. If you don&rsquo;t know what something is, leave it blank and ask. Blank means no until you talk. Tap an answer again to take it back.</p>
+                  <p>Then pick how many years you&rsquo;ve been doing it. 0 means I have no experience. If it&rsquo;s been less than a year, pick 1. 5+ means five years or more.</p>
+                  <p>Your experience is not the same as your limits. You can want something and still be new to it. A 0 is nothing to be ashamed of. It tells your partner to go slow and talk more. If your partner picks no limit and a 0, he doesn&rsquo;t know where his limit is yet. One way to handle it is to go slow and find it together. Tell him what you&rsquo;re going to do before you do it, early enough that he can still say no. Start small, and keep checking in. If you both pick a 0, learn about it together before you try it.</p>
                 </section>
 
                 {groups.map((g) => (
