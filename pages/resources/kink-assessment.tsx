@@ -5,7 +5,7 @@ import type { GetStaticProps } from 'next';
 import { ClinicalShell } from '../../components/ClinicalShell';
 import { isLive } from '../../lib/blog';
 import {
-  blankLabels, chokingText, closingQuestions, contractSections, groups, intensities, kinkFormsDate, limits, ownershipAnswers, ownershipNote, roles, sampleComments, years,
+  blankLabels, chokingText, closingQuestions, contractSections, groups, intensities, kinkFormsDate, limits, ownershipAnswers, ownershipNote, roles, sampleComments, topQuestions, years,
 } from '../../lib/kink-forms';
 import type { Kink, Limit } from '../../lib/kink-forms';
 
@@ -58,6 +58,7 @@ function describe(a: Answer, kink: Kink) {
 function assessmentText(answers: Answers, fields: Fields) {
   const lines = ['KINK ASSESSMENT'];
   if (fields.name?.trim()) lines.push(`Name: ${fields.name.trim()}`);
+  for (const q of topQuestions) if (fields[q.id]?.trim()) lines.push('', q.label.toUpperCase(), fields[q.id].trim());
   lines.push('', 'MY RULES', fields.rules?.trim() || 'None written yet');
   for (const g of groups) {
     const done = g.kinks.filter((k) => hasAnswer(answers[k.id]));
@@ -282,6 +283,9 @@ function PrintSheet({ tab, blank, answers, fields, blanks }: { tab: Tab; blank: 
     <PrintPage title="Kink Assessment">
       <h1>Kink Assessment</h1>
       <p>Name: {(!blank && fields.name?.trim()) || line(30)}</p>
+      <div className="print-top">
+        {topQuestions.map((q) => <p key={q.id} className="keep-lines"><strong>{q.label}:</strong> {(!blank && fields[q.id]?.trim()) || line(40)}</p>)}
+      </div>
       <h2>My Rules</h2>
       <p className="keep-lines">{(!blank && fields.rules?.trim()) || `${line(80)}\n${line(80)}\n${line(80)}`}</p>
       {blank ? (
@@ -469,6 +473,7 @@ export default function KinkAssessmentPage() {
           .print-sheet .kink-line { break-inside: avoid; }
           .print-sheet .keep-lines, .print-sheet u { white-space: pre-line; }
           .print-sheet .signatures { margin-top: 12pt; }
+          .print-sheet .print-top { border: 1.5pt solid #153009; padding: 6pt 8pt 2pt; margin: 6pt 0; font-size: 12pt; }
           .print-sheet .fine { font-size: 9pt; }
         }
       `}</style>
@@ -502,6 +507,14 @@ export default function KinkAssessmentPage() {
                   Name, or what you like to be called
                   <input type="text" autoComplete="off" value={fields.name ?? ''} onChange={(e) => setField('name', e.target.value)} className={`mt-2 block w-full font-normal ${inputClass}`} />
                 </label>
+
+                {topQuestions.map((q) => (
+                  <label key={q.id} className="block font-bold text-[#CCDEE0]">
+                    {q.label}
+                    {q.hint ? <span className="mt-1 block text-sm font-normal text-[#C0BFBC]">{q.hint}</span> : null}
+                    <textarea rows={2} value={fields[q.id] ?? ''} onChange={(e) => setField(q.id, e.target.value)} className={`mt-2 block w-full font-normal ${inputClass}`} />
+                  </label>
+                ))}
 
                 <section>
                   <h2 className="mb-3 text-2xl font-bold text-[#CBB26A]">Start With Your Rules</h2>
