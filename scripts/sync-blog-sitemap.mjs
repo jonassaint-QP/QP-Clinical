@@ -56,9 +56,9 @@ function replaceSection(sitemap, name, sectionEntries) {
 }
 
 const sitemap = readFileSync(sitemapPath, 'utf8');
-// The Kink Assessment page goes live with its article, so it is listed from the same day.
-if (showFuture || todayEastern >= '2027-01-07') {
-  entries.push('  <url><loc>https://queerpathways.org/resources/kink-assessment</loc><lastmod>2027-01-07</lastmod></url>');
+// The Kink Assessment page went live on December 29, 2026.
+if (showFuture || todayEastern >= '2026-12-29') {
+  entries.push('  <url><loc>https://queerpathways.org/resources/kink-assessment</loc><lastmod>2026-12-29</lastmod></url>');
 }
 let updated = replaceSection(sitemap, 'blog-posts', entries);
 // Keep an existing book lastmod when nothing about the book list changed, so builds don't churn the date.
