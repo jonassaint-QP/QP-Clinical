@@ -109,6 +109,7 @@ function KinkRow({ kink, answer, update }: { kink: Kink; answer: Answer; update:
   return (
     <fieldset className="border-t border-[#3E6830] py-5">
       <legend className="float-left mb-3 w-full font-bold text-[#CCDEE0]">{kink.name}</legend>
+      {kink.note ? <p className="clear-both mb-3 text-[#C0BFBC]">{kink.note}</p> : null}
       {kink.preferences ? (
         <div className="clear-both">
           <p className="mb-3 text-[#C0BFBC]">Pick all that fit. Side means you don&rsquo;t top or bottom. Anything you don&rsquo;t pick is a no until you talk.</p>

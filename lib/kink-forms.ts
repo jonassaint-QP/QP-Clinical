@@ -42,6 +42,7 @@ export interface Kink {
   intensity: boolean;
   punishment: boolean;
   preferences?: string[];
+  note?: string;
   times?: string[];
   hands?: string[];
 }
@@ -52,13 +53,19 @@ export interface KinkGroup {
   kinks: Kink[];
 }
 
+// A short line under the kink's name.
+const notes: Record<string, string> = {
+  'Play spaces, such as bathhouses and sex clubs': 'Everybody there came for this and knows what they might see.',
+  'Cruising spots, such as parks and truck stops': "These are public places. Sex there can get you arrested, and people passing by didn't agree to see it.",
+};
+
 // A * after the name means the line also asks top, vers or bottom.
 const group = (title: string, names: string[], intro?: string): KinkGroup => ({
   title,
   intro,
   kinks: names.map((raw) => {
     const name = raw.replace('*', '');
-    return { id: `${title}-${name}`.toLowerCase().replace(/[^a-z]+/g, '-'), name, role: raw.endsWith('*'), intensity: intensityKinks.includes(name), punishment: punishmentKinks.includes(name), times: timeKinks[name], hands: handKinks[name], preferences: name === 'Preference' ? preferences : undefined };
+    return { id: `${title}-${name}`.toLowerCase().replace(/[^a-z]+/g, '-'), name, role: raw.endsWith('*'), intensity: intensityKinks.includes(name), punishment: punishmentKinks.includes(name), times: timeKinks[name], hands: handKinks[name], preferences: name === 'Preference' ? preferences : undefined, note: notes[name] };
   }),
 });
 
@@ -71,7 +78,7 @@ export const groups: KinkGroup[] = [
   group('Sex', ['Preference', 'Kissing', 'Oral*', 'Rimming*', 'Toys*', 'Fisting*', 'Rough sex*']),
   group('Body Fluids and Scent', ['Spit*', 'Sniffing armpits*', 'Sniffing balls*', 'Water sports on the body*', 'Water sports in the mouth*', 'Water sports, drinking it*', 'Cum on the body*', 'Cum in the mouth*', 'Swallowing cum*', 'Blood*']),
   group('Gear and Scenes', ['Leather*', 'Rubber*', 'Pup play', 'Handler', 'Primal play*', 'Role play', 'Service, such as cooking or cleaning']),
-  group('Other People and Privacy', ['Other people watching', 'Other people joining*', 'Play in a club or public play space', 'Photos', 'Video', 'Marks that are permanent']),
+  group('Other People and Privacy', ['Other people watching', 'Other people joining*', 'Play spaces, such as bathhouses and sex clubs', 'Cruising spots, such as parks and truck stops', 'Photos', 'Video', 'Marks that are permanent']),
   group(
     'Before You Walk In',
     ['No showers', 'No deodorant', 'Wearing a collar the whole time', 'Where he sleeps'],
@@ -143,7 +150,8 @@ export const sampleComments: Record<string, string[]> = {
   'Service, such as cooking or cleaning': ['An hour at a time', 'One day a week', 'All weekend', 'Cooking only', 'Cleaning only'],
   'Other people watching': ['One person only', 'Only people I know', 'Only at a kink event', 'Ask me first each time'],
   'Other people joining': ['One person only', 'Only people I know', 'I need to meet them first', 'Ask me first each time'],
-  'Play in a club or public play space': ['Watching only', 'Only with you', 'Only if I stay dressed', 'Ask me first each time'],
+  'Cruising spots, such as parks and truck stops': ['Only as a fantasy', 'Meet there, then go somewhere private', 'Ask me first each time'],
+  'Play spaces, such as bathhouses and sex clubs': ['Watching only', 'Only with you', 'Only if I stay dressed', 'Ask me first each time'],
   Photos: ['Not my face', 'On my phone only', 'Never posted', 'Ask me first each time'],
   Video: ['Not my face', 'On my phone only', 'Never posted', 'Ask me first each time'],
   'Marks that are permanent': ['Small only', 'Only where clothes cover it', 'Only after a year together', 'I want a week to think first'],
