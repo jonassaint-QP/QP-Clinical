@@ -51,7 +51,7 @@ const sharedReasons: { title: string; body: ReactNode }[] = [
   },
   {
     title: 'Preteens & Teens',
-    body: 'Joshua spent six years in adolescent psychiatry. Parents and guardians can reach out to book for their child.',
+    body: 'Joshua has 10+ years of treatment experience, including work with teens. Parents and guardians can reach out to book for their child.',
   },
 ];
 
@@ -132,7 +132,7 @@ export function CityTherapyPage({
           <div className="border border-[#3E6830] bg-[#0A1D08] p-6">
             <h2 className="mb-3 text-xl font-bold text-[#CBB26A]">Who You&apos;ll Work With</h2>
             <p className="text-sm leading-relaxed text-[#C0BFBC]">
-              Joshua Jonassaint, LCSW, has 10+ years of experience, including 9 years in hospital psychiatry. Read more on
+              Joshua Jonassaint, LCSW, has 10+ years of treatment experience in a wide array of settings. Read more on
               the{' '}
               <Link href="/philosophy" className={linkClass}>
                 About page
