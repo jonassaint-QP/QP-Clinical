@@ -4,9 +4,11 @@
 // public/llms.txt, the GFE, and the insurance pages when fees or plans change.
 
 export interface Faq {
+  id?: string; // anchor on /faq, for links from other pages
   question: string;
   answer: string;
   link?: { href: string; label: string };
+  contactLinks?: { href: string; label: string }[]; // email, text and WhatsApp
 }
 
 // Also shown on the Pennsylvania page.
@@ -16,6 +18,16 @@ export const doubleOutsiderFaq: Faq = {
     'Someone who is queer and neurodivergent, in a world built for neither. Both parts of you can be hidden, and being found out can change your relationships or be costly. A lot of the work here is with Double Outsiders, and you don’t have to explain either part of yourself first.',
   link: { href: '/double-outsider', label: 'More about Double Outsiders' },
 };
+
+// Joshua's own words, with two added lines they approved (December 30, 2026). The home page shows the same note.
+export const contactNote =
+  'There is no admin staff here. When you contact us, you are talking to Joshua directly. That is why Joshua does not answer unscheduled calls. They welcome email, text, or WhatsApp messages. If you need a call, Joshua is happy to schedule a call at a time that works for you both. Please keep health details in the client portal, because texts and WhatsApp are not private enough for them. If you are already a client, calls work the way you and Joshua agreed.';
+// Joshua confirmed the number for texts and WhatsApp on December 30, 2026.
+export const contactLinks = [
+  { href: 'mailto:Joshua@QueerPathways.org', label: 'Email Joshua@QueerPathways.org' },
+  { href: 'sms:+19192191754', label: 'Text (919) 219-1754' },
+  { href: 'https://wa.me/19192191754', label: 'WhatsApp (919) 219-1754' },
+];
 
 export const faqs: Faq[] = [
   {
@@ -94,6 +106,12 @@ export const faqs: Faq[] = [
     question: 'How do I book, and how soon will I hear back?',
     answer:
       'Request your first session through the secure client portal, TherapyPortal. You will hear back within 7 business days. We check that you are in Pennsylvania and that we are a good fit for you.',
+  },
+  {
+    id: 'reaching-joshua',
+    question: 'Who will I talk to when I reach out?',
+    answer: contactNote,
+    contactLinks,
   },
   {
     question: 'Do you offer consultation or supervision for therapists?',

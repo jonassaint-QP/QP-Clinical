@@ -27,7 +27,7 @@ export default function FaqPage() {
 
         <div className="space-y-4">
           {faqs.map((faq) => (
-            <section key={faq.question} className="border border-[#3E6830] bg-[#0A1D08] p-5 sm:p-6">
+            <section key={faq.question} id={faq.id} className="scroll-mt-44 border border-[#3E6830] bg-[#0A1D08] p-5 sm:p-6 lg:scroll-mt-28">
               <h2 className="mb-2 text-lg font-bold text-[#CBB26A]">{faq.question}</h2>
               <p className="text-sm leading-relaxed text-[#C0BFBC]">{faq.answer}</p>
               {faq.link ? (
@@ -35,6 +35,15 @@ export default function FaqPage() {
                   <Link href={faq.link.href} className="font-semibold text-[#D3B127] hover:underline">
                     {faq.link.label} →
                   </Link>
+                </p>
+              ) : null}
+              {faq.contactLinks ? (
+                <p className="mt-3 flex flex-wrap gap-x-6 gap-y-2 text-sm">
+                  {faq.contactLinks.map((contact) => (
+                    <a key={contact.href} href={contact.href} className="font-semibold text-[#D3B127] hover:underline">
+                      {contact.label} →
+                    </a>
+                  ))}
                 </p>
               ) : null}
             </section>
