@@ -22,11 +22,13 @@ export const doubleOutsiderFaq: Faq = {
 // Joshua's own words, with two added lines they approved (December 30, 2026). The home page shows the same note.
 export const contactNote =
   'There is no admin staff here. When you contact us, you are talking to Joshua directly. That is why Joshua does not answer unscheduled calls. They welcome email, text, or WhatsApp messages. If you need a call, Joshua is happy to schedule a call at a time that works for you both. Please keep health details in the client portal, because texts and WhatsApp are not private enough for them. If you are already a client, calls work the way you and Joshua agreed.';
-// Joshua confirmed the number for texts and WhatsApp on December 30, 2026.
+// Joshua confirmed the number for texts and WhatsApp, and gave the WhatsApp username, on December 30, 2026.
+// The WhatsApp link shows the username but opens the chat by number. WhatsApp is still rolling usernames out,
+// and a reserved username can't be messaged yet. Once it is active, https://wa.me/QueerPathways also works.
 export const contactLinks = [
   { href: 'mailto:Joshua@QueerPathways.org', label: 'Email Joshua@QueerPathways.org' },
   { href: 'sms:+19192191754', label: 'Text (919) 219-1754' },
-  { href: 'https://wa.me/19192191754', label: 'WhatsApp (919) 219-1754' },
+  { href: 'https://wa.me/19192191754', label: 'WhatsApp @QueerPathways' },
 ];
 
 export const faqs: Faq[] = [
