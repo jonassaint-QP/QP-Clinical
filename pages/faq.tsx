@@ -27,7 +27,7 @@ export default function FaqPage() {
 
         <div className="space-y-4">
           {faqs.map((faq) => (
-            <section key={faq.question} id={faq.id} className="scroll-mt-44 border lg:scroll-mt-28 border-[#3E6830] bg-[#0A1D08] p-5 sm:p-6">
+            <section key={faq.question} id={faq.id} className="scroll-mt-44 border border-[#3E6830] bg-[#0A1D08] p-5 sm:p-6 lg:scroll-mt-28">
               <h2 className="mb-2 text-lg font-bold text-[#CBB26A]">{faq.question}</h2>
               <p className="text-sm leading-relaxed text-[#C0BFBC]">{faq.answer}</p>
               {faq.link ? (
