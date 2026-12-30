@@ -4,7 +4,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import type { GetStaticProps } from 'next';
 import { ClinicalShell } from '../components/ClinicalShell';
-import { homeFaqs } from '../lib/faqs';
+import { contactEmail, contactNote, homeFaqs } from '../lib/faqs';
 import { isLive } from '../lib/blog';
 import { kinkFormsDate } from '../lib/kink-forms';
 
@@ -200,6 +200,15 @@ export default function LandingPage({ showKinkForms }: { showKinkForms: boolean 
                 >
                   Open Secure Booking Portal
                 </a>
+              </div>
+              <div className="mt-8 border border-[#3E6830] bg-[#0A1D08] p-6 text-left">
+                <h3 className="mb-2 font-bold text-[#CBB26A]">You&apos;ll Be Talking to Joshua</h3>
+                <p className="text-sm leading-relaxed text-[#C0BFBC]">{contactNote}</p>
+                <p className="mt-3 text-sm">
+                  <a href={`mailto:${contactEmail}`} className="font-semibold text-[#D3B127] hover:underline">
+                    Email {contactEmail} →
+                  </a>
+                </p>
               </div>
             </div>
           </section>

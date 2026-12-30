@@ -39,7 +39,7 @@ export default function TermsPage() {
         },
       ]}
       showBookingCta={false}
-      trailingContact={<>Practice telephone: +1 (919) 219-1754</>}
+      trailingContact={<>Practice telephone: +1 (919) 219-1754. Joshua does not answer unscheduled calls. <a href="/faq#reaching-joshua" className="underline">Here is how to reach them</a>.</>}
     />
   );
 }
