@@ -33,7 +33,7 @@ Before you sign anything, your powers are equal. You come in equal. You decide t
 
 TPE also needs an exit, and you build it before you begin. If there's no way out, I don't call it power exchange. An exchange is something two people keep choosing.
 
-I use a framework called the **Three Dials**: how you act, how you use power, and what position you take during sex. TPE turns the power dial all the way over for a while. It doesn't touch the other two. It doesn't make you weak, and it doesn't take away your masculinity. You're still the only person who turns your dials.
+I use a framework called the **Three Dials**: how you act, how you use power, and what position you take during sex. In TPE, you turn your power dial all the way to follow. For the time you both agreed on, you also give him the keys to the other two. That doesn't make you weak, and it doesn't take away your masculinity. You're the one who turned that dial, and you always keep the way out.
 
 ## Why Letting Go Can Feel So Good
 As a **Double Outsider**—being both queer and neurodivergent with ADHD—Simon spends his days watching himself, always feeling either "too much" or "not enough." By the end of the day, all that self-policing leaves him drained. He has nothing left for going out, doing chores, or the things he enjoys.
