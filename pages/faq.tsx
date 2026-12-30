@@ -37,6 +37,15 @@ export default function FaqPage() {
                   </Link>
                 </p>
               ) : null}
+              {faq.contactLinks ? (
+                <p className="mt-3 flex flex-wrap gap-x-6 gap-y-2 text-sm">
+                  {faq.contactLinks.map((contact) => (
+                    <a key={contact.href} href={contact.href} className="font-semibold text-[#D3B127] hover:underline">
+                      {contact.label} →
+                    </a>
+                  ))}
+                </p>
+              ) : null}
             </section>
           ))}
         </div>

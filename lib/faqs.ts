@@ -8,6 +8,7 @@ export interface Faq {
   question: string;
   answer: string;
   link?: { href: string; label: string };
+  contactLinks?: { href: string; label: string }[]; // email, text and WhatsApp
 }
 
 // Also shown on the Pennsylvania page.
@@ -21,7 +22,12 @@ export const doubleOutsiderFaq: Faq = {
 // Joshua's own words (December 30, 2026). The home page shows the same note.
 export const contactNote =
   'There is no admin staff here. When you contact us, you are talking to Joshua directly. That is why Joshua does not answer unscheduled calls. They welcome email, text, or WhatsApp messages. If you need a call, Joshua is happy to schedule a call at a time that works for you both.';
-export const contactEmail = 'Joshua@QueerPathways.org';
+// Joshua confirmed the number for texts and WhatsApp on December 30, 2026.
+export const contactLinks = [
+  { href: 'mailto:Joshua@QueerPathways.org', label: 'Email Joshua@QueerPathways.org' },
+  { href: 'sms:+19192191754', label: 'Text (919) 219-1754' },
+  { href: 'https://wa.me/19192191754', label: 'WhatsApp (919) 219-1754' },
+];
 
 export const faqs: Faq[] = [
   {
@@ -105,7 +111,7 @@ export const faqs: Faq[] = [
     id: 'reaching-joshua',
     question: 'Who will I talk to when I reach out?',
     answer: contactNote,
-    link: { href: `mailto:${contactEmail}`, label: `Email ${contactEmail}` },
+    contactLinks,
   },
   {
     question: 'Do you offer consultation or supervision for therapists?',

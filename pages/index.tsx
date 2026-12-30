@@ -4,7 +4,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import type { GetStaticProps } from 'next';
 import { ClinicalShell } from '../components/ClinicalShell';
-import { contactEmail, contactNote, homeFaqs } from '../lib/faqs';
+import { contactLinks, contactNote, homeFaqs } from '../lib/faqs';
 import { isLive } from '../lib/blog';
 import { kinkFormsDate } from '../lib/kink-forms';
 
@@ -204,10 +204,12 @@ export default function LandingPage({ showKinkForms }: { showKinkForms: boolean 
               <div className="mt-8 border border-[#3E6830] bg-[#0A1D08] p-6 text-left">
                 <h3 className="mb-2 font-bold text-[#CBB26A]">You&apos;ll Be Talking to Joshua</h3>
                 <p className="text-sm leading-relaxed text-[#C0BFBC]">{contactNote}</p>
-                <p className="mt-3 text-sm">
-                  <a href={`mailto:${contactEmail}`} className="font-semibold text-[#D3B127] hover:underline">
-                    Email {contactEmail} →
-                  </a>
+                <p className="mt-3 flex flex-wrap gap-x-6 gap-y-2 text-sm">
+                  {contactLinks.map((contact) => (
+                    <a key={contact.href} href={contact.href} className="font-semibold text-[#D3B127] hover:underline">
+                      {contact.label} →
+                    </a>
+                  ))}
                 </p>
               </div>
             </div>
