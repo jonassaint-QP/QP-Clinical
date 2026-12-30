@@ -17,7 +17,7 @@ export default function ServicesPage() {
           <h1 className="text-3xl font-extrabold tracking-tight text-[#CBB26A] sm:text-5xl">THREE PATHWAYS. ONE RADICAL PREMISE.</h1>
           <p className="mt-4 text-lg text-[#CCDEE0]">Your identity is not a problem to be managed. We build clinical care around the architecture you already have.</p>
           <p className="mt-4 text-base text-[#C0BFBC]">Individual and couples therapy for gay, bi, trans, and queer preteens, teens, and adults anywhere in Pennsylvania, by secure telehealth. Common reasons people reach out: anxiety, depression, trauma, shame, coming out, relationship and couples issues, ADHD, and burnout.</p>
-          <p className="mt-4 text-base text-[#C0BFBC]"><strong className="text-[#CBB26A]">Preteens and teens:</strong> Joshua spent six years in adolescent psychiatry. Parents and guardians can reach out to book for their child.</p>
+          <p className="mt-4 text-base text-[#C0BFBC]"><strong className="text-[#CBB26A]">Preteens and teens:</strong> Joshua has 10+ years of treatment experience, including work with teens. Parents and guardians can reach out to book for their child.</p>
           <DoubleOutsiderNote className="mt-4" />
         </div>
 

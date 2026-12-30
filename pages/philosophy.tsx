@@ -156,9 +156,9 @@ export default function PhilosophyPage() {
                 <p>I finished that degree anyway. But my advisor&apos;s words stuck with me, along with everyone else who had called me a social worker long before I was ready to hear it. At the end of my grad program, I finally listened. I went to social work school.</p>
                 <p>So social work doesn&apos;t feel like a job to me. It&apos;s not what I do. It&apos;s who I am. I think I got that from my mom.</p>
                 <p>What I do is therapy, and I don&apos;t take that lightly. It&apos;s a responsibility. When we work together, I&apos;m building a professional relationship with you, one you can lean on for support.</p>
-                <p>After social work school, I spent nine years in hospital psychiatry: six with teens, and three with people of all ages. I worked with people living with some of the most serious mental health conditions, like schizophrenia, bipolar disorder, major depression, borderline personality disorder, and severe anxiety. I sat with people having thoughts of suicide, thoughts of hurting others, and active psychosis.</p>
+                <p>I have 10+ years of treatment experience in a wide array of settings, including hospitals, residential programs, addiction care, and outpatient therapy, with both teens and adults. I&apos;ve worked with people living with some of the most serious mental health conditions, like schizophrenia, bipolar disorder, major depression, borderline personality disorder, and severe anxiety. I sat with people having thoughts of suicide, thoughts of hurting others, and active psychosis.</p>
                 <p>That shapes how I show up now. Hard thoughts don&apos;t scare me. If you tell me something heavy, I won&apos;t flinch or panic. I&apos;ll stay with you, and we&apos;ll figure out together what you need.</p>
-                <p>For the last three years, I&apos;ve worked in outpatient therapy with queer people and queer couples. That&apos;s where you&apos;ll find me now.</p>
+                <p>Now I work in outpatient therapy with queer people and queer couples. That&apos;s where you&apos;ll find me now.</p>
               </div>
             </div>
             <div>
@@ -212,9 +212,7 @@ export default function PhilosophyPage() {
                 <ul className="list-disc space-y-2 pl-6">
                   <li><strong className="text-[#CCDEE0]">LCSW</strong>, Pennsylvania (CW023073)</li>
                   <li><strong className="text-[#CCDEE0]">MSW</strong>, Rutgers University (Graduated May 2014)</li>
-                  <li><strong className="text-[#CCDEE0]">10+ years</strong> in practice</li>
-                  <li><strong className="text-[#CCDEE0]">9 years in hospital psychiatry</strong>: 6 years in adolescent psychiatry and 3 years working with people of all ages</li>
-                  <li><strong className="text-[#CCDEE0]">3 years in outpatient therapy</strong> with queer individuals and couples</li>
+                  <li><strong className="text-[#CCDEE0]">10+ years of treatment experience</strong> in a wide array of settings, including hospital, residential, addiction, and outpatient care</li>
                   <li><strong className="text-[#CCDEE0]">Dialectical Behavior Therapy (DBT)</strong>, certificate of completion. DBT builds skills for strong emotions, stress, and relationships.</li>
                   <li><strong className="text-[#CCDEE0]">Emotionally Focused Therapy (EFT)</strong>, Externship completed through the International Centre for Excellence in Emotionally Focused Therapy (ICEEFT). EFT helps people understand the feelings and needs underneath their closest relationships.</li>
                   <li><strong className="text-[#CCDEE0]">Trauma-informed</strong>, with coursework in Eye Movement Desensitization and Reprocessing (EMDR), Internal Family Systems (IFS), and other trauma approaches</li>
