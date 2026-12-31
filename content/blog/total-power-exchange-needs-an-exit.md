@@ -139,7 +139,7 @@ Then get as close as you can. Researchers asked [146 people living in full-time 
 
 Here's my view. The way out doesn't water down the power exchange. It's what makes it an exchange.
 
-## Skill One: Ask Wise Mind First
+## Ask Wise Mind First
 Wise Mind is one of the first skills psychologist Marsha Linehan teaches in Dialectical Behavior Therapy, or DBT. It's the place where what you feel and what you know meet.
 
 Before you agree to anything, start with your body. Go from the ground up: feet, stomach, heart, eyes. Leave your mind for last. How tight are you, if 10 is as tight as it gets?
@@ -148,7 +148,7 @@ Then ask two questions. "What do I feel?" Simon felt chosen. "What do I know?" S
 
 If those two answers don't agree, don't sign tonight. A good dominant will still be there on Tuesday.
 
-## Skill Two: Put It Where You Can See It
+## Put It Where You Can See It
 When you do TPE, you take your power and put it in somebody else's hands. You're externalizing it. So the plan that protects you can't stay in your head. It has to be outside of you, too. I call that **Externalize Everything**. If it matters, it goes on paper, on a wall, or on a screen. Psychologist Russell Barkley has a similar idea: help only works if it's right there when you need it. Deep in a scene, that moment comes fast, and "we talked about it" isn't enough.
 
 <figure><img src="/images/blog/total-power-exchange-needs-an-exit-closet.jpg" alt="Simon tapes a single sheet of paper to the inside of his closet door, with his phone in his other hand." width="1200" height="1600" loading="lazy"></figure>
@@ -166,10 +166,10 @@ In the U.S., you can reach the National Domestic Violence Hotline any time at 1-
 
 If you're hurt, see a doctor first. Therapy comes after. And if you grew up keeping people happy to stay safe, your body may say yes before you do. Psychiatrist Bessel van der Kolk wrote a whole book on how that happens ([The Body Keeps the Score](https://www.besselvanderkolk.com/resources/the-body-keeps-the-score)). A kink-fluent therapist can help you slow that yes down.
 
-## A Song for This One
-This week's song is "The Fighter" by Keith Urban, featuring Carrie Underwood. The two voices are talking to each other. She's careful, because she's been hurt before, and she asks the scary questions out loud. When she's afraid of falling or getting hurt again, I hear a question that belongs in every power exchange: what happens if I need to use my safeword? Over and over, he tells her that he'll catch her, protect her, and stay—and that's what a safe partner does.
+## "The Fighter," Keith Urban featuring Carrie Underwood, 2016
+"The Fighter" is a love song for two voices, and they're talking to each other. She's careful, because she's been hurt before, and she asks the scary questions out loud. Over and over, he tells her that he'll catch her, protect her, and stay.
 
-When Simon asked about a way out, the man waved the question away. That was a big red flag. A good dominant never does that. He listens closely for your safeword. When he hears it, he stops right then, and he doesn't argue. Then he stays and takes care of you.
+When she's afraid of falling or getting hurt again, I hear a question that belongs in every power exchange: what happens if I need to use my safeword? When Simon asked about a way out, the man waved the question away, and that was a big red flag. A good dominant never does that. He listens closely for your safeword, and when he hears it, he stops right then, and he doesn't argue. Then he stays and takes care of you.
 
 ## Before You Go
 <figure><img src="/images/blog/total-power-exchange-needs-an-exit-doorway.jpg" alt="Simon leans in an open doorway in a white shirt and leather vest, looking calmly at the camera." width="1200" height="675" loading="lazy"></figure>

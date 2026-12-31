@@ -80,13 +80,13 @@ They stood there for a while. Alex picked one thing to feel, which was Dave's th
 
 That's the way out of the paradox. You don't need to perform better. You need one place where you can stop performing.
 
-## Country Song Signature
+## "Strip It Down," Luke Bryan, 2015
 
 <figure><img src="/images/blog/the-performance-paradox-morning.jpg" alt="Alex laughs in bed in the morning light." width="1200" height="1600" loading="lazy"></figure>
 
-**Strip It Down — Luke Bryan**
+"Strip It Down" is about a couple who lost their spark to a busy life and want it back. They don't fix it by trying harder. They put the phone down, shut out the noise, and get back to each other. It's slow, and it's sexy.
 
-This song is about a couple who lost their spark to a busy life and want it back. They don't fix it by trying harder. They put the phone down, shut out the noise, and get back to each other. It's slow, and it's sexy. For someone like Alex, the armor is one more thing to take off at the end of the day.
+For someone like Alex, the armor is one more thing to take off at the end of the day. Nobody in this song is grading the kiss. There's no pitch to win, and there's no buyer in the room. It's just two people paying attention to each other, and that's what Alex and Dave found in the kitchen.
 
 [Queer Pathways](https://queerpathways.org) serves clients in Philadelphia and across Pennsylvania. We accept [Aetna](https://www.aetna.com/), [Highmark Blue Cross Blue Shield](https://www.highmark.com/), and [Curative](https://curative.com/). If you have out-of-network benefits, we use [Thrizer](https://www.thrizer.com/) to help lower what you pay up front and handle the paperwork for you. Visit [queerpathways.org](https://queerpathways.org) to book an intake assessment and check out the client portal to get started.
 

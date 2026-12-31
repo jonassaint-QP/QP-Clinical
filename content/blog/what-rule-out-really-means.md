@@ -138,7 +138,7 @@ The **Auditor** is a mechanism in your head that watches over your shoulder and 
 
 But a rule-out isn’t a charge against you, and nobody has to win or lose. It’s a clinician writing down what they don’t know. You don’t have to fight with the Prosecutor at 1 a.m. You can close the court and ask a better question in the morning.
 
-## Skill One: Check the Facts
+## Check the Facts
 
 This is a skill from Dialectical Behavior Therapy, or DBT, created by psychologist Marsha Linehan (Linehan, 2015). It helps you see whether a feeling fits what happened, or fits the story you told yourself about it. Here’s Ken’s:
 
@@ -150,7 +150,7 @@ This is a skill from Dialectical Behavior Therapy, or DBT, created by psychologi
 
 If finding the feeling is the hard part, I wrote about that in [When You Can’t Name Your Feelings](https://queerpathways.org/blog/alexithymia-cant-name-your-feelings).
 
-## Skill Two: Externalize Everything
+## Externalize Everything
 
 <figure><img src="/images/blog/what-rule-out-really-means-questions.jpg" alt="Ken puts a handwritten page up on the brick wall by his front door, bag on his shoulder." width="1200" height="1600" loading="lazy"></figure>
 
@@ -182,11 +182,13 @@ I call it **Scaffolding**: building supports into your life ahead of time, so da
 
 Some doors do need the paper, like medication or some supports at work and school. That’s one more good reason to ask question four: when will we look at this again?
 
-## A Song for This One
+## “The Long Way,” Brett Eldredge, 2017
 
 <figure><img src="/images/blog/what-rule-out-really-means-walk.jpg" alt="Ken walks down a tree-lined street at golden hour with a folder under his arm." width="1200" height="1600" loading="lazy"></figure>
 
-This week’s song is “The Long Way” by Brett Eldredge. It’s a 2017 love song about a man who wants to really know someone. He wants to see their hometown and hear the old stories, and he isn’t looking for the shortcut. That’s what a good evaluation should feel like. Somebody asks where you came from, and then they stay long enough to hear the answer.
+“The Long Way” is a love song about a man who wants to really know someone. He wants to see their hometown and hear the old stories, and he isn’t looking for the shortcut. When Eldredge wrote it, he hadn’t met that person yet. He was hoping he would someday.
+
+That’s what a good evaluation should feel like. Somebody asks where you came from, and then they stay long enough to hear the answer. Ken’s answer is taking a while, and that can feel like being forgotten. But a rushed answer could be the wrong one. Going slow can be a way of taking you seriously.
 
 ## Before You Go
 

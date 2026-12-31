@@ -142,11 +142,11 @@ Your body was never the problem. It was the half nobody listened to.
 
 <figure><img src="/images/blog/the-centaur-at-the-helm-skyline.jpg" alt="Alex leans on a railing, laughing, with the Philadelphia skyline behind them." width="1200" height="1600" loading="lazy"></figure>
 
-## Country Song Signature
+## "Human," Cody Johnson, 2021
 
-**Human** — **Cody Johnson**
+"Human" is about a man owning up to the ways he falls short with someone he loves. He doesn't make excuses, and he doesn't put himself on trial for it, either. He says he's still learning, and he asks for some patience. Johnson didn't write it, but he has called it his most autobiographical song.
 
-This song is a man owning up to the ways he falls short with someone he loves. He doesn't make excuses, and he doesn't put himself on trial for it, either. He says he's still learning, and he asks for some patience. That's how I want you to talk to both halves of yourself. The horse is going to spook sometimes, and the human is going to miss a turn. You're still allowed at the helm.
+That's how I want you to talk to both halves of yourself. The horse is going to spook sometimes, and the human is going to miss a turn. When Alex's arms go heavy over a short email, nobody has done anything wrong. Give the horse a minute, and then let the human take one small step. You're still allowed at the helm.
 
 [Queer Pathways](https://queerpathways.org) serves clients in Philadelphia and across Pennsylvania by telehealth. We accept [Aetna](https://www.aetna.com/), [Highmark Blue Cross Blue Shield](https://www.highmark.com/), and [Curative](https://curative.com/). Out-of-network benefits mean your plan may pay part of the cost of a therapist who isn't on its list. We use [Thrizer](https://www.thrizer.com/) to handle that paperwork for you. Visit [queerpathways.org](https://queerpathways.org) to book an intake assessment and find the client portal.
 
