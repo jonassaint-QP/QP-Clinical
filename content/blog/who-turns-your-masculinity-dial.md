@@ -90,7 +90,7 @@ Try taking the goal away for a night. Sex therapists call it sensate focus. Will
 
 It's a great way to find out where your dials want to be. Alex gets to lie back. Marcus gets to follow. Gabe gets to go slow. And a slow hand on your back with nowhere to be can be very, very hot.
 
-## Skill One: How to Check Each Dial
+## How to Check Each Dial
 
 You can do this in the bathroom, in the car, or while someone waits for your answer. Start with your body. Your mind goes last.
 
@@ -122,7 +122,7 @@ A newer study followed about 350 gay, bisexual, and other queer men living with 
 
 And when Michelle Johns and her team interviewed 34 young gay men about tops, bottoms, and masculinity, the men knew the stereotype—and some used it as a shortcut in a hookup. Still, many didn't buy it. In longer relationships, what each partner actually liked mattered more ([Johns et al., 2012](https://pmc.ncbi.nlm.nih.gov/articles/PMC4140175)).
 
-## Skill Two: Say the Soft Part
+## Say the Soft Part
 
 Social work researcher Brené Brown describes vulnerability as uncertainty, risk, and emotional exposure. People often mistake it for weakness, she writes, but it takes courage ([Brown, 2012](https://www.ted.com/blog/5-insights-from-brene-browns-new-book-daring-greatly-out-today/)).
 
@@ -152,9 +152,11 @@ It can work for couples, too. Psychologist James Cordova and his team gave about
 
 And this isn't only about men. Alex isn't a man, and Alex waited, too. You don't have to be in trouble to come in and look at your dials.
 
-## A Song for This One
+## "Let Me Down Easy," Billy Currington, 2010
 
-This week's song is *"Let Me Down Easy"* by Billy Currington. It's about a man who's falling for someone and asks them to go easy on him. He doesn't act tough about it. He says he could get hurt, and he leans in anyway. That's Gabe standing by the couch. It's also a pretty sexy way to turn a dial.
+"Let Me Down Easy" is about a man who's falling for someone and asks them to go easy on him. He doesn't act tough about it. He says he could get hurt, and he leans in anyway.
+
+That's Gabe standing by the couch. He doesn't know how to do the quiet part, so he says so, and he asks for it anyway. He moved his own behavior dial toward tender, and it didn't make him any less masculine. It's also a pretty sexy way to turn a dial.
 
 <figure><img src="/images/blog/who-turns-your-masculinity-dial-song.jpg" alt="Alex leans back on a bed in a leather harness, with a slow half-smile." width="1200" height="1600" loading="lazy"></figure>
 

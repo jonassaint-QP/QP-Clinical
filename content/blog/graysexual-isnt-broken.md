@@ -92,11 +92,13 @@ Their attraction isn't a score of how loved you are. "I don't feel that very oft
 
 Some couples write it down, like Ken and Rowan did. Some open things up. Some decide they're better as friends, and that isn't a failure. A couples therapist can help you talk about it without anyone being the broken one.
 
-## A Song for This One
+## "Better Together," Luke Combs, 2019
 
 <figure><img src="/images/blog/graysexual-isnt-broken-rope.jpg" alt="Ken sits on the edge of a bed in lamplight, shirt open, holding a coil of rope and looking at the camera." width="1200" height="1600" loading="lazy"></figure>
 
-This week's song is "Better Together" by Luke Combs. It's a love song built out of everyday things that just belong side by side. There's no big chase in it, and nobody has to prove anything. That sounds a lot like Ken and Rowan, cooking dinner and being quiet in the same room. Love doesn't have to look like a movie to be the real thing.
+"Better Together" is a love song built out of everyday things that just belong side by side. It's a piano ballad, and it takes its time. There's no big chase in it, and nobody has to prove anything.
+
+That sounds a lot like Ken and Rowan, cooking dinner and being quiet in the same room. Nobody is keeping score of who wants whom tonight. They know where they stand, because they said it out loud and wrote it down. Love doesn't have to look like a movie to be the real thing.
 
 ## Before You Go
 
