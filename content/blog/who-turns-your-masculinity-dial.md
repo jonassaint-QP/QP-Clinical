@@ -22,17 +22,17 @@ Nobody was trying to be mean. Someone just looked at how Alex was built and deci
 
 I use a framework I call the **Three Dials**.
 
-The first dial is **Behavior**. It's how you act and carry yourself, running between masculinity and femininity. At one end is strength—the hard, rigid kind. At the other end is tenderness—the kind that bends and adapts. Tender does not mean weak.
+The first dial is **Gender Expression**. It's how you act and carry yourself, running between masculinity and femininity. At one end is strength—the hard, rigid kind. At the other end is tenderness—the kind that bends and adapts. Tender does not mean weak.
 
-The second dial is **Power/Submission**. It's whether you lead, dominate, submit, or follow.
+The second dial is **Power Dynamics**. It's whether you lead, dominate, submit, or follow.
 
-The third dial is **Position**. It's what you do during sex: top, bottom, both, or neither.
+The third dial is **Sexual Position**. It's what you do during sex: top, bottom, both, or neither.
 
 Each dial turns on its own. The trouble is that the world welds them together. If you act tough, you must be dominant. If you're dominant, you must be a top. One look at your jacket, and people think they know all three.
 
 The community can act like a mirror—it shows you what it sees. But a mirror can't reach out and turn anything. You are the only person who turns your dials.
 
-## Alex and the Position Dial
+## Alex and the Sexual Position Dial
 
 Alex is in their mid-thirties and non-binary—and most people guess wrong about that, too. They see a beard and think *man*. They see muscle and think *top*.
 
@@ -42,11 +42,11 @@ I call that **Top Energy**: being read as a top before anyone asks. Your build m
 
 But a beard isn't a position. Neither is a deep voice or a leather harness. You can look as masculine as you want and still crave being on your back while somebody takes their time. And looking masculine doesn't make you a man, either—I wrote more about that in *[Nobody Gets to Assign Who You Are](https://queerpathways.org/blog/nobody-gets-to-assign-who-you-are)*.
 
-## Marcus and the Power Dial
+## Marcus and the Power Dynamics Dial
 
 Now meet a different person with a different life. Marcus is a lawyer in his late thirties. In a suit or in leather, he looks like the one giving the orders.
 
-His dials say something else. His **Behavior** dial is way up on masculinity. His **Power** dial is way down in submission. Both are true, and they don't cancel each other out.
+His dials say something else. His **Gender Expression** dial is way up on masculinity. His **Power Dynamics** dial is way down in submission. Both are true, and they don't cancel each other out.
 
 In the gay community, Marcus deals with racist assumptions about dominance, power, and position stacked right on top of him. Men play it off and act like he should enjoy it—as if Black men aren't allowed to be mad about being reduced to "BBC energy."
 
@@ -56,13 +56,13 @@ He doesn't have to win that case. That court has **No Jurisdiction** over his di
 
 When Marcus gets on his knees for Nate, he's exactly as masculine as he was in front of the judge that morning. He turned one dial, on purpose. He left the others where he likes them.
 
-## Gabe and the Behavior Dial
+## Gabe and the Gender Expression Dial
 
 Gabe is an ER nurse and Latino. He's solid, he's quick, and he has great photos on the apps. Gay men treat him like a type—loud, rough, and "spicy." Fun for a weekend, not your everyday ride.
 
 Some nights, he's glad to be all of that. He likes to wrestle. He likes a good chase, and he likes getting caught.
 
-What scares him is the quiet part. Owen, his partner, is on the couch with a book. Gabe has been on his feet for twelve hours. What he wants is to put his head in Owen's lap and have Owen play with his hair. That's his **Behavior** dial moving toward tender.
+What scares him is the quiet part. Owen, his partner, is on the couch with a book. Gabe has been on his feet for twelve hours. What he wants is to put his head in Owen's lap and have Owen play with his hair. That's his **Gender Expression** dial moving toward tender.
 
 His hands don't know what to do with that. So he cracks a joke and starts a wrestling match. It's fun. It just isn't what he needed.
 
@@ -98,11 +98,11 @@ You can do this in the bathroom, in the car, or while someone waits for your ans
 
 2.  **Give it a number.** How tight is your chest or your jaw, from 1 to 10? You don't need the perfect feeling word.
 
-3.  **Check Behavior.** How do I want to show up tonight? Strong? Tender? Some of both?
+3.  **Check Gender Expression.** How do I want to show up tonight? Strong? Tender? Some of both?
 
-4.  **Check Power/Submission.** Do I want to lead, follow, or take turns?
+4.  **Check Power Dynamics.** Do I want to lead, follow, or take turns?
 
-5.  **Check Position.** What does my body want, if it wants anything? "Nothing tonight" is a real answer.
+5.  **Check Sexual Position.** What does my body want, if it wants anything? "Nothing tonight" is a real answer.
 
 6.  **Say one of them out loud.** One is enough.
 
@@ -126,7 +126,7 @@ And when Michelle Johns and her team interviewed 34 young gay men about tops, bo
 
 Social work researcher Brené Brown describes vulnerability as uncertainty, risk, and emotional exposure. People often mistake it for weakness, she writes, but it takes courage ([Brown, 2012](https://www.ted.com/blog/5-insights-from-brene-browns-new-book-daring-greatly-out-today/)).
 
-I see it on the behavior dial. Strength is at one end, and tender is at the other. Weak isn't on there anywhere.
+I see it on the gender expression dial. Strength is at one end, and tender is at the other. Weak isn't on there anywhere.
 
 So when you ask for something, add one soft and true thing. "I'm nervous." "I've never said this before." "I really want you to say yes."
 
@@ -156,13 +156,13 @@ And this isn't only about men. Alex isn't a man, and Alex waited, too. You don't
 
 "Let Me Down Easy" is about a man who's falling for someone and asks them to go easy on him. He doesn't act tough about it. He says he could get hurt, and he leans in anyway.
 
-That's Gabe standing by the couch. He doesn't know how to do the quiet part, so he says so, and he asks for it anyway. He moved his own behavior dial toward tender, and it didn't make him any less masculine. It's also a pretty sexy way to turn a dial.
+That's Gabe standing by the couch. He doesn't know how to do the quiet part, so he says so, and he asks for it anyway. He moved his own gender expression dial toward tender, and it didn't make him any less masculine. It's also a pretty sexy way to turn a dial.
 
 <figure><img src="/images/blog/who-turns-your-masculinity-dial-song.jpg" alt="Alex leans back on a bed in a leather harness, with a slow half-smile." width="1200" height="1600" loading="lazy"></figure>
 
 ## Before You Go
 
-**Behavior**, **Power/Submission**, and **Position** are three separate dials. The world may weld them together, but you're the only one who turns them. Moving toward tender is a choice, and it doesn't take your masculinity away. For **Double Outsiders**, what everyone expects can drown out what you want. So check your body first, then ask for one small thing.
+**Gender Expression**, **Power Dynamics**, and **Sexual Position** are three separate dials. The world may weld them together, but you're the only one who turns them. Moving toward tender is a choice, and it doesn't take your masculinity away. For **Double Outsiders**, what everyone expects can drown out what you want. So check your body first, then ask for one small thing.
 
 **Here's a question to carry this week:** Which of your dials did you set, and which one got set for you?
 

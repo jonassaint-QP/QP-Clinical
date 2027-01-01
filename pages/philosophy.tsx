@@ -97,7 +97,7 @@ export default function PhilosophyPage() {
           <div className="border border-[#3E6830] bg-[#153009] p-8 shadow-xl">
             <h2 className="mb-4 text-2xl font-bold text-[#CBB26A]">The Three Dials</h2>
             <p className="leading-relaxed text-[#C0BFBC]">A lot of people think three things come as a set. If you act tough, people assume you dominate. If you dominate, people assume you top. We push back on that.</p>
-            <p className="mt-4 leading-relaxed text-[#C0BFBC]">We use three dials. Behavior is how you act and carry yourself. Power and submission is how you lead, submit, or dominate. Position is the role you take during sex. These are three separate things. Each dial turns on its own, and you get to set each one for yourself.</p>
+            <p className="mt-4 leading-relaxed text-[#C0BFBC]">We use three dials. Gender Expression is how you act and carry yourself. Power Dynamics is how you lead, submit, or dominate. Sexual Position is the role you take during sex. These are three separate things. Each dial turns on its own, and you get to set each one for yourself.</p>
           </div>
 
           <div className="border border-[#3E6830] bg-[#153009] p-8 shadow-xl">
