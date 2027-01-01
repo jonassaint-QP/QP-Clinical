@@ -70,7 +70,7 @@ His hands don't know what to do with that. So he cracks a joke and starts a wres
 
 ## When You're the Truck
 
-Alex, Marcus, and Gabe have all used the same armor. I call it the F-150 Protocol. You become the heavy-duty truck hauling everyone's baggage without a word, because you're "Built Ford Tough." It feels like a protocol that makes the friction in the room better. It's really a mask—and it keeps people from getting close enough to see you, so you don't feel hurt when the weekend ends.
+Alex, Marcus, and Gabe have all used the same armor. I call it the F-150 Protocol. You become the heavy-duty truck hauling everyone's load without a word, because you're "Built Ford Tough." It feels like a protocol that makes the friction in the room better. It's really a mask—and it keeps people from getting close enough to see you, so you don't feel hurt when the weekend ends.
 
 A truck gives. A truck doesn't ask to be held. So the armor holds all three dials in place: act strong, take charge, and do the work.
 
